@@ -218,7 +218,7 @@ footer a{color:#d9e4ea}
 <h2>20 minutes. No pressure.</h2>
 <p class="sub">Tell me a little about your business and when works for you. I'll get back to you the same day.</p>
 <p class="big">Call or text: <a href="tel:+12282136992">228-213-6992</a></p>
-<p class="big" style="font-size:20px">Email: <a href="mailto:demiansanmartin746@gmail.com">demiansanmartin746@gmail.com</a></p>
+<p class="big" style="font-size:20px">Email: <a href="mailto:demian@cmsgulfcoast.com">demian@cmsgulfcoast.com</a></p>
 </div>
 <form id="cmsform" novalidate>
 <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
@@ -272,7 +272,7 @@ if(!E('fullname')||!(E('email')||E('phone'))){m.style.color='#f2a33a';m.textCont
 m.style.color='#13202a';m.textContent='Sending...';
 fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:W3K,subject:'New sit-down request from the Coastal Mississippi Systems page',from_name:'Coastal Mississippi Systems page',name:E('fullname'),business:E('business'),email:E('email'),phone:E('phone'),message:E('note')})})
 .then(function(r){return r.json()}).then(function(j){if(j.success){m.style.color='#1f8a8a';m.textContent='Got it. I\'ll get back to you today. - Demian';f.reset()}else throw 0})
-.catch(function(){m.style.color='#b3261e';m.innerHTML='That didn\'t send. Please call or text 228-213-6992, or email <a href="mailto:demiansanmartin746@gmail.com">demiansanmartin746@gmail.com</a>.'})});})();
+.catch(function(){m.style.color='#b3261e';m.innerHTML='That didn\'t send. Please call or text 228-213-6992, or email <a href="mailto:demian@cmsgulfcoast.com">demian@cmsgulfcoast.com</a>.'})});})();
 </script>
 </body>
 </html>
