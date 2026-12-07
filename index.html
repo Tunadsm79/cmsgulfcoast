@@ -245,8 +245,12 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
   if(q.get('me')==='1'){localStorage.setItem('csms_me','1')}
   if(q.get('me')==='0'){localStorage.removeItem('csms_me')}
   if(localStorage.getItem('csms_me')==='1')return;
+  var ua0=navigator.userAgent;
+  if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|facebookexternalhit|linkedin|lighthouse|pingdom|monitor/i.test(ua0))return;
   var day=new Date().toISOString().slice(0,10),k='csms_seen_'+PAGE.replace(/\W+/g,'_');
   if(localStorage.getItem(k)===day)return;
+  var sent=false,evs=['pointermove','pointerdown','scroll','touchstart','keydown','wheel'];
+  function go(){if(sent)return;sent=true;evs.forEach(function(e){removeEventListener(e,go,true)});
   localStorage.setItem(k,day);
   var ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)?'Tablet':(/Mobi|Android|iPhone/i.test(ua)?'Phone':'Computer');
   var t=new Date().toLocaleString('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
@@ -254,6 +258,8 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
     body:JSON.stringify({access_key:W3K,subject:'Someone opened the '+PAGE,from_name:'Preview alert',
       message:'The '+PAGE+' was just opened.',when:t+' (Central time)',first_page:(location.hash||'#start').slice(1),came_from:src,device:dev,screen:screen.width+'x'+screen.height,language:navigator.language})});
+  }
+  evs.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});
 }catch(e){}})();
 
 </script>
