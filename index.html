@@ -2,241 +2,373 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coastal Mississippi Systems · AI-run stores and back offices for Gulf Coast businesses</title>
-<meta name="description" content="One local person who puts AI to work for Gulf Coast small businesses: online stores, listings, customer replies, reports and back office. Built with AI, checked by a person. Gulfport, Mississippi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coastal Mississippi Systems · AI that works for Gulf Coast businesses</title>
+<meta name="description" content="Online stores, listings, customer replies and weekly reports for Gulf Coast businesses, built and run with AI and checked by a person. Based in Gulfport, Mississippi.">
 <link rel="canonical" href="https://cmsgulfcoast.com/">
 <meta property="og:title" content="Coastal Mississippi Systems">
-<meta property="og:description" content="I put AI to work for Gulf Coast businesses. Online stores, listings, customer replies, reports and back office. Built with AI, checked by a person.">
+<meta property="og:description" content="AI that works for Gulf Coast businesses. Built and run with AI, checked by a person. Based in Gulfport, Mississippi.">
 <meta property="og:url" content="https://cmsgulfcoast.com/">
-<meta property="og:image" content="https://cmsgulfcoast.com/br-store.jpg">
+<meta property="og:image" content="https://cmsgulfcoast.com/portfolio/br-store.jpg">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2230">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0c2433;--navy2:#123447;--sea:#1f8a8a;--sand:#f3ece0;--sun:#f2a33a;--ink:#13202a;--muted:#55636d;--line:#e3e7ea}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:"Helvetica Neue",Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.5;font-size:18px}
-img{max-width:100%;display:block}
+/* VOICE everyday business, calm and professional
+   IDEA a clean white page with a technical "system" panel cut on the diagonal, like a schematic laid over Gulf colors
+   PICTURE the slashed panel: deep water, bottle green, sea glass, sunset amber, with a blueprint grid, circuit traces and a live status card
+   COLOUR white ground, navy ink #0B2230, bottle green #2F8A7E, sea glass #9EDBD0, amber #F4B860
+   TYPE Sora for headlines, Figtree for text
+   LAYOUT laptop: words left, panel right; phone: words, buttons, then the panel */
+:root{--ink:#0B2230;--body:#3D5560;--line:#E3EAEC;--bottle:#2F8A7E;--glass:#9EDBD0;--deep:#0E3340;--amber:#F4B860}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;overflow-x:clip;max-width:100%}
+body{background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-nav.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
-nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{font-weight:900;letter-spacing:.02em;font-size:18px;text-decoration:none}
-.brand span{color:var(--sun)}
-.brand{display:flex;align-items:center;gap:10px}
-.logoCard{background:#0a1c27;border:1px solid #ffffff22;border-radius:22px;padding:34px;text-align:center;box-shadow:0 20px 50px #0006}
-.logoCard img{width:220px;height:220px;margin:0 auto 18px}
-.lc-name{font-size:26px;font-weight:900;color:#fff}.lc-name span{color:var(--sun)}
-.lc-tag{margin-top:6px;color:#9fb6c1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
-.about img.aboutLogo{max-width:280px;margin:0 auto;border-radius:0}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
 
-nav.top .links a{color:#d9e4ea;text-decoration:none;font-weight:700;font-size:15px;margin-left:22px}
-nav.top .links a.cta{white-space:nowrap;background:var(--sun);color:var(--navy);padding:9px 16px;border-radius:999px}
-@media(max-width:760px){nav.top .links a:not(.cta){display:none}nav.top a.brand.stencil{font-size:15px;letter-spacing:.03em;gap:5px}nav.top .links a.cta{white-space:nowrap;padding:8px 12px;font-size:14px;margin-left:8px}.plate .pl-name{font-size:40px!important}.plate .pl-sys span{font-size:26px!important}}
-.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,#16495a 100%);color:#fff;padding:70px 0 80px}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
-.kicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--sun)}
-h1{font-size:clamp(38px,5.4vw,64px);line-height:1.04;margin:14px 0 18px;font-weight:900;letter-spacing:-.01em}
-h1 em{font-style:normal;color:var(--sun)}
-.hero p.lede{font-size:21px;color:#d6e2e8;max-width:600px;margin:0 0 28px}
-.btn{display:inline-block;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:999px;font-size:17px;margin:0 10px 10px 0}
-.btn.sun{background:var(--sun);color:var(--navy)}
-.btn.ghost{border:2px solid #ffffff55;color:#fff}
-.btn.navy{background:var(--navy);color:#fff}
+/* top bar */
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo svg{flex:none;width:34px;height:34px}
+.logo .name{display:block;font:600 19px/1 Fraunces,Georgia,serif;white-space:nowrap}
+.logo .sys{display:block;margin-top:5px;font:600 9.5px/1 Figtree,sans-serif;letter-spacing:.4em;color:var(--bottle);text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;border-radius:999px;padding:15px 24px;min-height:52px}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.dark:hover{background:#163A4C}
+.btn.line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn.line:hover{background:#F2F7F7}
+nav.top .btn{min-height:0;padding:10px 18px;font-size:15px;white-space:nowrap}
+@media(max-width:600px){nav.top .wrap{height:58px}nav.top .btn{display:none}.logo svg{width:30px;height:30px}.logo .name{font-size:17px}}
 
-.stencil{font-family:"Big Shoulders Stencil Display","Helvetica Neue",Arial,sans-serif;font-weight:800;letter-spacing:.06em;font-size:22px}
-.stencil span{color:#f08a5d}
-.plate{width:340px;max-width:100%;margin:0 auto;border:2px solid #b9c7cf;border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;background:#162c3a;box-shadow:0 20px 50px #0006}
-.plate .pl-top,.plate .pl-bot{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#8fa4b0}
-.plate .pl-name{font-family:"Big Shoulders Stencil Display","Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:50px;line-height:.92;overflow-wrap:anywhere;letter-spacing:.02em;color:#f4f1ea}
-.plate .pl-sys{display:flex;align-items:center;gap:10px}
-.plate .pl-sys span{font-family:"Big Shoulders Stencil Display","Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:32px;letter-spacing:.14em;color:#f08a5d}
-.plate .pl-sys i{flex-grow:1;height:3px;background:#f08a5d}
-.plate.small{width:300px}
-.hero .me{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px #0007;border:4px solid #ffffff22}
-.hero .me figcaption{background:#0a1c27;color:#cfdbe1;font-size:14px;padding:10px 14px}
-.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.fact{background:#ffffff14;border:1px solid #ffffff22;border-radius:12px;padding:10px 14px;font-size:15px;font-weight:700}
-section{padding:76px 0}
-section.sand{background:var(--sand)}
-section.dark{background:var(--navy);color:#fff}
-h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;margin:8px 0 14px;font-weight:900;letter-spacing:-.01em}
-.sub{font-size:20px;color:var(--muted);max-width:760px;margin:0 0 34px}
-section.dark .sub{color:#c7d5dc}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-@media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.grid3,.grid2{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
-.card h3{font-size:22px;margin:10px 0 8px;font-weight:900;line-height:1.2}
-.card p{margin:0;color:var(--muted);font-size:17px}
-.card .tag{display:inline-block;background:var(--navy);color:var(--sun);font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 8px}
-.card .you{margin-top:12px;font-size:15px;font-weight:800;color:var(--sea)}
-.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
-@media(max-width:760px){.promise{grid-template-columns:1fr}}
-.promise div{border-left:5px solid var(--sun);padding:6px 0 6px 18px}
-.promise b{display:block;font-size:22px;font-weight:900;margin-bottom:4px}
-.promise span{color:#c7d5dc;font-size:17px}
-.shot{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #0c243314}
-.shot img{width:100%;border-bottom:1px solid var(--line)}
-.grid2 .shot img{height:300px;object-fit:cover;object-position:top left}
-.grid2 .shot{display:flex;flex-direction:column}
-.shot .cap{padding:16px 18px}
-.shot .cap b{display:block;font-size:20px;font-weight:900;margin-bottom:4px}
-.shot .cap span{color:var(--muted);font-size:16px}
-.wide{margin-bottom:24px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-@media(max-width:760px){.steps{grid-template-columns:1fr}}
-.steps div{background:#fff;border-radius:16px;padding:26px;border:1px solid var(--line);position:relative}
-.steps div:before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--sun);color:var(--navy);font-weight:900;font-size:22px;margin-bottom:12px}
-.steps b{display:block;font-size:22px;font-weight:900;margin-bottom:6px}
-.steps span{color:var(--muted);font-size:17px}
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
-.about img{border-radius:18px}
-.about p{font-size:19px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-@media(max-width:760px){.contact{grid-template-columns:1fr}}
-.contact .big{font-size:26px;font-weight:900;margin:6px 0}
-.contact .big a{text-decoration:none;color:var(--sun)}
-form{background:#fff;color:var(--ink);border-radius:18px;padding:24px}
-label{display:block;font-weight:800;font-size:15px;margin:12px 0 6px}
-input,select,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid var(--line);border-radius:10px}
-textarea{min-height:110px}
-button{margin-top:16px;width:100%;border:0;background:var(--sun);color:var(--navy);font-weight:900;font-size:18px;padding:15px;border-radius:999px;cursor:pointer}
-#fmsg{margin-top:12px;font-weight:800}
-footer{background:#081a25;color:#9fb2bc;font-size:15px;padding:30px 0}
-footer a{color:#d9e4ea}
+/* hero */
+.hero{padding-block:clamp(36px,6vw,84px) clamp(40px,6vw,88px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:900px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+h1{font:800 clamp(38px,5.4vw,66px)/1.04 Sora,Figtree,sans-serif;letter-spacing:-.035em;margin:0 0 22px;color:var(--ink)}
+h1 .mark{background:linear-gradient(180deg,transparent 62%,rgba(158,219,208,.8) 62%,rgba(158,219,208,.8) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;color:#14514B}
+.lede{font-size:clamp(17px,1.5vw,20px);color:var(--body);max-width:32em;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){.ctas .btn{flex:1 1 100%}}
+
+/* the technical panel */
+.panel{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:5/4;background:var(--deep);box-shadow:0 30px 60px -20px rgba(11,34,48,.45)}
+@media(max-width:900px){.panel{aspect-ratio:4/3;margin-top:8px}}
+.panel .bands{position:absolute;inset:0;background:linear-gradient(115deg,var(--deep) 0 34%,var(--bottle) 34% 58%,var(--glass) 58% 80%,var(--amber) 80%)}
+.panel .gridlines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.10) 1px,transparent 1px);background-size:28px 28px}
+.panel svg.traces{position:absolute;inset:0;width:100%;height:100%}
+.traces path{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.traces circle{fill:#fff}
+.traces .pulse{fill:var(--amber);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.traces .pulse{animation:none;opacity:1}}
+.status{position:absolute;left:6%;bottom:7%;width:min(330px,86%);border-radius:16px;padding:14px 16px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 18px 40px rgba(6,22,32,.35);color:var(--ink)}
+.status .top{display:flex;align-items:center;justify-content:space-between;gap:10px;font:500 12px/1.2 "JetBrains Mono",ui-monospace,monospace;color:#5d7480}
+.status .live{display:inline-flex;align-items:center;gap:6px;color:var(--bottle)}
+.status .live i{width:7px;height:7px;border-radius:50%;background:var(--bottle);box-shadow:0 0 0 3px rgba(47,138,126,.2)}
+.status b{display:block;font:700 16px/1.3 Figtree,sans-serif;margin:8px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.steps span{font-size:12.5px;font-weight:600;padding:6px 4px;border-radius:8px;background:#EEF6F4;color:var(--bottle);text-align:center;white-space:nowrap}
+.steps span.next{background:#FFF4E2;color:#9A5B12}
+
+/* the AI at work: a soft glow behind the panel, light running the traces, the card writing itself */
+.stage{position:relative}
+.stage::before{content:"";position:absolute;inset:-8% -6% -10%;z-index:-1;border-radius:40px;background:radial-gradient(45% 50% at 30% 40%,rgba(158,219,208,.55),transparent 70%),radial-gradient(40% 45% at 75% 65%,rgba(244,184,96,.35),transparent 70%),radial-gradient(35% 40% at 70% 20%,rgba(47,138,126,.35),transparent 70%);filter:blur(28px)}
+.traces .flow{stroke:#fff;stroke-width:2.6;stroke-dasharray:14 400;stroke-linecap:round;filter:drop-shadow(0 0 4px #9EDBD0);animation:flow 3.2s linear infinite}
+.traces .flow.b{animation-duration:4.1s;animation-delay:-1.3s}
+.traces .flow.c{animation-duration:2.7s;animation-delay:-.6s}
+@keyframes flow{from{stroke-dashoffset:414}to{stroke-dashoffset:0}}
+.status .ai{display:inline-flex;align-items:center;gap:6px}
+.status .ai svg{width:14px;height:14px}
+.status b{min-height:2.6em}
+.caret{display:inline-block;width:2px;height:1.05em;margin-left:2px;vertical-align:-2px;background:var(--bottle);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.steps span{transition:background .3s,color .3s}
+.steps span.wait{background:#F1F4F5;color:#9AA9B0}
+.steps span.on{background:#E2F3EF;color:#1F6F66}
+.steps span.ok{background:#FFF4E2;color:#9A5B12}
+@media(prefers-reduced-motion:reduce){.traces .flow{animation:none;stroke-dasharray:none;opacity:.35}.caret{animation:none}}
+
+/* proof row */
+.proof{margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.proof div{padding:18px 18px 0 0;font-weight:700;font-size:16px;line-height:1.35}
+.proof small{display:block;font-weight:500;font-size:14.5px;color:var(--body);margin-top:4px}
+@media(max-width:700px){.proof{grid-template-columns:minmax(0,1fr)}.proof div{padding:16px 0;border-bottom:1px solid var(--line)}}
+
+/* nav links on wider screens */
+nav.top .links{display:flex;align-items:center;gap:26px}
+nav.top .links a.tx{font-weight:600;font-size:15px;text-decoration:none;color:var(--body)}
+nav.top .links a.tx:hover{color:var(--ink)}
+@media(max-width:900px){nav.top .links a.tx{display:none}}
+
+/* shared section pieces */
+section{padding-block:clamp(56px,8vw,110px)}
+h2{font:800 clamp(30px,3.8vw,46px)/1.08 Sora,Figtree,sans-serif;letter-spacing:-.03em;margin:0 0 14px;color:var(--ink)}
+.sub{font-size:clamp(17px,1.4vw,19px);color:var(--body);max-width:36em;margin:0 0 clamp(30px,4vw,52px)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.head .sub{margin-bottom:0}
+@media(max-width:800px){.head{grid-template-columns:minmax(0,1fr)}}
+.gap{height:clamp(30px,4vw,52px)}
+
+/* what AI can do: a ruled list in three columns, not a wall of boxes */
+.can{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.can article{padding:26px 26px 28px 0;border-bottom:1px solid var(--line)}
+.can article:not(:nth-child(3n+1)){padding-left:26px;border-left:1px solid var(--line)}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,#E6F6F2,#C8ECE4);color:#1F6F66;margin-bottom:16px}
+.ico svg{width:22px;height:22px}
+.can h3{font:700 20px/1.25 Sora,Figtree,sans-serif;letter-spacing:-.015em;margin:0 0 8px}
+.can p{margin:0;color:var(--body);font-size:16.5px}
+.can .you{margin-top:12px;font-size:14.5px;font-weight:700;color:var(--bottle)}
+@media(max-width:900px){.can{grid-template-columns:repeat(2,minmax(0,1fr))}.can article:not(:nth-child(3n+1)){padding-left:0;border-left:0}.can article:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}}
+@media(max-width:600px){.can{grid-template-columns:minmax(0,1fr)}.can article:nth-child(even){padding-left:0;border-left:0}.can article{padding-right:0}}
+
+/* dark band cut on the diagonal */
+.deepband{position:relative;background:var(--deep);color:#EAF6F3;clip-path:polygon(0 clamp(28px,5vw,70px),100% 0,100% 100%,0 100%);margin-top:-1px;padding-top:clamp(90px,11vw,150px)}
+.deepband::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.deepband .wrap{position:relative;z-index:1}
+.deepband h2{color:#fff}
+.deepband .sub{color:#B9CFD3}
+.promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.promise div{padding-top:18px;border-top:2px solid var(--glass)}
+.promise div:nth-child(2){border-color:var(--bottle)}
+.promise div:nth-child(3){border-color:var(--amber)}
+.promise b{display:block;font:700 21px/1.25 Sora,Figtree,sans-serif;margin-bottom:6px;color:#fff}
+.promise span{color:#B9CFD3;font-size:16.5px}
+@media(max-width:760px){.promise{grid-template-columns:minmax(0,1fr)}}
+
+/* the system: framed screenshots */
+.sys{background:#F4F8F8}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 50px -24px rgba(11,34,48,.35);display:flex;flex-direction:column}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:#FBFDFD}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#D9E3E5}
+.shot img{display:block;width:100%;height:auto}
+.shot.crop img{aspect-ratio:16/9;object-fit:cover;object-position:top left}
+.shot figcaption{padding:16px 18px 18px}
+.shot figcaption b{display:block;font:700 18px/1.3 Sora,Figtree,sans-serif;margin-bottom:4px}
+.shot figcaption span{color:var(--body);font-size:15.5px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.wide{margin-bottom:clamp(16px,2.4vw,28px)}
+.note{font-size:14px;color:#6B8089;margin:14px 0 0}
+
+/* how it works */
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);counter-reset:s}
+.steps3 div{position:relative;padding:26px 24px 26px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+.steps3 div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;font:700 18px Sora,sans-serif;margin-bottom:14px}
+.steps3 b{display:block;font:700 20px/1.25 Sora,Figtree,sans-serif;margin-bottom:6px}
+.steps3 span{color:var(--body);font-size:16.5px}
+@media(max-width:760px){.steps3{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}}
+.facts{border-radius:20px;padding:24px;background:linear-gradient(150deg,#0E3340,#0B2230);color:#EAF6F3}
+.facts dl{margin:0;display:grid;gap:16px}
+.facts dt{font-size:13.5px;color:#9EDBD0;font-weight:600}
+.facts dd{margin:2px 0 0;font:700 17px/1.35 Figtree,sans-serif}
+.about p{font-size:17.5px;color:var(--body);margin:0 0 16px}
+.about p strong{color:var(--ink)}
+
+/* contact */
+.talk{position:relative;background:var(--ink);color:#EAF6F3;clip-path:polygon(0 0,100% clamp(28px,5vw,70px),100% 100%,0 100%);padding-top:clamp(90px,11vw,150px)}
+.talk h2{color:#fff}
+.talk .sub{color:#B9CFD3}
+.talk .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:800px){.talk .grid2{grid-template-columns:minmax(0,1fr)}}
+.reach{display:grid;gap:14px;margin-top:8px}
+.reach a{display:flex;flex-direction:column;text-decoration:none;padding:16px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04)}
+.reach a small{color:#9EDBD0;font-weight:600;font-size:13.5px}
+.reach a span{font:700 20px/1.3 Figtree,sans-serif;color:#fff;overflow-wrap:anywhere}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,30px)}
+label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+label:first-of-type{margin-top:0}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #D5DFE2;border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--bottle);outline-offset:1px;border-color:var(--bottle)}
+textarea{min-height:110px;resize:vertical}
+form button{margin-top:18px;width:100%;border:0;cursor:pointer;background:var(--ink);color:#fff;font:700 17px Figtree,sans-serif;padding:16px;border-radius:999px}
+form button:hover{background:#163A4C}
+#fmsg{margin-top:12px;font-weight:700;min-height:1.4em}
 .hp{position:absolute;left:-9999px}
+footer{background:#071820;color:#93A9B1;font-size:15px;padding-block:30px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+footer a{color:#D9E6EA}
 </style>
 </head>
 <body>
 
 <nav class="top"><div class="wrap">
-<a class="brand stencil" href="#">COASTAL MISSISSIPPI <span>SYSTEMS</span></a>
-<div class="links"><a href="#what">What AI can do</a><a href="#proof">See it working</a><a href="#how">How it works</a><a class="cta" href="#talk">Let's sit down</a></div>
+  <a class="logo" href="#" aria-label="Coastal Mississippi Systems, home">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs><linearGradient id="g1" x1="8" y1="6" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#D8F4EE"/><stop offset=".45" stop-color="#7CC9BC"/><stop offset="1" stop-color="#1E6F68"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      <path d="M14 10C22 3 40 2 50 9c8 6 10 18 8 29-2 12-11 20-24 21C20 60 8 53 5 40 2 28 6 17 14 10z" fill="url(#g1)"/>
+      <path d="M16 14c6-6 18-8 26-4-9 0-18 3-24 10-2 2-4 1-2-6z" fill="url(#g2)"/>
+      <path d="M9 38c7-4 13-4 20 0s14 4 20 0 7-3 10-2" fill="none" stroke="#0B2230" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <span><span class="name">Coastal Mississippi</span><span class="sys">Systems</span></span>
+  </a>
+  <div class="links"><a class="tx" href="#what">What it does</a><a class="tx" href="#system">The system</a><a class="tx" href="#how">How it works</a><a class="btn dark" href="#talk">Let's sit down</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
-<div>
-<div class="kicker">Gulfport, Mississippi · AI for local business</div>
-<h1>I put <em>AI to work</em> for Gulf Coast businesses.</h1>
-<p class="lede">Your online store, your listings, your customer replies, your weekly numbers. Built and run with AI, checked by a person before anything reaches your customers. One local guy, not an agency.</p>
-<a class="btn sun" href="#talk">Let's sit down for 20 minutes</a>
-<a class="btn ghost" href="#proof">See the system I run every day</a>
-<div class="facts">
-<div class="fact">Built a salvage yard's online parts operation from scratch</div>
-<div class="fact">Registered Shopify Partner</div>
-<div class="fact">Every claim checked. Nothing guessed.</div>
-</div>
-</div>
-<div class="plate"><div class="pl-top"><span>MODEL CMS-01</span><span>EST. 2026</span></div><div class="pl-name">COASTAL<br>MISSISSIPPI</div><div class="pl-sys"><span>SYSTEMS</span><i></i></div><div class="pl-bot">GULFPORT · MISSISSIPPI · USA</div></div>
+  <div class="grid">
+    <div>
+      <h1>AI that works for <span class="mark">Gulf Coast</span> businesses.</h1>
+      <p class="lede">Online stores, listings, customer replies and weekly reports, built and run with AI and checked by a person before anything reaches your customers. Based in Gulfport, not a faraway agency.</p>
+      <div class="ctas">
+        <a class="btn dark" href="#talk">Sit down for 20 minutes</a>
+        <a class="btn line" href="#system">See the system</a>
+      </div>
+    </div>
+    <div class="stage"><div class="panel" role="img" aria-label="Illustration: the system taking an item from photos to a checked, ready listing">
+      <div class="bands"></div>
+      <div class="gridlines"></div>
+      <svg class="traces" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M0 92H120L150 62H300L330 92H500"/>
+        <path d="M0 150H70L100 180H210"/>
+        <path d="M500 168H420L392 140H330"/>
+        <path d="M150 62V20M300 62V34H380"/>
+        <circle cx="120" cy="92" r="4"/><circle cx="330" cy="92" r="4"/><circle cx="330" cy="140" r="4"/><circle cx="150" cy="20" r="4"/><circle cx="380" cy="34" r="4"/>
+        <circle class="pulse" cx="210" cy="180" r="6"/>
+        <path class="flow" d="M0 92H120L150 62H300L330 92H500"/>
+        <path class="flow b" d="M0 150H70L100 180H210"/>
+        <path class="flow c" d="M500 168H420L392 140H330"/>
+      </svg>
+      <div class="status">
+        <div class="top"><span class="ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z" fill="#2F8A7E"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="#F4B860"/></svg>AI at work</span><span class="live"><i></i>Running</span></div>
+        <b><span id="say">Listing drafted. Waiting for your OK.</span><span class="caret"></span></b>
+        <div class="steps"><span id="s1">Identified</span><span id="s2">Priced</span><span id="s3">Your OK</span></div>
+      </div>
+    </div></div>
+  </div>
+  <div class="proof">
+    <div>Inventory systems, designed and managed<small>From intake to the online sale</small></div>
+    <div>Registered Shopify Partner<small>Stores built and handed over</small></div>
+    <div>Every claim checked<small>Nothing guessed, ever</small></div>
+  </div>
 </div></header>
 
 <section id="what"><div class="wrap">
-<div class="kicker" style="color:var(--sea)">What AI can do for your business</div>
-<h2>The work that eats your week, done faster.</h2>
-<p class="sub">AI is good at the repetitive stuff: writing, sorting, looking things up, keeping track. I set it up around how your business already runs, so you don't have to learn a new system.</p>
-<div class="grid3">
-<div class="card"><span class="tag">Sell</span><h3>Sell online, even after you close</h3><p>A real online store with your name on it, kept in sync with eBay and Facebook so nothing sells twice.</p><div class="you">You: keep doing what you do.</div></div>
-<div class="card"><span class="tag">List</span><h3>Listings written for you</h3><p>Snap photos. AI identifies the item, researches it, and drafts the title, details and price. I check it before it goes live.</p><div class="you">You: take the photos.</div></div>
-<div class="card"><span class="tag">Reply</span><h3>Answer customers faster</h3><p>Questions from your website, email and Facebook get a drafted answer in seconds, using your prices and policies.</p><div class="you">You: read it and hit send.</div></div>
-<div class="card"><span class="tag">Know</span><h3>Know your numbers</h3><p>A short weekly report in plain English: what sold, what didn't, what's sitting too long, and what to do about it.</p><div class="you">You: read it with your coffee.</div></div>
-<div class="card"><span class="tag">Found</span><h3>Get found on Google</h3><p>Your products on Google Shopping and your business profile kept up to date, so people nearby find you first.</p><div class="you">You: answer the phone.</div></div>
-<div class="card"><span class="tag">Office</span><h3>Paperwork and follow-ups</h3><p>Quotes, invoices, reorder reminders and "just checking in" messages drafted and tracked so nothing slips.</p><div class="you">You: approve and move on.</div></div>
-</div>
+  <div class="head"><h2>The work that eats your week, done faster.</h2><p class="sub">AI is good at the repetitive work: writing, sorting, looking things up, keeping track. It gets set up around how your business already runs, so there's no new system to learn.</p></div>
+  <div class="gap"></div>
+  <div class="can"><article><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16l-1.5 11a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7z"/><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/></svg></div><h3>Sell online, even after you close</h3><p>A real online store with your name on it, kept in sync with eBay and Facebook so nothing sells twice.</p><div class="you">You: keep doing what you do.</div></article><article><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 16l4.5-4 3.5 3 2.5-2 5.5 4"/></svg></div><h3>Listings written for you</h3><p>Snap photos. AI identifies the item, researches it, and drafts the title, details and price. A person checks it before it goes live.</p><div class="you">You: take the photos.</div></article><article><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H10l-4 3v-3H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z"/><path d="M8 10h8M8 13h5"/></svg></div><h3>Answer customers faster</h3><p>Questions from your website, email and Facebook get a drafted answer in seconds, using your prices and policies.</p><div class="you">You: read it and hit send.</div></article><article><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></div><h3>Know your numbers</h3><p>A short weekly report in plain English: what sold, what didn't, what's sitting too long, and what to do about it.</p><div class="you">You: read it with your coffee.</div></article><article><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div><h3>Get found on Google</h3><p>Your products on Google Shopping and your business profile kept up to date, so people nearby find you first.</p><div class="you">You: answer the phone.</div></article><article><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4M9 13l2 2 4-4"/></svg></div><h3>Paperwork and follow-ups</h3><p>Quotes, invoices, reorder reminders and check-in messages drafted and tracked so nothing slips.</p><div class="you">You: approve and move on.</div></article></div>
 </div></section>
 
-<section class="dark"><div class="wrap">
-<div class="kicker">How I use AI</div>
-<h2>AI does the heavy lifting. A person checks everything.</h2>
-<p class="sub">That's the whole difference between AI that helps your business and AI that embarrasses it.</p>
-<div class="promise">
-<div><b>Nothing gets guessed</b><span>If something can't be confirmed, it gets flagged, not made up.</span></div>
-<div><b>You stay in charge</b><span>Nothing reaches a customer without a person signing off.</span></div>
-<div><b>Built around you</b><span>Your way of working stays. The system fits it, not the other way around.</span></div>
-</div>
+<section class="deepband"><div class="wrap">
+  <h2>AI does the heavy lifting. A person checks everything.</h2>
+  <p class="sub">That's the difference between AI that helps your business and AI that embarrasses it.</p>
+  <div class="promise">
+    <div><b>Nothing gets guessed</b><span>If something can't be confirmed, it gets flagged, not made up.</span></div>
+    <div><b>You stay in charge</b><span>Nothing reaches a customer without a person signing off.</span></div>
+    <div><b>Built around you</b><span>Your way of working stays. The system fits it, not the other way around.</span></div>
+  </div>
 </div></section>
 
-<section class="sand" id="proof"><div class="wrap">
-<div class="kicker" style="color:var(--sea)">See it working · Bilge Rat Salvage Co.</div>
-<h2>The system I built and run every day.</h2>
-<p class="sub">At a Gulf Coast salvage yard I built the whole online parts operation with AI: from a part coming off an engine to a sale on eBay and our own store. Here's what it looks like.</p>
-
-<div class="shot wide"><img src="br-store.jpg" alt="Bilge Rat Salvage Co. online store home page"><div class="cap"><b>Our own store, synced with eBay</b><span>bilgeratsalvageco.com: a Shopify store approved for Google Shopping, kept in step with eBay so a part never sells twice.</span></div></div>
-
-<div class="grid2">
-<div class="shot"><img src="br-ident.jpg" alt="AI part identification screen with photos and evidence"><div class="cap"><b>AI identifies the part</b><span>Phone photos go in. AI reads the markings, researches the part and lays out the evidence for each fact.</span></div></div>
-<div class="shot"><img src="br-rules.jpg" alt="Evidence rules for what counts as verified"><div class="cap"><b>Rules decide what's verified</b><span>A part number has to be seen, not guessed. Anything that doesn't meet the rule gets flagged for a closer look.</span></div></div>
-<div class="shot"><img src="br-review.jpg" alt="Review queue before listing"><div class="cap"><b>A person reviews before it lists</b><span>Every listing waits in a review queue. Nothing goes live until it's checked.</span></div></div>
-<div class="shot"><img src="br-engines.jpg" alt="Engine teardown tracking"><div class="cap"><b>Every engine tracked from teardown</b><span>Each engine gets a number; every part pulled from it is tracked through cleaning, photos and shelving.</span></div></div>
-</div>
-<div class="shot wide" style="margin-top:24px;max-width:760px;margin-left:auto;margin-right:auto"><img src="br-listing-full.jpg" alt="Finished product listing on the Bilge Rat store"><div class="cap"><b>The finished listing</b><span>Real photos of the actual part, the right part number, an honest condition. Written so buyers know exactly what they're getting.</span></div></div>
-<div class="shot"><img src="br-locker.jpg" alt="Parts Locker catalog sorted by system and brand"><div class="cap"><b>A catalog people can actually shop</b><span>The Parts Locker: everything sorted by system and by brand, so a buyer finds the right part in a few clicks.</span></div></div>
+<section class="sys" id="system"><div class="wrap">
+  <div class="head"><h2>The system, working every day.</h2><p class="sub">A complete parts operation built and run on AI: from an item coming in the door to a sale on eBay and its own online store. Here's what it looks like.</p></div>
+  <div class="gap"></div>
+  <figure class="shot wide"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/br-store.jpg" alt="The online parts store, synced with eBay" width="1520" height="695" loading="lazy"><figcaption><b>Its own store, synced with eBay</b><span>A Shopify store approved for Google Shopping, kept in step with eBay so an item never sells twice.</span></figcaption></figure>
+  <div class="two">
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/br-ident.jpg" alt="AI part identification with photos and evidence" width="1290" height="685" loading="lazy"><figcaption><b>AI identifies the item</b><span>Phone photos go in. AI reads the markings, researches the part and lays out the evidence for each fact.</span></figcaption></figure>
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/br-rules.jpg" alt="The rules for what counts as verified" width="1290" height="242" loading="lazy"><figcaption><b>Rules decide what's verified</b><span>A part number has to be seen, not guessed. Anything that falls short gets flagged for a closer look.</span></figcaption></figure>
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/br-review.jpg" alt="The review queue before listing" width="1320" height="695" loading="lazy"><figcaption><b>A person reviews before it lists</b><span>Every listing waits in a review queue. Nothing goes live until it's checked.</span></figcaption></figure>
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="br-engines.jpg" alt="Tracking every engine from teardown" width="660" height="640" loading="lazy"><figcaption><b>Every source tracked</b><span>Each engine gets a number, and every part pulled from it is tracked through cleaning, photos and shelving.</span></figcaption></figure>
+  </div>
 </div></section>
 
 <section><div class="wrap">
-<div class="kicker" style="color:var(--sea)">A store built for a local auto recycler</div>
-<h2>Built from a real yard's inventory, as a preview.</h2>
-<p class="sub">For a Gulf Coast auto recycler I built a preview of what their online business could look like, using their real parts. It shows what I'd build for a business like yours.</p>
-<div class="grid2">
-<div class="shot"><img src="yard-shops.jpg" alt="Repair shop portal preview"><div class="cap"><b>A portal for repair shops</b><span>Body and repair shops search by VIN, order after hours and reorder in one click.</span></div></div>
-<div class="shot"><img src="yard-garage.jpg" alt="Customer garage preview"><div class="cap"><b>"My Garage" for customers</b><span>Customers save their vehicle and only see parts that fit it.</span></div></div>
-<div class="shot"><img src="yard-grid.jpg" alt="Parts grid with prices and fitment"><div class="cap"><b>Parts that show what they fit</b><span>Every part shows the vehicles it fits and a fair price, right up front.</span></div></div>
-<div class="shot"><img src="yard-part.jpg" alt="Part page with fit check"><div class="cap"><b>A fit check before they buy</b><span>Fewer returns, fewer "does this fit my truck?" phone calls.</span></div></div>
-</div>
+  <div class="head"><h2>A preview, built from a real yard's inventory.</h2><p class="sub">A concept made for a local auto recycler, using their real listings, to show what their online business could look like. It's the kind of thing that gets built for you.</p></div>
+  <div class="gap"></div>
+  <div class="two">
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/bx-shops.jpg" alt="Repair shop portal preview" width="1280" height="760" loading="lazy"><figcaption><b>A portal for repair shops</b><span>Shops search by VIN, order after hours and reorder in one click.</span></figcaption></figure>
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/bx-garage.jpg" alt="My Garage preview" width="1280" height="760" loading="lazy"><figcaption><b>"My Garage" for customers</b><span>Customers save their vehicle and only see parts that fit it.</span></figcaption></figure>
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/bx-grid.jpg" alt="Parts grid with fit and price" width="1160" height="455" loading="lazy"><figcaption><b>Parts that show what they fit</b><span>Every part shows the vehicles it fits and a fair price up front.</span></figcaption></figure>
+    <figure class="shot crop"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/bx-part.jpg" alt="Part page with a fit check" width="1160" height="515" loading="lazy"><figcaption><b>A fit check before they buy</b><span>Fewer returns, fewer "does this fit my truck?" calls.</span></figcaption></figure>
+  </div>
+  <p class="note">Concept preview only. The auto recycler shown is not a client.</p>
 </div></section>
 
-<section class="sand" id="how"><div class="wrap">
-<div class="kicker" style="color:var(--sea)">How it works</div>
-<h2>Simple. Local. No runaround.</h2>
-<p class="sub">I'm one person working with a few businesses closely, not a call center. You'll always know who's doing the work.</p>
-<div class="steps">
-<div><b>We sit down for 20 minutes</b><span>At your place, or on a video call if that's easier. You tell me how things run today and where the time goes. No pitch deck.</span></div>
-<div><b>I build it around you</b><span>I set up the AI to fit how you already work. You see it working on your own products before you commit.</span></div>
-<div><b>I run it with you</b><span>One monthly price, agreed after we talk. I keep it running, keep checking the work, and tell you what's selling.</span></div>
-</div>
+<section class="sys" id="how"><div class="wrap">
+  <h2>Simple. Local. No runaround.</h2>
+  <p class="sub">A small number of businesses, worked with closely. You'll always know who's doing the work.</p>
+  <div class="steps3">
+    <div><b>Sit down for 20 minutes</b><span>At your place, or on a video call. You walk through how things run today and where the time goes. No pitch deck.</span></div>
+    <div><b>It gets built around you</b><span>The AI is set up to fit how you already work. You see it running on your own products before you commit.</span></div>
+    <div><b>It runs with you</b><span>One monthly price, agreed after the sit-down. The work keeps getting checked, and you hear what's selling.</span></div>
+  </div>
 </div></section>
 
 <section><div class="wrap about">
-<div class="plate small"><div class="pl-top"><span>MODEL CMS-01</span><span>EST. 2026</span></div><div class="pl-name">COASTAL<br>MISSISSIPPI</div><div class="pl-sys"><span>SYSTEMS</span><i></i></div><div class="pl-bot">GULFPORT · MISSISSIPPI · USA</div></div>
-<div>
-<div class="kicker" style="color:var(--sea)">Who you'd be working with</div>
-<h2>Demian San Martin</h2>
-<p>I managed a boatyard, ran my own trucking authority and sold art. Today I handle a salvage yard's online parts business. I got into AI on the road, listening to podcasts between loads, and I've been building with it for about three years.</p>
-<p>I build working software with AI. The parts system, its store and this site were all coded that way: I plan it, direct the AI that writes the code, test it on real work and run it every day. I can work inside whatever system you already use, or build the piece that's missing. That's what I'd do for you.</p>
-<p><b>Gulfport, Mississippi.</b> Close enough to sit down in person anywhere from Mobile to New Orleans.</p>
-</div>
+  <div class="facts"><dl>
+    <div><dt>Founder</dt><dd>Demian San Martin</dd></div>
+    <div><dt>Based in</dt><dd>Gulfport, Mississippi</dd></div>
+    <div><dt>Covers</dt><dd>Mobile to New Orleans, in person</dd></div>
+    <div><dt>Credentials</dt><dd>Registered Shopify Partner</dd></div>
+  </dl></div>
+  <div>
+    <h2>Who you'd be working with.</h2>
+    <p>I've managed a boatyard, run my own trucking authority and worked in the art world. I got into AI on the road, listening to podcasts between loads, and I've been building with it for about three years.</p>
+    <p>I build working software with AI. A full parts management system, its online store and this site were all made that way: I plan it, direct the AI that writes the code, test it on real work and run it every day. I can work inside whatever system you already use, or build the piece that's missing.</p>
+    <p><strong>Coastal Mississippi Systems is local.</strong> Close enough to sit down in person anywhere from Mobile to New Orleans.</p>
+  </div>
 </div></section>
 
-<section class="dark" id="talk"><div class="wrap contact">
-<div>
-<div class="kicker">Let's sit down</div>
-<h2>20 minutes. No pressure.</h2>
-<p class="sub">Tell me a little about your business and when works for you. I'll get back to you the same day.</p>
-<p class="big">Call or text: <a href="tel:+12282136992">228-213-6992</a></p>
-<p class="big" style="font-size:20px">Email: <a href="mailto:Demian@cmsgulfcoast.com">Demian@cmsgulfcoast.com</a></p>
-</div>
-<form id="cmsform" novalidate>
-<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
-<label for="f1">Your name *</label><input id="f1" name="fullname" autocomplete="name">
-<label for="f2">Business name</label><input id="f2" name="business" autocomplete="organization">
-<label for="f3">Email</label><input id="f3" name="email" type="email" autocomplete="email">
-<label for="f4">Phone</label><input id="f4" name="phone" type="tel" autocomplete="tel">
-<label for="f5">What eats most of your week?</label><textarea id="f5" name="note"></textarea>
-<button type="submit">Let's sit down</button>
-<div id="fmsg" role="status"></div>
-</form>
+<section class="talk" id="talk"><div class="wrap grid2">
+  <div>
+    <h2>20 minutes. No pressure.</h2>
+    <p class="sub">Tell us a little about your business and when works for you. You'll hear back the same day.</p>
+    <div class="reach">
+      <a href="tel:+12282136992"><small>Call or text</small><span>228-213-6992</span></a>
+      <a href="mailto:Demian@cmsgulfcoast.com"><small>Email</small><span>Demian@cmsgulfcoast.com</span></a>
+    </div>
+  </div>
+  <form id="cmsform" novalidate>
+    <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label for="f1">Your name *</label><input id="f1" name="fullname" autocomplete="name">
+    <label for="f2">Business name</label><input id="f2" name="business" autocomplete="organization">
+    <label for="f3">Email</label><input id="f3" name="email" type="email" autocomplete="email">
+    <label for="f4">Phone</label><input id="f4" name="phone" type="tel" autocomplete="tel">
+    <label for="f5">What eats most of your week?</label><textarea id="f5" name="note"></textarea>
+    <button type="submit">Request a sit-down</button>
+    <div id="fmsg" role="status"></div>
+  </form>
 </div></section>
 
 <footer><div class="wrap">
-Coastal Mississippi Systems · Demian San Martin · Gulfport, Mississippi · Registered Shopify Partner<br>
-<a href="/portfolio/">Portfolio</a> · <a href="/resume/">Resume</a> · <a href="https://bilgeratsalvageco.com/">Bilge Rat store</a>
+  <span>Coastal Mississippi Systems · Gulfport, Mississippi · Registered Shopify Partner</span>
+  <span><a href="/portfolio/">Portfolio</a> · <a href="/resume/">Resume</a></span>
 </div></footer>
 
+
+<script>{
+const lines=[
+  ["Reading the markings in 6 photos","wait","wait","wait"],
+  ["Part number found. Checking prices","on","wait","wait"],
+  ["Priced from 14 real sales","on","on","wait"],
+  ["Listing drafted. Waiting for your OK.","on","on","ok"]];
+const say=document.getElementById('say'),st=[1,2,3].map(n=>document.getElementById('s'+n));
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let i=0;
+function show(k){const L=lines[k];st.forEach((e,j)=>{e.className=L[j+1]});
+  if(still){say.textContent=L[0];return}
+  let n=0;say.textContent='';const t=setInterval(()=>{n+=1;say.textContent=L[0].slice(0,n);if(n>=L[0].length)clearInterval(t)},32)}
+function next(){show(i);const hold=i===3?4500:2600;i=(i+1)%lines.length;setTimeout(next,hold)}
+if(!still)next();else show(3);
+}</script>
+<script>{
+const W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
+const f=document.getElementById('cmsform'),m=document.getElementById('fmsg');
+f.addEventListener('submit',e=>{e.preventDefault();const E=n=>(f.elements[n].value||'').trim();
+ if(E('_honey'))return;
+ if(!E('fullname')||!(E('email')||E('phone'))){m.style.color='#9A5B12';m.textContent='Add your name and an email or phone number.';return}
+ m.style.color='#0B2230';m.textContent='Sending...';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:W3K,subject:'New sit-down request from the Coastal Mississippi Systems page',from_name:'Coastal Mississippi Systems page',name:E('fullname'),business:E('business'),email:E('email'),phone:E('phone'),message:E('note')})})
+ .then(r=>r.json()).then(j=>{if(!j.success)throw 0;m.style.color='#1F6F66';m.textContent='Request received. You will hear back today.';f.reset()})
+ .catch(()=>{m.style.color='#B3261E';m.textContent='Not sent. Call or text 228-213-6992, or email Demian@cmsgulfcoast.com.'})});
+}</script>
 <script>window.CSMS_PAGE="Coastal Mississippi Systems page";
 var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
 (function(){try{
@@ -271,17 +403,6 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
   evs.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});
 }catch(e){}})();
 
-</script>
-<script>
-var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
-(function(){var f=document.getElementById('cmsform'),m=document.getElementById('fmsg');
-f.addEventListener('submit',function(e){e.preventDefault();var E=function(n){return (f.elements[n].value||'').trim()};
-if(E('_honey'))return;
-if(!E('fullname')||!(E('email')||E('phone'))){m.style.color='#f2a33a';m.textContent='Please add your name and an email or phone number.';return}
-m.style.color='#13202a';m.textContent='Sending...';
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:W3K,subject:'New sit-down request from the Coastal Mississippi Systems page',from_name:'Coastal Mississippi Systems page',name:E('fullname'),business:E('business'),email:E('email'),phone:E('phone'),message:E('note')})})
-.then(function(r){return r.json()}).then(function(j){if(j.success){m.style.color='#1f8a8a';m.textContent='Got it. I\'ll get back to you today. - Demian';f.reset()}else throw 0})
-.catch(function(){m.style.color='#b3261e';m.innerHTML='That didn\'t send. Please call or text 228-213-6992, or email <a href="mailto:Demian@cmsgulfcoast.com">Demian@cmsgulfcoast.com</a>.'})});})();
 </script>
 </body>
 </html>
