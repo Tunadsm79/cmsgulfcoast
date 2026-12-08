@@ -24,5 +24,3 @@
 ## Pages
 - Home: https://cmsgulfcoast.com/
 - Questions: https://cmsgulfcoast.com/#faq
-- Portfolio: https://cmsgulfcoast.com/portfolio/
-- Resume: https://cmsgulfcoast.com/resume/
