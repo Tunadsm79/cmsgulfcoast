@@ -13,6 +13,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0B2230">
 
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -30,7 +31,7 @@ a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
 
 /* top bar */
-nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none}
 .logo svg{flex:none;width:34px;height:34px}
@@ -140,7 +141,7 @@ h2{font:800 clamp(30px,3.8vw,46px)/1.08 Sora,Figtree,sans-serif;letter-spacing:-
 @media(max-width:760px){.promise{grid-template-columns:minmax(0,1fr)}}
 
 /* the system: framed screenshots */
-.sys{background:#F4F8F8}
+.tint{background:#F4F8F8}
 .shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 50px -24px rgba(11,34,48,.35);display:flex;flex-direction:column}
 .shot .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:#FBFDFD}
 .shot .bar i{width:9px;height:9px;border-radius:50%;background:#D9E3E5}
@@ -195,6 +196,14 @@ form button:hover{background:#163A4C}
 footer{background:#071820;color:#93A9B1;font-size:15px;padding-block:30px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
 footer a{color:#D9E6EA}
+
+/* the seam between the top and the rest: the panel's bands, carried across the page */
+.seam{display:flex;align-items:center;gap:18px;padding-block:0 4px}
+.seam .rule{flex:1;height:6px;border-radius:6px;background:linear-gradient(115deg,var(--deep) 0 34%,var(--bottle) 34% 58%,var(--glass) 58% 80%,var(--amber) 80%)}
+.seam .tag{flex:none;font:700 14px/1 Sora,Figtree,sans-serif;letter-spacing:-.01em;color:var(--bottle);display:inline-flex;align-items:center;gap:8px}
+.seam .tag svg{width:16px;height:16px}
+#what{padding-top:clamp(36px,5vw,64px)}
+.hero{padding-bottom:clamp(28px,4vw,52px)}
 </style>
 </head>
 <body>
@@ -251,6 +260,7 @@ footer a{color:#D9E6EA}
   </div>
 </div></header>
 
+<div class="wrap seam" aria-hidden="true"><span class="rule"></span><span class="tag"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z" fill="#2F8A7E"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="#F4B860"/></svg>What AI does for you</span><span class="rule"></span></div>
 <section id="what"><div class="wrap">
   <div class="head"><h2>The work that eats your week, done faster.</h2><p class="sub">AI is good at the repetitive work: writing, sorting, looking things up, keeping track. It gets set up around how your business already runs, so there's no new system to learn.</p></div>
   <div class="gap"></div>
@@ -267,7 +277,7 @@ footer a{color:#D9E6EA}
   </div>
 </div></section>
 
-<section class="sys" id="system"><div class="wrap">
+<section class="tint" id="system"><div class="wrap">
   <div class="head"><h2>The system, working every day.</h2><p class="sub">A complete parts operation built and run on AI: from an item coming in the door to a sale on eBay and its own online store. Here's what it looks like.</p></div>
   <div class="gap"></div>
   <figure class="shot wide"><div class="bar"><i></i><i></i><i></i></div><img src="portfolio/br-store.jpg" alt="The online parts store, synced with eBay" width="1520" height="695" loading="lazy"><figcaption><b>Its own store, synced with eBay</b><span>A Shopify store approved for Google Shopping, kept in step with eBay so an item never sells twice.</span></figcaption></figure>
@@ -291,7 +301,7 @@ footer a{color:#D9E6EA}
   <p class="note">Concept preview only. The auto recycler shown is not a client.</p>
 </div></section>
 
-<section class="sys" id="how"><div class="wrap">
+<section class="tint" id="how"><div class="wrap">
   <h2>Simple. Local. No runaround.</h2>
   <p class="sub">A small number of businesses, worked with closely. You'll always know who's doing the work.</p>
   <div class="steps3">
