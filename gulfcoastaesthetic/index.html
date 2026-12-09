@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cmsgulfcoast.com/gulfcoastaesthetic/">
+<meta property="og:title" content="Gulf Coast Aesthetic Center · Your new website preview">
+<meta property="og:description" content="A private preview built for Dr. Wyble's practice: clear prices, online booking, virtual consults and an AI front desk.">
+<meta property="og:image" content="https://cmsgulfcoast.com/gulfcoastaesthetic/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Gulf Coast Aesthetic Center · Preview</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/600.css">
+<style>
+:root{--steel:#2D5D7B;--navy:#263A6A;--sage:#E5E9E2;--sage2:#F3F5F1;--ink:#1F2B38;--sub:#4E6A80;--line:#DCE2DA;--gold:#B08D57;--white:#fff;--ok:#2F7D55}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.6 Poppins,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+img{display:block;max-width:100%}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em;color:var(--navy)}
+.kick{margin:0 0 10px;font:600 12px Poppins,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--steel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border:1.5px solid var(--navy);background:var(--navy);color:#fff;font:600 14px Poppins,sans-serif;letter-spacing:.04em;text-decoration:none;cursor:pointer;border-radius:0}
+.btn:hover{background:var(--steel);border-color:var(--steel)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.light{background:#fff;color:var(--navy);border-color:#fff}
+.pv{background:var(--sage);color:var(--sub);font-size:12.5px;text-align:center;padding:7px 12px}
+.pv b{color:var(--navy)}
+
+/* header */
+header.hd{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.hd .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.ring{width:44px;height:44px;border-radius:50%;border:3px solid #2E8FC4;border-right-color:transparent;transform:rotate(-30deg);flex:none}
+.logo .t b{display:block;font:500 20px/1.05 "Playfair Display",serif;color:var(--navy)}
+.logo .t small{display:block;font:500 10.5px Poppins,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin-top:3px}
+.tabs{display:flex;gap:4px}
+.tabs a{padding:9px 14px;font:500 14px Poppins,sans-serif;color:var(--sub);text-decoration:none;border-bottom:2px solid transparent}
+.tabs a.on{color:var(--navy);border-bottom-color:var(--steel)}
+@media(max-width:900px){.hd .w{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px}.tabs{order:3;width:100%;overflow-x:auto}.tabs a{flex:none;padding:8px 10px}.hd .btn{padding:10px 14px;font-size:13px}}
+
+/* site nav (inside site view) */
+.snav{background:var(--sage2);border-bottom:1px solid var(--line)}
+.snav .w{display:flex;gap:26px;overflow-x:auto;padding-top:12px;padding-bottom:12px}
+.snav a{flex:none;font:500 14px Poppins,sans-serif;color:var(--navy);text-decoration:none}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#fff,var(--sage2))}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:54px;padding-bottom:54px}
+.hero h1{font-size:clamp(36px,4.6vw,58px);line-height:1.08}
+.hero h1 em{font-style:italic;color:var(--steel)}
+.hero p.lead{font-size:18px;color:var(--sub);margin:18px 0 26px;max-width:560px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.portrait{position:relative}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 20%;box-shadow:0 24px 50px rgba(38,58,106,.18)}
+.portrait .cap{position:absolute;left:-22px;bottom:26px;background:#fff;padding:14px 18px;box-shadow:0 12px 30px rgba(38,58,106,.16);border-left:3px solid var(--steel)}
+.portrait .cap b{display:block;font:500 18px "Playfair Display",serif;color:var(--navy)}
+.portrait .cap span{font-size:13px;color:var(--sub)}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.trust .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:18px 14px;text-align:center;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font:500 19px "Playfair Display",serif;color:var(--navy)}
+.trust span{font-size:13px;color:var(--sub)}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;gap:30px;padding-top:34px}.portrait .cap{left:12px}.trust .w{grid-template-columns:1fr 1fr}.trust div:nth-child(2){border-right:0}.trust div{border-bottom:1px solid var(--line)}}
+
+section.s{padding:64px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.sh h2{font-size:clamp(28px,3.2vw,40px)}
+.sh p{margin:6px 0 0;color:var(--sub);max-width:620px}
+
+/* treatments */
+.tx{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tc{background:#fff;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.tc:hover{box-shadow:0 16px 36px rgba(38,58,106,.12);transform:translateY(-2px)}
+.tc .ic{width:42px;height:42px;background:var(--sage);display:flex;align-items:center;justify-content:center;color:var(--steel);font:500 20px "Playfair Display",serif;margin-bottom:14px}
+.tc h3{font-size:22px;margin-bottom:6px}
+.tc p{margin:0 0 14px;color:var(--sub);font-size:14.5px}
+.tc ul{list-style:none;margin:0 0 18px;padding:0;font-size:14px}
+.tc li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.tc li b{font-weight:600;color:var(--navy);white-space:nowrap}
+.tc .go{margin-top:auto;font:600 13.5px Poppins,sans-serif;color:var(--steel);text-decoration:none;letter-spacing:.03em}
+@media(max-width:900px){.tx{grid-template-columns:1fr}}
+
+/* area band */
+.band{background:var(--steel);color:#fff}
+.band .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.band h2{color:#fff;font-size:clamp(28px,3.2vw,40px)}
+.band p{color:#E4EEF5}
+.band .pts{display:grid;gap:12px}
+.band .pt{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:16px 18px}
+.band .pt b{display:block;color:#fff;font-weight:600}
+.band .pt span{color:#DCE8F1;font-size:14.5px}
+@media(max-width:860px){.band .w{grid-template-columns:1fr}}
+
+/* doctor */
+.doc .dw{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.doc img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 15%}
+.doc h2{font-size:clamp(30px,3.4vw,42px)}
+.doc .q{font:500 italic 20px/1.5 "Playfair Display",serif;color:var(--steel);margin:16px 0 18px;border-left:3px solid var(--sage);padding-left:16px}
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.cred div{background:var(--sage2);padding:14px 16px;font-size:14px;color:var(--sub)}
+.cred b{display:block;color:var(--navy);font-weight:600;font-size:14.5px}
+.team2{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin-top:44px;background:var(--sage2);padding:22px}
+.team2 img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media(max-width:860px){.doc .dw,.team2,.cred{grid-template-columns:1fr}}
+
+/* booking */
+.book{background:var(--sage2)}
+.bk{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:#fff;box-shadow:0 20px 46px rgba(38,58,106,.13)}
+.bk .l{background:var(--navy);color:#fff;padding:34px}
+.bk .l h2{color:#fff;font-size:32px}
+.bk .l p{color:#D6DEEC;font-size:15px}
+.bk .l ol{margin:18px 0 0;padding-left:18px;color:#D6DEEC;font-size:14.5px}
+.bk .r{padding:30px}
+.step{display:none}.step.on{display:block}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);padding:14px 16px;margin-bottom:10px;cursor:pointer;font:500 15px Poppins,sans-serif;color:var(--ink)}
+.opt small{display:block;color:var(--sub);font-weight:400;font-size:13px}
+.opt b{color:var(--steel);font-weight:600;font-size:14px;white-space:nowrap}
+.opt:hover,.opt.sel{border-color:var(--steel);background:var(--sage2)}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:6px 0 14px}
+.days button,.slots button{border:1.5px solid var(--line);background:#fff;padding:10px 4px;font:500 13.5px Poppins,sans-serif;cursor:pointer;color:var(--ink)}
+.days button small{display:block;color:var(--sub);font-size:11.5px}
+.days button.sel,.slots button.sel{border-color:var(--steel);background:var(--steel);color:#fff}
+.days button.sel small{color:#E4EEF5}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.fld{display:grid;gap:10px;margin-bottom:14px}
+.fld input{font:15px Poppins,sans-serif;padding:12px 14px;border:1.5px solid var(--line);width:100%}
+.muted{color:var(--sub);font-size:13px}
+.done{text-align:center;padding:30px 10px}
+.done .ck{width:56px;height:56px;border-radius:50%;background:var(--ok);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 12px}
+@media(max-width:860px){.bk{grid-template-columns:1fr}.slots{grid-template-columns:repeat(3,1fr)}}
+
+/* footer */
+footer{background:var(--sage);color:var(--sub);padding:40px 0 26px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
+footer b{display:block;color:var(--navy);margin-bottom:8px;font-weight:600}
+footer .bot{border-top:1px solid #CBD3C8;margin-top:24px;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+
+/* assistant */
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;border:0;padding:14px 18px;font:600 14px Poppins,sans-serif;cursor:pointer;box-shadow:0 14px 30px rgba(38,58,106,.35)}
+.fab i{width:9px;height:9px;border-radius:50%;background:#6FD39C;display:inline-block}
+.chat{position:fixed;right:22px;bottom:84px;z-index:61;width:380px;max-width:calc(100vw - 28px);height:540px;max-height:calc(100vh - 120px);background:#fff;box-shadow:0 24px 60px rgba(38,58,106,.3);display:none;flex-direction:column;border:1px solid var(--line)}
+.chat.open{display:flex}
+.chat .ch{background:var(--navy);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.chat .ch b{font:500 17px "Playfair Display",serif}
+.chat .ch small{display:block;color:#C8D3E6;font-size:12px}
+.chat .ch button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.log{flex:1;overflow:auto;padding:14px;background:var(--sage2);display:flex;flex-direction:column;gap:10px}
+.b{max-width:88%;padding:10px 13px;font-size:14px;line-height:1.5}
+.b.me{align-self:flex-end;background:var(--steel);color:#fff}
+.b.ai{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.b.ai .bkbtn{display:inline-block;margin-top:8px;font:600 12.5px Poppins,sans-serif;color:#fff;background:var(--navy);padding:7px 11px;text-decoration:none;cursor:pointer;border:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;border-top:1px solid var(--line)}
+.chips button{border:1px solid var(--line);background:#fff;color:var(--navy);font:500 12.5px Poppins,sans-serif;padding:6px 10px;cursor:pointer}
+.chat form{display:flex;border-top:1px solid var(--line)}
+.chat input{flex:1;border:0;padding:13px 14px;font:14px Poppins,sans-serif;outline:none}
+.chat form button{border:0;background:var(--navy);color:#fff;padding:0 16px;font:600 13px Poppins,sans-serif;cursor:pointer}
+.disc{font-size:11px;color:var(--sub);padding:6px 12px 8px;background:#fff}
+
+/* plan */
+.pl-hero{background:linear-gradient(180deg,var(--sage2),#fff);padding:60px 0 40px}
+.pl-hero h1{font-size:clamp(36px,4.8vw,58px);line-height:1.08;max-width:900px}
+.pl-hero p{font-size:18px;color:var(--sub);max-width:760px;margin:16px 0 0}
+.find{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fc{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:20px;box-shadow:0 8px 22px rgba(38,58,106,.07)}
+.fc b{display:block;font:500 34px "Playfair Display",serif;color:var(--navy)}
+.fc span{color:var(--sub);font-size:14.5px}
+.fc h3{font-size:19px;margin-bottom:6px}
+.fc p{margin:0;color:var(--sub);font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fe{background:#fff;border:1px solid var(--line);padding:22px}
+.fe .n{font:500 14px Poppins,sans-serif;color:var(--steel);letter-spacing:.12em}
+.fe h3{font-size:21px;margin:6px 0 8px}
+.fe p{margin:0;color:var(--sub);font-size:14.5px}
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.safe div{background:#fff;border:1px solid var(--line);padding:20px}
+.safe h3{font-size:19px;margin-bottom:8px}
+.safe ul{margin:0;padding-left:18px;color:var(--sub);font-size:14.5px}
+.samples{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.phone{background:#fff;border:1px solid var(--line);box-shadow:0 14px 34px rgba(38,58,106,.12);padding:20px}
+.phone .lbl{font:600 11.5px Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.sms{background:var(--sage2);padding:14px;font-size:14.5px;border-left:3px solid var(--steel)}
+.mail h3{font-size:22px;margin:8px 0}
+.mail p{color:var(--sub);font-size:14.5px;margin:0 0 10px}
+.offer{background:var(--navy);color:#fff}
+.offer .w{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;padding-top:56px;padding-bottom:56px}
+.offer h2{color:#fff;font-size:clamp(30px,3.4vw,42px)}
+.offer p,.offer li{color:#D6DEEC}
+.offer ul{padding-left:18px}
+.excl{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);padding:14px 16px;margin:16px 0}
+.excl b{color:#fff}
+.who{background:#fff;color:var(--ink);padding:24px}
+.who h3{font-size:22px}
+.who p{color:var(--sub)!important;font-size:14.5px}
+.who .btn{width:100%;margin-top:8px}
+@media(max-width:900px){.find,.feat,.safe,.samples{grid-template-columns:1fr}.offer .w{grid-template-columns:1fr}}
+
+/* office */
+.of-wrap{background:var(--sage2);padding:44px 0 60px}
+.app{background:#fff;box-shadow:0 22px 50px rgba(38,58,106,.16);border:1px solid var(--line)}
+.app .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:#FAFBF9}
+.app .bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.app .bar span{margin-left:10px;font-size:12.5px;color:var(--sub);background:#fff;border:1px solid var(--line);padding:4px 12px}
+.app .in{display:grid;grid-template-columns:210px 1fr}
+.side{background:var(--navy);color:#C8D3E6;padding:18px 0}
+.side b{display:block;color:#fff;font:500 18px "Playfair Display",serif;padding:0 18px 14px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:8px}
+.side a{display:flex;justify-content:space-between;padding:10px 18px;font-size:14px;text-decoration:none;border-left:3px solid transparent}
+.side a.on{background:rgba(255,255,255,.08);color:#fff;border-left-color:#6FB6DE}
+.side a em{font-style:normal;background:var(--gold);color:#fff;font-size:11px;padding:1px 7px}
+.mainp{padding:24px}
+.mainp h2{font-size:30px}
+.demo{display:inline-block;background:#FFF3D6;color:#8A6412;font:600 11px Poppins,sans-serif;letter-spacing:.1em;padding:3px 8px;margin-left:8px;vertical-align:middle}
+.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 22px}
+.k4 div{border:1px solid var(--line);border-top:3px solid var(--steel);padding:14px}
+.k4 b{display:block;font:500 30px "Playfair Display",serif;color:var(--navy)}
+.k4 span{font-size:13px;color:var(--sub)}
+.panel{border:1px solid var(--line);margin-bottom:18px}
+.panel .ph{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);background:#FAFBF9}
+.panel .ph b{font:500 17px "Playfair Display",serif;color:var(--navy)}
+.panel .ph span{font-size:13px;color:var(--sub)}
+.li{display:grid;grid-template-columns:1.2fr 1.6fr .9fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.li:last-child{border-bottom:0}
+.li small{display:block;color:var(--sub);font-size:12.5px}
+.pill{font:600 11.5px Poppins,sans-serif;padding:4px 9px;white-space:nowrap}
+.pill.new{background:#E3F0F8;color:var(--steel)}
+.pill.pbk{background:#E2F2E9;color:var(--ok)}
+.pill.q{background:#FFF3D6;color:#8A6412}
+.li button{border:1px solid var(--navy);background:#fff;color:var(--navy);font:600 12px Poppins,sans-serif;padding:6px 10px;cursor:pointer}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:900px){.app .in{grid-template-columns:1fr}.side{display:flex;overflow-x:auto;padding:0}.side b{display:none}.side a{flex:none;border-left:0;border-bottom:3px solid transparent}.side a.on{border-bottom-color:#6FB6DE}.k4{grid-template-columns:1fr 1fr}.li{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
+[hidden]{display:none!important}
+
+/* ===== added Dec 9: utility bar, specials, virtual consult, perks ===== */
+.ub{background:var(--sage2);border-bottom:1px solid var(--line);font-size:12.5px}
+.ub .w{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.ub .l{color:var(--sub);letter-spacing:.04em}.ub .l b{color:var(--navy);font-weight:600}
+.ub .r{display:flex;gap:18px;flex-wrap:wrap}
+.ub .r a{color:var(--navy);text-decoration:none;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;border-bottom:1px solid transparent}
+.ub .r a:hover{border-bottom-color:var(--gold)}
+.spx{background:#fff;border-bottom:1px solid var(--line)}
+.spx .w{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding-top:26px;padding-bottom:26px}
+.spx .tag{font:600 11px Poppins,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:8px 12px;white-space:nowrap}
+.spx .it{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.spx .it div{padding:0 22px;border-left:1px solid var(--line)}
+.spx .it b{display:block;font:500 19px "Playfair Display",serif;color:var(--navy)}
+.spx .it span{display:block;font-size:13.5px;line-height:1.45;color:var(--sub);margin-top:4px}
+.spx .smp{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#9AA7A0;margin-top:6px}
+@media(max-width:900px){.spx .w{grid-template-columns:1fr}.spx .it{grid-template-columns:1fr;gap:14px}.spx .it div{border-left:2px solid var(--gold);padding:0 0 0 14px}}
+.vc{background:linear-gradient(180deg,var(--sage2),#fff)}
+.vc .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:start}
+.vc h2{font-size:clamp(30px,3.4vw,42px)}
+.vc h2 em{font-style:italic;color:var(--steel)}
+.vc .steps{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.vc .steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.vc .steps i{font:500 italic 26px "Playfair Display",serif;color:var(--gold);font-style:italic;line-height:1}
+.vc .steps b{display:block;color:var(--navy);font-weight:600}
+.vc .steps span{color:var(--sub);font-size:14.5px}
+.vcard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px;box-shadow:0 24px 50px rgba(38,58,106,.10)}
+.vcard h3{font-size:24px}
+.vcard .muted{color:var(--sub);font-size:14px;margin:4px 0 18px}
+.vcard .areas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.vcard .areas button{font:500 13.5px Poppins,sans-serif;padding:9px 14px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.vcard .areas button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.vcard .drop{border:1.5px dashed #B9C7BE;background:var(--sage2);padding:22px;text-align:center;color:var(--sub);font-size:14px;margin-bottom:14px}
+.vcard .drop b{display:block;color:var(--navy);font:500 18px "Playfair Display",serif;margin-bottom:4px}
+.vcard .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.vcard .shots span{border:1px solid var(--line);background:#fff;padding:10px 6px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+.vcard textarea{width:100%;font:400 14.5px Poppins,sans-serif;border:1px solid var(--line);padding:12px;min-height:74px;resize:vertical;margin-bottom:14px}
+.vcard .note{font-size:12px;color:#7E8C86;margin-top:12px}
+.vcard .ok{display:none;text-align:center;padding:20px 0}
+.vcard.sent .form{display:none}.vcard.sent .ok{display:block}
+.vcard .ok .ck{width:54px;height:54px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;margin:0 auto 12px;font-size:24px}
+@media(max-width:900px){.vc .grid{grid-template-columns:1fr}}
+.perk{background:#fff}
+.perk .card{display:grid;grid-template-columns:1fr 1.15fr;border:1px solid var(--line)}
+.perk .lft{background:var(--steel);color:#fff;padding:44px 40px;position:relative;overflow:hidden}
+.perk .lft:after{content:"";position:absolute;right:-70px;bottom:-70px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(255,255,255,.25)}
+.perk .lft .kick{color:#D9C29A}
+.perk .lft h2{color:#fff;font-size:clamp(30px,3.4vw,42px)}
+.perk .lft h2 em{font-style:italic;color:#F1E3C6}
+.perk .lft p{color:#E4EEF5}
+.perk .lft .mem{margin-top:22px;display:inline-block;border:1px solid rgba(241,227,198,.6);padding:14px 18px;font-size:13px;letter-spacing:.06em;color:#F1E3C6}
+.perk .rgt{padding:36px 36px 30px;display:grid;gap:0}
+.perk .row{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.perk .row:last-of-type{border-bottom:0}
+.perk .row b{font:500 italic 17px "Playfair Display",serif;color:var(--gold)}
+.perk .row strong{display:block;color:var(--navy);font-weight:600}
+.perk .row span{color:var(--sub);font-size:14.5px}
+.perk .smp{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9AA7A0;margin-top:10px}
+@media(max-width:900px){.perk .card{grid-template-columns:1fr}.perk .row{grid-template-columns:1fr;gap:4px}}
+.feat.f9{grid-template-columns:repeat(3,1fr)}
+.fe.new{border-top:3px solid var(--gold)}
+.fe.new .n:after{content:" · new";color:var(--gold);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="pv">Private preview made for <b>Gulf Coast Aesthetic Center</b> by <a href="https://cmsgulfcoast.com">Coastal Mississippi Systems</a>. Not a live site. Prices and team details taken from your current website.</div>
+
+<header class="hd"><div class="w">
+  <a class="logo" href="#site"><span class="ring"></span><span class="t"><b>Gulf Coast Aesthetic Center</b><small>Eric J. Wyble, MD · Plastic Surgery</small></span></a>
+  <nav class="tabs"><a href="#site" id="t-site">The website</a><a href="#plan" id="t-plan">Your plan</a><a href="#office" id="t-office">Back office</a></nav>
+  <a class="btn" href="#book" data-goto="book">Book a consultation</a>
+</div></header>
+
+<!-- ================= SITE ================= -->
+<main id="v-site">
+<div class="ub"><div class="w"><span class="l"><b>(228) 865-7299</b> · 1133 45th Avenue, Gulfport · Open Tue &amp; Thu 9–5, other weekdays by appointment</span><span class="r"><a href="#book" data-goto="book">Book now</a><a href="#virtual" data-goto="virtual">Virtual consult</a><a href="#specials" data-goto="specials">This month</a><a href="#perks" data-goto="perks">Patient perks</a></span></div></div>
+<div class="snav"><div class="w"><a href="#treatments" data-goto="treatments">Treatments &amp; pricing</a><a href="#area" data-goto="area">Why by area</a><a href="#dr" data-goto="dr">Meet Dr. Wyble</a><a href="#virtual" data-goto="virtual">Virtual consult</a><a href="#reviews" data-goto="reviews">Reviews</a><a href="#perks" data-goto="perks">Patient perks</a><a href="#book" data-goto="book">Book</a><a href="#" data-ask="1">Ask a question</a></div></div>
+
+<div class="hero hx"><div class="w">
+  <div class="hx-l">
+    <p class="hx-k"><span></span>Plastic Surgery &amp; Aesthetics<span></span></p>
+    <h1 class="hx-h"><span class="a">Natural results,</span><span class="b">from a surgeon who's been doing this for over thirty years.</span></h1>
+    <div class="hx-stat"><b>30<sup>+</sup></b><div><strong>Years in plastic surgery</strong><span>Triple board-certified plastic surgeon</span></div></div>
+    <p class="hx-p">From a lip flip to a full facial rejuvenation, every treatment is planned around your face, never a template.</p>
+    <div class="hx-cta"><a class="btn" href="#book" data-goto="book">Book a consultation</a><button class="hx-link" data-ask="1">Ask us anything <span>→</span></button></div>
+    <p class="hx-sig"><em>Eric J. Wyble, MD</em><span>Gulfport, Mississippi</span></p>
+  </div>
+  <div class="hx-r">
+    <div class="hx-main"><span class="mdl">Model</span><img src="img/hero-smile.jpg" alt="Smiling woman with natural, glowing skin" width="1200" height="1800"></div>
+    <figure class="hx-inset"><span class="ph"><img src="img/dr-wyble-round.jpg" alt="Dr. Eric J. Wyble, MD"></span><figcaption><em>Dr. Eric J. Wyble</em><small>Board-certified plastic surgeon</small></figcaption></figure>
+    <div class="hx-tag">Gulf Coast<br><em>Aesthetic Center</em></div>
+  </div>
+</div></div>
+<div class="trust"><div class="w">
+  <div><b>30+ years</b><span>of plastic surgery experience</span></div>
+  <div><b>Triple board-certified</b><span>Plastic surgery, general surgery, hand surgery</span></div>
+  <div><b>Priced by area</b><span>not by unit</span></div>
+  <div><b>Free injectable touch-ups</b><span>within 30 days</span></div>
+</div></div>
+<div class="spx" id="specials"><div class="w">
+  <span class="tag">This month</span>
+  <div class="it">
+    <div><b>Secret RF, 3 for $2,100</b><span>Face &amp; neck microneedling, paid upfront. Saves $300.</span></div>
+    <div><b>Lip flip, $125</b><span>A quick add-on with your next Botox visit.</span></div>
+    <div><b>Complimentary laser consult</b><span>Find the right laser for your skin. No charge.</span></div>
+  </div>
+  <div style="text-align:right"><a class="btn ghost" href="#book" data-goto="book">Book a special</a><span class="smp">Sample · built from your current prices</span></div>
+</div></div>
+
+<section class="s" id="treatments"><div class="w">
+  <div class="sh"><div><p class="kick">Treatments &amp; pricing</p><h2>Clear prices, up front</h2><p>The same menu and prices you have today, laid out so patients can find what they want in seconds.</p></div><a class="btn ghost" href="#book" data-goto="book">Book a consultation</a></div>
+  <div class="tx">
+    <div class="tc"><div class="ic">01</div><h3>Injectables</h3><p>Botox, Dysport or Xeomin, priced by area so you get full correction.</p><ul><li>Full face (3 areas)<b>$550</b></li><li>Lip flip<b>$125</b></li><li>Masseter / TMJ, per side<b>$125</b></li><li>Nefertiti neck lift<b>$300</b></li><li>Kybella, 2 vials<b>$1,400</b></li></ul><a class="go" href="#book" data-goto="book">Book an injectables consult →</a></div>
+    <div class="tc"><div class="ic">02</div><h3>Fillers</h3><p>Sold per syringe, placed by Dr. Wyble for a natural look.</p><ul><li>RHA or Restylane<b>$600</b></li><li>Radiesse<b>$650</b></li><li>Versa (lips)<b>$600</b></li><li>Sculptra, 2 vials<b>$1,200</b></li><li>Filler with another procedure<b>$400</b></li></ul><a class="go" href="#book" data-goto="book">Book a filler consult →</a></div>
+    <div class="tc"><div class="ic">03</div><h3>Skin tightening</h3><p>Non-surgical tightening with Thermage and Thermi.</p><ul><li>Thermage, face<b>$2,300</b></li><li>Thermage, eyes<b>$1,100</b></li><li>Thermi VA, per treatment<b>$700</b></li><li>Thermi Tight<b>$2,900</b></li></ul><a class="go" href="#book" data-goto="book">Book a free consult →</a></div>
+    <div class="tc"><div class="ic">04</div><h3>Microneedling &amp; lasers</h3><p>Secret RF microneedling and photo-rejuvenation lasers.</p><ul><li>Secret RF, face &amp; neck<b>$800</b></li><li>Package of 3, paid upfront<b>$2,100</b></li><li>Clear &amp; Brilliant<b>$250</b></li><li>Fraxel Restore, face<b>$700</b></li><li>PRF rejuvenation<b>$500</b></li></ul><a class="go" href="#book" data-goto="book">Book a free consult →</a></div>
+    <div class="tc"><div class="ic">05</div><h3>Peels &amp; skin care</h3><p>With Amanda, our licensed medical aesthetician.</p><ul><li>Enzymatic peel<b>$90</b></li><li>Chemical peel<b>$125</b></li><li>ZO Stimulator peel<b>$150</b></li><li>3-step peel<b>$300</b></li></ul><a class="go" href="#book" data-goto="book">Book with Amanda →</a></div>
+    <div class="tc"><div class="ic">06</div><h3>Surgery</h3><p>Facial rejuvenation, breast surgery and body contouring with Dr. Wyble.</p><ul><li>Facial rejuvenation<b>Consult</b></li><li>Breast surgery<b>Consult</b></li><li>Body contouring<b>Consult</b></li><li>Rejuvi-Neck, non-surgical<b>$1,800</b></li></ul><a class="go" href="#book" data-goto="book">Book a surgical consult →</a></div>
+  </div>
+</div></section>
+
+<div class="band" id="area"><div class="w">
+  <div><p class="kick" style="color:#CFE2EE">How Dr. Wyble works</p><h2>Why we charge <em>by area</em>, not by unit</h2><p>Every face has different muscle strength and anatomy. Pricing by area lets Dr. Wyble give you full correction without counting units, and the cost stays the same.</p></div>
+  <div class="pts">
+    <div class="pt"><b>No injection templates</b><span>Your treatment is planned around how your muscles actually move.</span></div>
+    <div class="pt"><b>Free touch-ups within 30 days</b><span>For Botox, Dysport and Xeomin. Wait 10–12 days for full effect. If an area needs more, the touch-up is on us.</span></div>
+    <div class="pt"><b>Combine surgical and non-surgical</b><span>Options that fit your budget and your goals.</span></div>
+  </div>
+</div></div>
+
+<section class="s doc" id="dr"><div class="w dw">
+  <img src="img/dr-wyble.jpg" alt="Dr. Eric J. Wyble in his Gulfport office">
+  <div>
+    <p class="kick">Meet your surgeon</p>
+    <h2>Dr. Eric J. Wyble, MD</h2>
+    <p class="q">At Gulf Coast Aesthetic Center, beauty is approached as an art form.</p>
+    <p style="color:var(--sub)">An artist as well as a surgeon, Dr. Wyble fills the clinic with his own artwork, sculptures and award-winning photography. That same eye goes into every result.</p>
+    <div class="cred">
+      <div><b>American Board of Plastic Surgery</b>Board certified</div>
+      <div><b>American Board of General Surgery</b>Board certified</div>
+      <div><b>Added Qualification in Hand Surgery</b>Board certified</div>
+      <div><b>Cosmetic Fellowship</b>With Dr. Baker &amp; Dr. Gordon, Miami</div><div><b>Plastic, Reconstructive &amp; Hand Surgery</b>Residency, University of Cincinnati</div>
+    </div>
+  </div>
+</div>
+<div class="w"><div class="team2">
+  <img src="img/amanda.jpg" alt="Amanda, licensed medical aesthetician, with the Thermi system">
+  <div><p class="kick">Meet Amanda</p><h2 style="font-size:30px">Licensed medical aesthetician</h2><p style="color:var(--sub)">Amanda delivers personalized, results-driven skin care, whether she's supporting a surgical result or treating on her own. Her goal is simple: skin that looks as good as it feels.</p><a class="btn ghost" href="#book" data-goto="book">Book with Amanda</a></div>
+</div></div></section>
+
+<section class="s rv" id="reviews"><div class="w">
+  <div class="sh"><div><p class="kick">Results &amp; reviews</p><h2>Real patients. <em>Real results.</em></h2><p>Your Google reviews and before-and-after photos, front and center where people decide.</p></div><a class="btn ghost" href="#book" data-goto="book">Book a consultation</a></div>
+  <div class="rvg">
+    <div class="rvc">
+      <div class="rvh"><span class="g">G</span><div><b>Google reviews</b><small>Pulled in live from your Google listing</small></div></div>
+      <div class="slots3"><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div>
+      <p class="note">In the live site, your newest Google reviews show here automatically. We don't write or edit reviews.</p>
+      <a class="go" href="#">Leave us a review on Google →</a>
+    </div>
+    <div class="rvc">
+      <div class="rvh"><span class="g ba">B/A</span><div><b>Before &amp; after gallery</b><small>Sorted by treatment</small></div></div>
+      <div class="bag"><div><span>Before</span><span>After</span></div><div><span>Before</span><span>After</span></div></div>
+      <div class="chipsr"><span>Facial rejuvenation</span><span>Breast</span><span>Body</span><span>Injectables</span></div>
+      <p class="note">Filled with your own photos, only with each patient's written consent.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s vc" id="virtual"><div class="w grid">
+  <div>
+    <p class="kick">Virtual consultation</p>
+    <h2>Start from home. <em>Get a plan and a quote</em> before you ever come in.</h2>
+    <p style="color:var(--sub);margin-top:14px">For people who aren't ready to walk in yet, or who live up the road in Hattiesburg or across in Mobile. Send a few photos, tell us what you'd like to change, and Dr. Wyble's team gets back to you with options and a price range.</p>
+    <ul class="steps">
+      <li><i>i.</i><div><b>Choose an area</b><span>Face, eyes, breast, body or skin.</span></div></li>
+      <li><i>ii.</i><div><b>Send a few photos</b><span>Through a private, secure form. Never by text or email.</span></div></li>
+      <li><i>iii.</i><div><b>Get your options</b><span>The team reviews them and follows up to set your in-person visit.</span></div></li>
+    </ul>
+  </div>
+  <div class="vcard" id="vcard">
+    <div class="form">
+      <h3>Request a virtual consult</h3>
+      <p class="muted">Takes about two minutes.</p>
+      <div class="areas" id="vareas"><button type="button" class="on">Face</button><button type="button">Eyes</button><button type="button">Breast</button><button type="button">Body</button><button type="button">Skin &amp; lasers</button></div>
+      <div class="drop"><b>Add your photos</b>Front, left side and right side, in natural light<div class="shots"><span>Front</span><span>Left</span><span>Right</span></div></div>
+      <textarea placeholder="What would you like to change? (optional)" maxlength="300"></textarea>
+      <button class="btn" type="button" id="vsend" style="width:100%">Send to Dr. Wyble's team</button>
+      <p class="note">Preview only: nothing is uploaded or sent from this page.</p>
+    </div>
+    <div class="ok"><div class="ck">✓</div><h3>Thank you</h3><p class="muted" style="margin-top:8px">Dr. Wyble's team will review your photos and reach out within one business day to talk through your options.</p></div>
+  </div>
+</div></section>
+
+<section class="s perk" id="perks"><div class="w">
+  <div class="card">
+    <div class="lft">
+      <p class="kick">Patient perks</p>
+      <h2>Your care doesn't end <em>when you leave the office.</em></h2>
+      <p style="margin-top:14px">A thank-you program for patients who come back. Perks you choose, tracked automatically, with a reminder when it's time for your next visit.</p>
+      <span class="mem">GULF COAST AESTHETIC · PATIENT PERKS</span>
+    </div>
+    <div class="rgt">
+      <div class="row"><b>After surgery</b><div><strong>A year of perks</strong><span>Savings on skin care and injectables for a full year after your procedure.</span></div></div>
+      <div class="row"><b>Every visit</b><div><strong>Points toward treatments</strong><span>Each visit adds up toward a peel, a lip flip or a discount on your next filler.</span></div></div>
+      <div class="row"><b>Right on time</b><div><strong>"It's time" reminders</strong><span>A friendly note when your Botox or filler is due, with a link to book.</span></div></div>
+      <div class="row"><b>Bring a friend</b><div><strong>Thank-you for referrals</strong><span>When someone you send books a visit, you both get a little something.</span></div></div>
+      <p class="smp">Sample program · you set the perks</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s book" id="book"><div class="w">
+  <div class="bk">
+    <div class="l"><p class="kick" style="color:#9FC3DA">Book online</p><h2>Pick your consultation and a time that works</h2><p>No more request forms and waiting for a call back. Patients choose a real time, and your front desk gets it on the calendar.</p><ol><li>Choose a consultation</li><li>Pick a day and time</li><li>Leave your name and number</li></ol></div>
+    <div class="r">
+      <div class="step on" id="s1">
+        <p class="kick">Step 1 of 3</p>
+        <button class="opt" data-c="Injectables consult with Dr. Wyble or Addie, NP"><span>Injectables or fillers<small>With Dr. Wyble or Addie, NP</small></span><b>$100 consult</b></button>
+        <button class="opt" data-c="Laser &amp; skin tightening consult"><span>Lasers &amp; skin tightening<small>Thermage, Thermi, microneedling, lasers</small></span><b>Complimentary</b></button>
+        <button class="opt" data-c="Skin care with Amanda"><span>Peels &amp; skin care<small>With Amanda</small></span><b>See prices</b></button>
+        <button class="opt" data-c="Surgical consult with Dr. Wyble"><span>Surgical consultation<small>Face, breast or body, with Dr. Wyble</small></span><b>Consult</b></button>
+      </div>
+      <div class="step" id="s2">
+        <p class="kick">Step 2 of 3</p><p class="muted" id="pick"></p>
+        <div class="days" id="days"></div>
+        <div class="slots" id="slots"></div>
+        <button class="btn" id="to3" disabled style="opacity:.5">Continue</button>
+      </div>
+      <div class="step" id="s3">
+        <p class="kick">Step 3 of 3</p><p class="muted" id="sum"></p>
+        <div class="fld"><input placeholder="Your name" maxlength="60" id="bn"><input placeholder="Mobile number" maxlength="20" id="bp"></div>
+        <button class="btn" id="conf">Confirm my consultation</button>
+        <p class="muted" style="margin-top:10px">Demo only: nothing is sent or booked.</p>
+      </div>
+      <div class="step" id="s4"><div class="done"><div class="ck">✓</div><h3 style="font-size:26px">You're booked</h3><p class="muted" id="fin"></p><p class="muted">You'd get a text confirmation and a reminder the day before. (Demo only.)</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <div class="cols">
+    <div><b>Gulf Coast Aesthetic Center, LLC</b>Eric J. Wyble, MD, board-certified plastic surgeon.<br>1133 45th Avenue, Gulfport, MS<br>(228) 865-7299</div>
+    <div><b>Treatments</b>Injectables · Fillers<br>Skin tightening · Lasers<br>Peels · Surgery</div>
+    <div><b>Hours</b>Tue &amp; Thu: 9 am – 5 pm<br>Mon, Wed &amp; Fri: by appointment<br>Sat &amp; Sun: closed<br><br>Cosmetic services are paid before treatment. Insurance not accepted.</div>
+  </div>
+  <div class="bot"><span>© Gulf Coast Aesthetic Center, LLC</span><span>Preview by <a href="https://cmsgulfcoast.com">Coastal Mississippi Systems</a></span></div>
+</div></footer>
+</main>
+
+<!-- ================= PLAN ================= -->
+<main id="v-plan" hidden>
+<div class="pl-hero"><div class="w">
+  <p class="kick">Your plan · made for Gulf Coast Aesthetic Center</p>
+  <h1>Your credentials are first-class. Your online presence should be too.</h1>
+  <p>Thirty years, triple board certification and a cosmetic fellowship in Miami. Right now, almost none of that reaches the people searching for a plastic surgeon on the Coast. Here's what we'd change and what we'd run for you every month.</p>
+</div></div>
+
+<section class="s" style="padding-top:20px"><div class="w">
+  <div class="sh"><div><p class="kick">What we found</p><h2>Where patients are slipping through</h2></div></div>
+  <div class="find">
+    <div class="fc"><b>8</b><span>Google reviews for a practice with 30+ years behind it. Patients choosing a surgeon read reviews first.</span></div>
+    <div class="fc"><h3>Booking is a request form</h3><p>Patients fill it out and wait for a call back. Many book with whoever lets them pick a time tonight.</p></div>
+    <div class="fc"><h3>Small things that cost trust</h3><p>Page titles show a system code (001PZ00000Vk2EnYAJ), the email link displays backwards, and "Read More" goes nowhere.</p></div>
+  </div>
+</div></section>
+
+<section class="s" style="background:var(--sage2)"><div class="w">
+  <div class="sh"><div><p class="kick">Everything in your system</p><h2>What we set up and run for you</h2></div></div>
+  <div class="feat f9">
+    <div class="fe"><span class="n">01</span><h3>A site that sells</h3><p>The site you just clicked through, in your colors, with your real prices, photos and credentials up front.</p></div>
+    <div class="fe"><span class="n">02</span><h3>Real online booking</h3><p>Patients pick the consult and the time. Confirmations and day-before reminders go out by text.</p></div>
+    <div class="fe"><span class="n">03</span><h3>AI front desk</h3><p>Answers price and "what's the difference" questions from your own menu, day or night, and books the consult. Try it in the corner.</p></div>
+    <div class="fe"><span class="n">04</span><h3>More reviews</h3><p>After each visit, patients get a short text asking for a Google review. Happy patients do the rest.</p></div>
+    <div class="fe"><span class="n">05</span><h3>Bring patients back</h3><p>Touch-up reminders, "time for your next Botox" notes and a monthly email with what's new.</p></div>
+    <div class="fe"><span class="n">06</span><h3>Get found</h3><p>Google listing, local search and answer-engine (AEO) work, so "plastic surgeon Gulfport" leads to you.</p></div>
+    <div class="fe new"><span class="n">07</span><h3>Virtual consults</h3><p>People send photos from home through a secure form and get options and a price range. It can reach patients from Hattiesburg to Mobile. Set up on a HIPAA-compliant form before it goes live.</p></div>
+    <div class="fe new"><span class="n">08</span><h3>Patient perks</h3><p>A rewards program you design: perks after surgery, points per visit and thank-yous for referrals. We track it and send the reminders.</p></div>
+    <div class="fe new"><span class="n">09</span><h3>Specials &amp; skin care shop</h3><p>A "This month" spot we update for you. If you carry skin care in the office, patients can reorder it online between visits.</p></div>
+  </div>
+  <div class="safe">
+    <div><h3>What the AI front desk will do</h3><ul><li>Answer prices, prep and "how does this work" from your published menu</li><li>Explain your by-area pricing and touch-up policy</li><li>Book consultations and collect a name and number</li></ul></div>
+    <div><h3>What it won't do</h3><ul><li>Give medical advice or say whether someone is a candidate</li><li>Collect health history or diagnoses</li><li>Anything medical goes to your team, in person</li></ul></div>
+  </div>
+</div></section>
+
+<section class="s ai"><div class="w">
+  <div class="sh"><div><p class="kick">Where AI fits</p><h2>AI does the busywork. <em>Your team makes every medical call.</em></h2><p>Here's what it handles every day, and where it always hands off to a person.</p></div></div>
+  <div class="aig">
+    <div><b>Answers questions, day or night</b><span>Prices, prep, downtime and "what's the difference," straight from your menu. It books the consult when they're ready.</span><em>Hands off: anything medical, or "am I a candidate"</em></div>
+    <div><b>Sorts virtual consults</b><span>Organizes each request by area and photos, and drafts a reply with the right prices for your team to check and send.</span><em>Hands off: Dr. Wyble or Addie reviews every one</em></div>
+    <div><b>Follows up so nobody slips</b><span>Texts people who asked but didn't book, sends day-before reminders, and "time for your next Botox" notes.</span><em>Hands off: you approve the wording once</em></div>
+    <div><b>Grows your reviews</b><span>Sends a thank-you and review request after each visit, and flags any unhappy reply to you first.</span><em>Hands off: you answer complaints personally</em></div>
+    <div><b>Writes your marketing</b><span>Monthly email, specials and social posts in your voice, including Dr. Wyble's art and photography.</span><em>Hands off: nothing goes out without your OK</em></div>
+    <div><b>Runs the numbers</b><span>A one-page report each month: inquiries, bookings, reviews and where patients came from.</span><em>Hands off: you decide what to change</em></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="sh"><div><p class="kick">Samples</p><h2>What your patients would see</h2></div></div>
+  <div class="samples">
+    <div class="phone"><div class="lbl">Review request text · sample</div><div class="sms">Hi Sarah, thank you for coming in today. If you're happy with your visit, would you leave us a quick Google review? It helps other people on the Coast find us. [link]<br>Gulf Coast Aesthetic Center</div><p class="muted" style="margin-top:10px">Sent automatically after each visit. Sample name.</p></div>
+    <div class="phone mail"><div class="lbl">Monthly email · sample</div><h3>It's been about 3 months. Time for a refresh?</h3><p>Botox usually lasts three to four months. Book your next visit online in a minute, and remember: touch-ups within 30 days are free.</p><a class="btn" href="#book" data-goto="book">Book my visit</a></div>
+  </div>
+</div></section>
+
+<div class="offer"><div class="w">
+  <div>
+    <p class="kick" style="color:#9FC3DA">The offer</p>
+    <h2>See it first. Nothing due upfront.</h2>
+    <p>This preview shows what you'd get before you sign anything. Once you're in, we build it out with your real calendar, your Google listing and your patient list. We run the marketing every month.</p>
+    <div class="excl"><b>One aesthetic practice only.</b> If you sign up, you're the only plastic surgery and aesthetics practice we work with.</div>
+    <ul><li>Setup fee waived for our founding clients</li><li>You see the preview before you sign anything</li><li>Your data stays yours</li></ul>
+  </div>
+  <div class="who"><p class="kick">Who you're working with</p><h3>Coastal Mississippi Systems</h3><p>One person here on the Coast, Demian San Martin, who builds websites and AI systems and runs them for a few local businesses, one in each line of work.</p><a class="btn" href="https://cmsgulfcoast.com">Visit cmsgulfcoast.com</a><a class="btn ghost" href="https://cmsgulfcoast.com/case-study.html">See our case study</a><p style="margin-top:12px">Your contact: Demian San Martin · Demian@cmsgulfcoast.com</p></div>
+</div></div>
+</main>
+
+<!-- ================= OFFICE ================= -->
+<main id="v-office" hidden>
+<div class="of-wrap"><div class="w">
+  <p class="kick">Your back office · demo</p>
+  <h1 style="font-size:clamp(30px,4vw,46px)">Here's what your front desk will see</h1>
+  <p style="color:var(--sub);font-size:17px;max-width:760px">Every inquiry, booking and review request in one place, whether it came from the website, the AI front desk or Instagram.</p>
+  <div class="app" style="margin-top:22px">
+    <div class="bar"><i style="background:#EF6A5E"></i><i style="background:#F4BF4F"></i><i style="background:#61C454"></i><span>Gulf Coast Aesthetic Center · front desk</span></div>
+    <div class="in">
+      <div class="side"><b>Front desk</b><a class="on" href="#office">Today</a><a href="#office">Inquiries <em>5</em></a><a href="#office">Consult calendar</a><a href="#office">Virtual consults <em>3</em></a><a href="#office">Reminders &amp; perks</a><a href="#office">Reviews</a><a href="#office">Questions for the team <em>2</em></a><a href="#office">Monthly report</a></div>
+      <div class="mainp">
+        <h2>Good morning <span class="demo">DEMO DATA</span></h2>
+        <div class="k4">
+          <div><b>12</b><span>New inquiries this week</span></div>
+          <div><b>7</b><span>Consults booked online</span></div>
+          <div><b>9</b><span>Review requests sent</span></div>
+          <div><b>4</b><span>New Google reviews</span></div>
+        </div>
+        <div class="panel"><div class="ph"><b>New inquiries</b><span>Sample names</span></div>
+          <div class="li"><span>Jessica M.<small>via AI front desk, 9:14 pm</small></span><span>Asked about Botox full face, then booked<small>"Do you charge by unit?"</small></span><span class="pill pbk">Booked Thu 10:30</span><button>Open</button></div>
+          <div class="li"><span>Karen T.<small>via website</small></span><span>Thermage, face<small>Complimentary consult</small></span><span class="pill pbk">Booked Fri 2:00</span><button>Open</button></div>
+          <div class="li"><span>Lauren B.<small>via Instagram</small></span><span>Lip flip price<small>Answered: $125</small></span><span class="pill new">Follow up</span><button>Text back</button></div>
+          <div class="li"><span>Denise R.<small>via AI front desk</small></span><span>Asked if she's a candidate for a facelift<small>Sent to Dr. Wyble's team</small></span><span class="pill q">Needs the team</span><button>Call back</button></div>
+        </div>
+        <div class="grid2">
+          <div class="panel"><div class="ph"><b>Today's consults</b><span>Online bookings</span></div>
+            <div class="li" style="grid-template-columns:.6fr 1.4fr"><span>9:00</span><span>Injectables, Dr. Wyble<small>New patient</small></span></div>
+            <div class="li" style="grid-template-columns:.6fr 1.4fr"><span>11:30</span><span>Thermi Tight consult<small>Booked by the AI front desk</small></span></div>
+            <div class="li" style="grid-template-columns:.6fr 1.4fr"><span>2:00</span><span>3-step peel, Amanda<small>Returning patient</small></span></div>
+          </div>
+          <div class="panel"><div class="ph"><b>Reviews</b><span>This month</span></div>
+            <div class="li" style="grid-template-columns:1.4fr .6fr"><span>Review requests sent<small>Texted after each visit</small></span><b>9</b></div>
+            <div class="li" style="grid-template-columns:1.4fr .6fr"><span>New Google reviews<small>From those requests</small></span><b>4</b></div>
+            <div class="li" style="grid-template-columns:1.4fr .6fr"><span>Touch-up reminders due<small>Botox, 10–30 days</small></span><b>6</b></div>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="panel"><div class="ph"><b>Virtual consults</b><span>Sorted by the AI, waiting on the team</span></div>
+            <div class="li" style="grid-template-columns:1fr 1.3fr auto"><span>Rachel P.<small>3 photos · Face</small></span><span>Wants softer jowls and neck<small>Draft reply ready: Thermage, Rejuvi-Neck</small></span><span class="pill q">Team review</span></div>
+            <div class="li" style="grid-template-columns:1fr 1.3fr auto"><span>Monica L.<small>3 photos · Eyes</small></span><span>Hooded upper lids<small>Draft reply ready: surgical consult</small></span><span class="pill q">Team review</span></div>
+            <div class="li" style="grid-template-columns:1fr 1.3fr auto"><span>Tina S.<small>2 photos · Skin</small></span><span>Sun spots and texture<small>Draft reply ready: lasers, peels</small></span><span class="pill pbk">Sent</span></div>
+          </div>
+          <div class="panel"><div class="ph"><b>Reminders &amp; perks</b><span>Going out this week</span></div>
+            <div class="li" style="grid-template-columns:1.4fr .6fr"><span>"Time for your next Botox"<small>3–4 months since last visit</small></span><b>14</b></div>
+            <div class="li" style="grid-template-columns:1.4fr .6fr"><span>Asked but didn't book<small>Friendly follow-up text</small></span><b>5</b></div>
+            <div class="li" style="grid-template-columns:1.4fr .6fr"><span>Perks members<small>Points and after-surgery perks</small></span><b>38</b></div>
+          </div>
+        </div>
+        <p class="muted">Every number and name on this screen is sample data for the demo.</p>
+      </div>
+    </div>
+  </div>
+</div></div>
+</main>
+
+<!-- assistant -->
+<button class="fab" id="fab" aria-label="Questions? Chat with our front desk"><span class="fl"><em>Questions?</em><small>We answer day or night</small></span><span class="fc"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-4.5 3.5v-3.5H4z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01" stroke-width="2.2"/></svg></span></button>
+<div class="chat" id="chat">
+  <div class="ch"><div><b>Gulf Coast Aesthetic Center</b><small>AI front desk · answers from our published menu</small></div><button id="cx" aria-label="Close">×</button></div>
+  <div class="log" id="log"></div>
+  <div class="chips" id="chips"></div>
+  <form id="cf" autocomplete="off"><input id="ci" placeholder="Ask about a treatment or price…" maxlength="140"><button>Send</button></form>
+  <div class="disc">Demo. Not medical advice. Medical questions go to Dr. Wyble's team.</div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+/* routing */
+function route(){const h=location.hash;let v='site';if(h==='#plan')v='plan';else if(h==='#office')v='office';
+['site','plan','office'].forEach(k=>{$('v-'+k).hidden=k!==v;$('t-'+k).classList.toggle('on',k===v)});
+if(['#site','#plan','#office',''].includes(h))window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(g){e.preventDefault();if(location.hash==='#plan'||location.hash==='#office'){history.pushState(null,'','#site');route()}setTimeout(()=>{const el=$(g.dataset.goto);el&&el.scrollIntoView({behavior:'smooth',block:'start'})},40)}
+const a=e.target.closest('[data-ask]');if(a){e.preventDefault();openChat()}});
+document.querySelectorAll('section.s,.band').forEach(s=>s.style.scrollMarginTop='90px');
+
+/* booking */
+let B={};
+document.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{B.c=o.dataset.c.replace('&amp;','&');document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');$('pick').textContent=B.c;go(2)});
+function go(n){['s1','s2','s3','s4'].forEach((s,i)=>$(s).classList.toggle('on',i===n-1))}
+const dn=['Mon','Tue','Wed','Thu','Fri'];const d0=new Date();
+(function(){let html='',d=new Date(d0),c=0;while(c<5){d.setDate(d.getDate()+1);const w=d.getDay();if(w>0&&w<6){html+=`<button data-d="${dn[w-1]} ${d.getMonth()+1}/${d.getDate()}">${dn[w-1]}<small>${d.getMonth()+1}/${d.getDate()}</small></button>`;c++}}$('days').innerHTML=html})();
+const times=['9:00','10:30','11:30','1:00','2:00','3:30','4:00'];
+$('days').onclick=e=>{const b=e.target.closest('button');if(!b)return;B.d=b.dataset.d;B.t=null;[...$('days').children].forEach(x=>x.classList.toggle('sel',x===b));$('slots').innerHTML=times.filter((_,i)=>(i+B.d.length)%3).map(t=>`<button>${t}</button>`).join('');chk()};
+$('slots').onclick=e=>{const b=e.target.closest('button');if(!b)return;B.t=b.textContent;[...$('slots').children].forEach(x=>x.classList.toggle('sel',x===b));chk()};
+function chk(){const ok=B.d&&B.t;$('to3').disabled=!ok;$('to3').style.opacity=ok?1:.5}
+$('to3').onclick=()=>{$('sum').textContent=`${B.c} · ${B.d} at ${B.t}`;go(3)};
+$('conf').onclick=()=>{const n=$('bn').value.trim()||'there';$('fin').textContent=`Thanks, ${n}. ${B.c}, ${B.d} at ${B.t}.`;go(4)};
+
+/* assistant */
+const SUG=['How much is Botox?','Do you charge by unit?','What does Thermage cost?','Lip filler price?','Am I a candidate for a facelift?','Book a consult'];
+function R(q){const t=q.toLowerCase();
+ if(/candidate|should i|is it safe|side effect|pregnan|medication|allerg|risk|hurt|pain|recover/.test(t))return{m:"That's a great question for Dr. Wyble or Addie, NP. It depends on your health and goals, so I can't answer it here. I can book you a consultation, or have the team call you back.",bk:1};
+ if(/unit|area/.test(t))return{m:"Dr. Wyble charges by area, not by unit. Your treatment is based on your own muscle strength, and the price stays the same for the area. If an area needs a touch-up, it's free within 30 days (wait 10–12 days for full effect first)."};
+ if(/botox|dysport|xeomin|wrinkle|forehead|crow|frown|11/.test(t))return{m:"Botox, Dysport or Xeomin is $550 for the full face (3 areas: frown lines, forehead and crow's feet). Single areas like a lip flip or bunny lines are $75–$125. Touch-ups within 30 days are free. The injectables consult is $100.",bk:1};
+ if(/lip/.test(t))return{m:"A lip flip is $125. For lip filler, Versa is $600 per syringe. Want to book an injectables consult?",bk:1};
+ if(/filler|restylane|rha|radiesse|sculptra|kybella|cheek|chin/.test(t))return{m:"Fillers are sold per syringe: RHA or Restylane $600, Radiesse $650, Versa (lips) $600. Sculptra is $1,200 and Kybella $1,400 (2 vials each).",bk:1};
+ if(/thermage|tight|sag|thermi/.test(t))return{m:"Thermage is $2,300 for the face, $1,100 for the eyes, or $3,100 for both. Thermi Tight is $2,900. Laser and skin tightening consults are complimentary.",bk:1};
+ if(/microneedl|secret|rf/.test(t))return{m:"Secret RF microneedling is $800 for face and neck, or $2,100 for a package of 3 paid upfront."};
+ if(/laser|fraxel|clear|brilliant|hair removal/.test(t))return{m:"Clear & Brilliant is $250. Fraxel Restore is $700 for the face, $700 for the neck, or $1,200 for both. Laser consults are complimentary, and packages are available.",bk:1};
+ if(/peel|facial|skin care|amanda/.test(t))return{m:"Peels with Amanda: enzymatic $90, chemical $125, ZO Stimulator $150, yellow $170, 3-step $300."};
+ if(/neck/.test(t))return{m:"The Rejuvi-Neck combination (Secret RF microneedling, diluted Radiesse and Dysport) is an intro price of $1,800 per session. Most patients need 2–3 sessions, 4–5 weeks apart."};
+ if(/insurance|pay|financ/.test(t))return{m:"All services are cosmetic and paid before treatment. Insurance isn't accepted."};
+ if(/book|appoint|consult|schedule/.test(t))return{m:"Happy to help. Pick your consultation and a time below.",bk:1};
+ if(/where|address|located|phone|call|hours/.test(t))return{m:"We're at 1133 45th Avenue in Gulfport. You can book online any time, or call (228) 865-7299."};
+ if(/breast|lipo|body|facelift|eyelid|surgery|tummy/.test(t))return{m:"Dr. Wyble does facial rejuvenation, breast surgery and body contouring. Surgical pricing is given at your consultation, after he sees what you'd like.",bk:1};
+ return{m:"I can help with prices, how our treatments work and booking. For anything medical, Dr. Wyble's team will take care of you at your consultation.",bk:1}}
+function add(q){const o=R(q);$('log').insertAdjacentHTML('beforeend',`<div class="b me">${esc(q)}</div><div class="b ai">${o.m}${o.bk?'<br><button class="bkbtn" data-book="1">Book a consultation</button>':''}</div>`);$('log').scrollTop=$('log').scrollHeight}
+function openChat(){$('chat').classList.add('open');if(!$('log').children.length)$('log').innerHTML='<div class="b ai">Hi! I can answer questions about our treatments and prices, or book your consultation. What can I help with?</div>'}
+$('fab').onclick=()=>$('chat').classList.contains('open')?$('chat').classList.remove('open'):openChat();
+$('cx').onclick=()=>$('chat').classList.remove('open');
+$('chips').innerHTML=SUG.map(s=>`<button type="button">${s}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b)add(b.textContent)};
+$('cf').onsubmit=e=>{e.preventDefault();const v=$('ci').value.trim();if(v){add(v);$('ci').value=''}};
+$('log').onclick=e=>{if(e.target.closest('[data-book]')){$('chat').classList.remove('open');if(location.hash!=='#site'&&location.hash!==''&&location.hash!=='#book'){history.pushState(null,'','#site');route()}setTimeout(()=>$('book').scrollIntoView({behavior:'smooth'}),40)}};
+</script>
+<style>
+/* ---- elegance pass ---- */
+:root{--ivory:#FBFAF6}
+body{background:var(--ivory)}
+header.hd,.trust,.tc,.fe,.fc,.phone,.panel,.bk .r,.safe div{background:#fff}
+.btn{font:500 12px Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:15px 26px}
+.hd .btn{padding:13px 20px}
+.kick{color:var(--gold);letter-spacing:.24em;font-weight:500}
+h1,h2{font-weight:500}
+.sh h2:after,.doc h2:after{content:"";display:block;width:56px;height:1px;background:var(--gold);margin-top:16px}
+.hero{background:linear-gradient(180deg,var(--ivory),#F1F3EE)}
+.hero h1{font-size:clamp(36px,4.4vw,56px);line-height:1.1}
+.portrait img{aspect-ratio:4/5;border-radius:999px 999px 0 0;object-position:58% 40%;box-shadow:0 30px 60px rgba(38,58,106,.14)}
+.portrait:before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--gold);border-radius:999px 999px 0 0;z-index:-1}
+.portrait{z-index:0}
+.portrait .cap{left:-28px;bottom:34px;border-left:0;border-top:1px solid var(--gold);padding:16px 20px}
+.trust{border-color:#E7E2D6}
+.trust b{font-size:21px}
+.tc{border-color:#ECE8DE;padding:30px 28px}
+.tc .ic{width:auto;height:auto;background:none;color:var(--gold);font:500 italic 22px "Playfair Display",serif;justify-content:flex-start;margin-bottom:10px;border-bottom:1px solid #ECE8DE;padding-bottom:10px}
+.tc h3{font-size:25px}
+.tc li{border-bottom:1px solid #F0ECE3}
+.tc li b{font-family:"Playfair Display",serif;font-weight:500;font-size:16px}
+.tc .go{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+.band{background:#EDF1EA;color:var(--ink)}
+.band h2{color:var(--navy)}
+.band h2 em{color:var(--steel)}
+.band p{color:var(--sub)}
+.band .kick{color:var(--gold)!important}
+.band .pt{background:#fff;border:1px solid #E1E6DD}
+.band .pt b{color:var(--navy);font:500 19px "Playfair Display",serif}
+.band .pt span{color:var(--sub)}
+.doc img{border-radius:999px 999px 0 0}
+.team2{background:#fff;border:1px solid #ECE8DE;padding:28px}
+.team2 img{aspect-ratio:3/2;border-radius:0}
+.bk .l{background:var(--steel)}
+.bk .l .kick{color:#E9D9B8!important}
+.opt{border-color:#ECE8DE}
+.fab{background:var(--steel);font-weight:500;letter-spacing:.06em}
+.chat .ch{background:var(--steel)}
+.b.me{background:var(--navy)}
+footer{background:#EDF1EA}
+.offer{background:var(--steel)}
+.fc{border-top-color:var(--gold)}
+@media(max-width:900px){header.hd{position:static}.fab{padding:11px 14px;font-size:12.5px;right:12px;bottom:12px}}
+</style>
+<style>
+.hero h1.hh{font-size:inherit;line-height:1;margin:6px 0 0}
+.hh span{display:block}
+.hh .l1{font:400 clamp(50px,6.4vw,88px)/1.02 "Playfair Display",serif;color:var(--navy);letter-spacing:-.02em}
+.hh .l2{font:500 italic clamp(20px,2.2vw,28px)/1.35 "Playfair Display",serif;color:var(--steel);margin-top:18px;padding-top:18px;border-top:1px solid var(--gold);max-width:560px}
+.hh .l3{display:flex;align-items:baseline;gap:14px;margin-top:6px}
+.hh .l3 b{font:400 clamp(72px,9vw,124px)/.9 "Playfair Display",serif;color:var(--gold);letter-spacing:-.03em}
+.hh .l3 em{font:500 italic clamp(26px,2.8vw,36px)/1 "Playfair Display",serif;color:var(--steel)}
+.hero .w{padding-top:64px;padding-bottom:64px}
+.hero p.lead{margin-top:34px}
+.hh .l3{margin-top:-8px}
+</style>
+<style>
+.hh .l1{background:linear-gradient(100deg,#245E86 0%,#2E8FC4 55%,#245E86 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+</style>
+<style>
+/* ---- hero redesign ---- */
+.hx{background:radial-gradient(120% 90% at 85% 10%,#EEF2EC 0%,var(--ivory) 55%);position:relative;overflow:hidden}
+.hx:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
+.hx .w{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding-top:84px;padding-bottom:92px}
+.hx-k{display:flex;align-items:center;gap:14px;margin:0 0 26px;font:500 11.5px Poppins,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.hx-k span{width:34px;height:1px;background:var(--gold)}
+.hx-k span:last-child{display:none}
+.hx-h{margin:0}
+.hx-h .a{display:block;font:400 clamp(52px,6.6vw,92px)/1 "Playfair Display",serif;letter-spacing:-.025em;background:linear-gradient(100deg,#1B79B4 0%,#2E9BD6 55%,#1B79B4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:8px}
+.hx-h .b{display:block;padding:0!important;border:0!important;font:400 italic clamp(22px,2.3vw,30px)/1.4 "Playfair Display",serif;color:var(--navy);margin-top:14px;max-width:520px}
+.hx-stat{display:flex;align-items:center;gap:22px;margin:34px 0 0;padding:22px 0;border-top:1px solid #E4DDCC;border-bottom:1px solid #E4DDCC;max-width:520px}
+.hx-stat b{font:400 64px/1 "Playfair Display",serif;color:var(--gold);letter-spacing:-.02em}
+.hx-stat b sup{font-size:28px;vertical-align:top;position:relative;top:6px;margin-left:2px}
+.hx-stat div{border-left:1px solid var(--gold);padding-left:22px}
+.hx-stat strong{display:block;font:500 13px Poppins,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+.hx-stat span{display:block;font-size:14px;color:var(--sub);margin-top:4px}
+.hx-p{font-size:17px;color:var(--sub);max-width:500px;margin:26px 0 30px}
+.hx-cta{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.hx-link{background:none;border:0;border-bottom:1px solid var(--navy);padding:6px 0;font:500 12px Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);cursor:pointer}
+.hx-link span{transition:margin .2s;margin-left:6px}
+.hx-link:hover span{margin-left:12px}
+.hx-sig{margin:40px 0 0;display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.hx-sig em{font:400 italic 24px "Playfair Display",serif;color:var(--navy)}
+.hx-sig span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sub)}
+.hx-r{position:relative;height:600px}
+.hx-main{position:absolute;right:0;top:0;width:78%;height:92%;border-radius:999px 999px 0 0;overflow:hidden;box-shadow:0 40px 80px rgba(38,58,106,.16)}
+.hx-main img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hx-r:before{content:"";position:absolute;right:-16px;top:16px;width:78%;height:92%;border:1px solid var(--gold);border-radius:999px 999px 0 0}
+.hx-inset{position:absolute;left:0;bottom:0;width:42%;aspect-ratio:4/5;background:#fff;padding:10px;box-shadow:0 26px 50px rgba(38,58,106,.2)}
+.hx-inset img{width:100%;height:100%;object-fit:cover;object-position:62% 12%}
+.hx-tag{position:absolute;right:6%;bottom:2%;background:#fff;padding:16px 22px;font:500 13px/1.3 Poppins,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--navy);box-shadow:0 18px 40px rgba(38,58,106,.14);border-top:1px solid var(--gold)}
+.hx-tag em{font:400 italic 20px "Playfair Display",serif;letter-spacing:0;text-transform:none;color:var(--steel)}
+@media(max-width:900px){.hx .w{grid-template-columns:1fr;gap:40px;padding-top:44px;padding-bottom:56px}.hx-r{height:460px}.hx-stat b{font-size:52px}.hx-sig{margin-top:28px}}
+
+/* refined chat button (Dec 9) */
+.fab{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;align-items:center;gap:0;background:none!important;border:0;padding:0!important;cursor:pointer;box-shadow:none!important;letter-spacing:0!important}
+.fab .fc{width:62px;height:62px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;border:1px solid var(--gold);box-shadow:0 0 0 5px rgba(255,255,255,.9),0 0 0 6px rgba(176,141,87,.35),0 18px 36px rgba(38,58,106,.18);transition:transform .25s,background .25s,color .25s}
+.fab:hover .fc{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.fab .fl{display:flex;flex-direction:column;align-items:flex-end;margin-right:16px;background:#fff;border:1px solid var(--line);padding:9px 16px 10px;box-shadow:0 12px 28px rgba(38,58,106,.10);text-align:right;line-height:1.2}
+.fab .fl em{font:500 italic 18px "Playfair Display",serif;color:var(--navy)}
+.fab .fl small{font:500 11px Poppins,sans-serif;letter-spacing:.08em;color:var(--sub);margin-top:3px}
+.fab.top .fl,.fab.away .fl{opacity:0;transform:translateX(8px);pointer-events:none}
+.fab .fl{transition:opacity .3s,transform .3s}
+@media(max-width:700px){.ub .r{display:none}}
+@media(max-width:900px){.fab{right:14px!important;bottom:14px!important}.fab .fl{display:none}.fab .fc{width:56px;height:56px}}
+
+/* hero refresh Dec 9 b */
+.hx{background:radial-gradient(110% 90% at 80% 0%,#E9EEE6 0%,#DDE4D9 60%,#D3DCCF 100%)}
+.hx:after{opacity:.8}
+.hx-stat{background:#fff;border:0;border-top:2px solid var(--gold);padding:22px 26px;box-shadow:0 18px 40px rgba(38,58,106,.10);max-width:540px}
+.hx-p{color:#3F5A70}
+.hx-sig span{color:#3F5A70}
+.hx-r:before{border-color:rgba(176,141,87,.7)}
+.hx-main{box-shadow:0 40px 80px rgba(38,58,106,.22)}
+.hx-main img{object-position:50% 30%}
+.hx-inset{position:absolute;left:2%;bottom:3%;width:auto;aspect-ratio:auto;background:none;padding:0;margin:0;box-shadow:none;display:flex;flex-direction:column;align-items:center;z-index:2}
+.hx-inset .ph{display:block;width:190px;height:190px;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 0 0 1px var(--gold),0 0 0 9px rgba(255,255,255,.35),0 26px 50px rgba(38,58,106,.25)}
+.hx-inset .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hx-inset figcaption{margin-top:14px;text-align:center;background:#fff;padding:8px 16px 9px;border-top:1px solid var(--gold);box-shadow:0 12px 28px rgba(38,58,106,.12)}
+.hx-inset figcaption em{display:block;font:500 italic 17px "Playfair Display",serif;color:var(--navy)}
+.hx-inset figcaption small{display:block;font:500 10.5px Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);margin-top:2px}
+.hx-tag{display:none}
+.trust{background:var(--steel);border:0}
+.trust div{border-right:1px solid rgba(255,255,255,.18);padding:22px 14px}
+.trust b{color:#fff}
+.trust span{color:#D6E3EC}
+@media(max-width:900px){.hx-inset .ph{width:140px;height:140px}.hx-inset{left:0;bottom:0}.trust div{border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}}
+
+/* treatment cards in shadow boxes (Dec 9, v2: card boxes like the auto preview) */
+#treatments{background:#E3E8E0}
+#treatments .tx{gap:28px}
+#treatments .tc{background:#fff;border:1px solid #D5DDD2;border-top:5px solid var(--steel);border-radius:10px;padding:0 0 22px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08),0 12px 30px rgba(0,0,0,.14)}
+#treatments .tc:hover{box-shadow:0 2px 6px rgba(0,0,0,.10),0 22px 46px rgba(0,0,0,.20);transform:translateY(-3px)}
+#treatments .tc .ic{margin:0;padding:16px 26px 12px;background:#F3F5F1;border-bottom:1px solid #E3E8E0}
+#treatments .tc h3{padding:18px 26px 0}
+#treatments .tc p,#treatments .tc ul,#treatments .tc .go{margin-left:26px;margin-right:26px}
+@media(max-width:900px){#treatments .tx{gap:20px}}
+
+/* rose accents (Dec 9) */
+:root{--rose:#B9566A;--rose2:#D98A97;--blush:#F8E6E7}
+.kick{color:var(--rose)!important}
+.hx-k{color:var(--rose)}.hx-k span{background:var(--rose)}
+.hx-stat{border-top-color:var(--rose)}
+.hx-inset figcaption{border-top-color:var(--rose)}
+.btn:hover{background:var(--rose)!important;border-color:var(--rose)!important;color:#fff!important}
+.hx-link{border-bottom-color:var(--rose)}.hx-link span{color:var(--rose)}
+#treatments .tc .ic{background:var(--blush);color:var(--rose);border-bottom-color:#F0D3D6}
+#treatments .tc .go{color:var(--rose)}
+.spx .tag{color:var(--rose);border-color:var(--rose);background:var(--blush)}
+.spx .it div{border-left-color:#EBC9CE}
+.vc h2 em{color:var(--rose)}
+.vc .steps i{color:var(--rose)}
+.vcard{border-top-color:var(--rose)}
+.vcard .areas button.on{background:var(--rose);border-color:var(--rose)}
+.perk .lft .kick{color:#F3C9CF!important}
+.perk .lft h2 em{color:#F6D3D8}
+.perk .row b{color:var(--rose)}
+.fab .fc{border-color:var(--rose);box-shadow:0 0 0 5px rgba(255,255,255,.9),0 0 0 6px rgba(185,86,106,.35),0 18px 36px rgba(38,58,106,.18)}
+.fab:hover .fc{background:var(--rose)}
+.fe.new{border-top-color:var(--rose)}.fe.new .n:after{color:var(--rose)}
+.band h2 em{color:var(--rose)}
+
+/* Dec 9 review fixes */
+.hx-main .mdl{position:absolute;right:16px;bottom:14px;z-index:2;font:500 10px Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(38,58,106,.45);padding:4px 8px}
+.rv{background:#fff}
+.rv h2 em{font-style:italic;color:var(--rose)}
+.rvg{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.rvc{background:#fff;border:1px solid #E3E0D8;border-top:4px solid var(--rose);border-radius:10px;padding:24px;box-shadow:0 12px 30px rgba(0,0,0,.10)}
+.rvh{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.rvh .g{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--rose);font:600 18px Poppins,sans-serif}
+.rvh .g.ba{font-size:12px}
+.rvh b{display:block;font:500 20px "Playfair Display",serif;color:var(--navy)}
+.rvh small{color:var(--sub);font-size:13px}
+.slots3{display:grid;gap:10px}
+.slots3>div{border:1px dashed #D9D3C6;padding:14px;display:grid;gap:7px;background:#FBFAF7}
+.slots3 i{display:block;height:8px;background:#ECE8DF;border-radius:4px}
+.slots3 i:nth-child(1){width:30%;background:#F0D3D6}.slots3 i:nth-child(2){width:92%}.slots3 i:nth-child(3){width:70%}
+.bag{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bag>div{display:grid;grid-template-columns:1fr 1fr;gap:4px;aspect-ratio:2/1.15}
+.bag span{display:grid;place-items:end start;padding:8px;background:linear-gradient(160deg,#EEF1EC,#E1E7DE);font:500 10.5px Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sub)}
+.chipsr{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chipsr span{border:1px solid var(--line);padding:6px 12px;font-size:12.5px;color:var(--navy)}
+.rvc .note{font-size:12.5px;color:#7E8C86;margin:14px 0 6px}
+.rvc .go{font:600 11.5px Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);text-decoration:none}
+.ai{background:#E3E8E0}
+.ai h2 em{font-style:italic;color:var(--rose)}
+.aig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.aig>div{background:#fff;border-radius:10px;border:1px solid #D5DDD2;border-top:4px solid var(--steel);padding:22px;box-shadow:0 10px 26px rgba(0,0,0,.09);display:flex;flex-direction:column}
+.aig b{font:500 20px "Playfair Display",serif;color:var(--navy);margin-bottom:6px}
+.aig span{color:var(--sub);font-size:14.5px;flex:1}
+.aig em{margin-top:14px;padding-top:10px;border-top:1px solid #F0D3D6;font:500 italic 13px Poppins,sans-serif;color:var(--rose)}
+@media(max-width:900px){.feat.f9,.aig,.rvg{grid-template-columns:minmax(0,1fr)}.bag{grid-template-columns:1fr}
+ .hd .w{gap:8px;padding-top:8px;padding-bottom:6px}.logo .t b{font-size:17px}.logo .t small{font-size:9px;letter-spacing:.14em}.ring{width:34px;height:34px}
+ .hd .btn{padding:8px 12px;font-size:11.5px;letter-spacing:.06em}.tabs a{font-size:13px;padding:6px 10px}
+ .grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script>
+(function(){var a=document.getElementById('vareas');if(a)a.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;a.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)})});
+var v=document.getElementById('vsend');if(v)v.addEventListener('click',function(){document.getElementById('vcard').classList.add('sent')})})();
+</script>
+<script>(function(){var f=document.getElementById('fab');if(!f)return;var t=0;function up(){f.classList.toggle('top',scrollY<600)}up();addEventListener('scroll',function(){up();f.classList.add('away');clearTimeout(t);t=setTimeout(function(){f.classList.remove('away')},1200)},{passive:true})})();</script>
+<script>window.CSMS_PAGE="Gulf Coast Aesthetic preview";
+var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
+(function(){try{
+  var PAGE=window.CSMS_PAGE||'preview';
+  var q=new URLSearchParams(location.search);
+  if(q.get('me')==='1'){localStorage.setItem('csms_me','1')}
+  if(q.get('me')==='0'){localStorage.removeItem('csms_me')}
+  if(localStorage.getItem('csms_me')==='1')return;
+  var ua0=navigator.userAgent;
+  if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|facebookexternalhit|linkedin|lighthouse|pingdom|monitor/i.test(ua0))return;
+  var day=new Date().toISOString().slice(0,10),k='csms_seen_'+PAGE.replace(/\W+/g,'_');
+  if(localStorage.getItem(k)===day)return;
+  if(screen.width>=640&&screen.height<=600)return;
+  var sent=false,evs=['pointerdown','touchstart','keydown','wheel','scroll'],y0=window.scrollY;
+  function go(e){if(sent)return;if(e&&e.type==='scroll'&&(!e.isTrusted||Math.abs(window.scrollY-y0)<150))return;if(e&&e.isTrusted===false)return;sent=true;evs.forEach(function(e){removeEventListener(e,go,true)});window.__csms={sent:true,page:PAGE};
+  localStorage.setItem(k,day);
+  var ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)?'Tablet':(/Mobi|Android|iPhone/i.test(ua)?'Phone':'Computer');
+  var t=new Date().toLocaleString('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  var src=q.get('r')?('Tagged link: '+q.get('r')):(document.referrer?document.referrer:'Direct link (email, text or typed in)');
+  var vk='csms_visits',vn=(parseInt(localStorage.getItem(vk)||'0',10)+1);localStorage.setItem(vk,String(vn));
+  var fs=localStorage.getItem('csms_first')||day;localStorage.setItem('csms_first',fs);
+  var who=vn===1?'First visit from this browser':('Returning visitor: day '+vn+' they have come back (first seen '+fs+')');
+  function send(geo){if(window.__csms&&geo&&geo.city)window.__csms.city=geo.city;fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({access_key:W3K,subject:'Someone opened the '+PAGE+(geo&&geo.city?' ('+geo.city+')':''),from_name:'Preview alert',
+      message:'The '+PAGE+' was just opened.',when:t+' (Central time)',came_from:src,page:location.pathname+(location.hash||''),
+      approx_location:geo?[geo.city,geo.region,geo.country].filter(Boolean).join(', '):'unknown',
+      network:geo&&geo.org?geo.org:'unknown',visitor:who,device:dev,screen:screen.width+'x'+screen.height,language:navigator.language})});}
+  var done=false;function fin(g){if(done)return;done=true;send(g)}
+  setTimeout(function(){fin(null)},4000);
+  fetch('https://ipapi.co/json/').then(function(r){return r.json()}).then(function(j){if(j&&!j.error)fin({city:j.city,region:j.region,country:j.country_name,org:j.org});else throw 0})
+  .catch(function(){fetch('https://ipwho.is/').then(function(r){return r.json()}).then(function(j){fin({city:j.city,region:j.region,country:j.country,org:j.connection&&(j.connection.org||j.connection.isp)})}).catch(function(){fin(null)})});
+  }
+  evs.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});
+}catch(e){}})();
+
+</script>
+<script>/* visit summary: time on page, scroll, sections seen, screens viewed, clicks */
+(function(){try{
+  var t0=Date.now(),maxS=0,seen=[],views=[],clicks=[],done=false;
+  function sc(){var h=document.documentElement,y=(window.pageYOffset||h.scrollTop||0)+innerHeight,p=Math.min(100,Math.round(y/Math.max(h.scrollHeight,1)*100));if(p>maxS)maxS=p}
+  addEventListener('scroll',sc,{passive:true});sc();
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=(e.target.innerText||'').replace(/\s+/g,' ').trim().slice(0,60);if(t&&seen.indexOf(t)<0)seen.push(t)}})},{threshold:0.6});
+    document.querySelectorAll('h2').forEach(function(h){io.observe(h)})}
+  function nm(h){h=(h||'').replace('#','');return({'':'The website',site:'The website',plan:'Your plan page',office:'Back office'})[h]||('#'+h)}
+  function vw(){setTimeout(function(){var n=nm(location.hash);if(views[views.length-1]!==n)views.push(n)},400)}
+  addEventListener('hashchange',vw);vw();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button,[data-cat],[onclick]');if(!a)return;var l=(a.innerText||a.getAttribute('aria-label')||a.getAttribute('href')||'').replace(/\s+/g,' ').trim().slice(0,50);if(l&&clicks.indexOf(l)<0)clicks.push(l)},true);
+  function leave(){var c=window.__csms;if(done||!c||!c.sent)return;done=true;
+    var s=Math.round((Date.now()-t0)/1000),dur=s<60?s+' seconds':Math.floor(s/60)+' min '+(s%60)+' sec';
+    var f=new FormData();f.append('access_key',W3K);
+    f.append('subject','Visit summary: '+c.page+(c.city?' ('+c.city+')':'')+', '+dur);
+    f.append('from_name','Preview alert');
+    f.append('message','Someone just left (or switched away from) the '+c.page+'.');
+    f.append('time_on_page',dur);
+    f.append('scrolled',maxS+'% of the page (furthest point)');
+    f.append('screens_viewed',views.join(' > ')||'Store front');
+    f.append('sections_seen',seen.length?seen.join(' | '):'none past the top');
+    f.append('clicked',clicks.length?clicks.join(' | '):'nothing');
+    try{navigator.sendBeacon('https://api.web3forms.com/submit',f)}catch(e){}}
+  addEventListener('pagehide',leave);
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')leave()});
+}catch(e){}})();
+</script>
+</body>
+</html>
