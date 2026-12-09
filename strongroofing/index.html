@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cmsgulfcoast.com/strongroofing/">
+<meta property="og:title" content="Strong Roofing · Your preview">
+<meta property="og:description" content="A private preview built for Strong Roofing: free inspections booked 24/7, an AI front desk and a storm-claim tracker.">
+<meta property="og:image" content="https://cmsgulfcoast.com/strongroofing/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Strong Roofing · Preview</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anton@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/800.css">
+<style>
+:root{--navy:#0F2D5C;--navy2:#1E5BD8;--sky:#5B8FE6;--ice:#EDF3FC;--ice2:#F7FAFE;--red:#C8102E;--red2:#A50D26;--rose:#FCE8EB;--ink:#1A1F36;--sub:#56607A;--line:#D8E0EC;--ok:#1E7A4C;--warm:#FFF6E0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{margin:0;font:400 16px/1.62 "Barlow",Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Barlow",Arial,sans-serif;font-weight:800;margin:0;color:var(--navy);letter-spacing:-.015em}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08}
+h2 em,h1 em{font-style:normal;color:var(--red)}
+.kick{margin:0 0 10px;font:700 14px "Barlow",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border:2px solid var(--red);background:var(--red);color:#fff;font:700 15px "Barlow",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;border-radius:0}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.nv{background:var(--navy);border-color:var(--navy)}
+.btn.nv:hover{background:var(--navy2);border-color:var(--navy2)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.muted{color:var(--sub);font-size:13px}
+section.s{padding:76px 0}
+.sh{margin-bottom:32px;max-width:780px}
+.sh p{color:var(--sub);margin:10px 0 0;font-size:16.5px}
+.sh h2:after{content:"";display:block;width:56px;height:4px;background:var(--red);margin-top:16px}
+.smp{display:inline-block;font:700 12px "Barlow",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8A6412;background:#FFF3D6;padding:3px 8px}
+
+/* preview bar + header */
+.pv{background:var(--ice);color:var(--sub);font-size:12.5px;text-align:center;padding:7px 12px}
+.pv b{color:var(--ink)}
+.pv .pvc{margin-left:8px;font-weight:600;color:var(--red);white-space:nowrap}
+.alert{background:var(--red);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.alert b{font-weight:700}
+.alert a{color:#fff;font-weight:700;margin-left:6px}
+header.hd{position:sticky;top:0;z-index:40;background:#fff;box-shadow:0 6px 18px rgba(20,30,80,.08)}
+.hd .top .w{display:flex;align-items:center;gap:22px;height:84px}
+.logo img{height:50px;width:auto}
+.hd nav.sn{display:flex;gap:22px;margin-left:auto}
+.hd nav.sn a{font:600 16px "Barlow",sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--navy);padding:4px 0;border-bottom:2px solid transparent}
+.hd nav.sn a:hover{border-bottom-color:var(--red)}
+.hd .rt{display:flex;align-items:center;gap:16px}
+.hd .rt .ph{text-decoration:none;text-align:right;line-height:1.15}
+.hd .rt .ph small{display:block;font:700 11.5px "Barlow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.hd .rt .ph b{font:800 19px "Barlow",sans-serif;color:var(--navy)}
+.tabrow{background:linear-gradient(90deg,var(--rose),var(--ice));border-top:1px solid var(--line)}
+.tabrow .w{display:flex;align-items:center;gap:18px;padding-top:9px;padding-bottom:9px}
+.tabs{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 16px}
+.tabs .tl{font:700 12px "Barlow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-right:4px;white-space:nowrap}
+.tabs a{display:flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1.5px solid transparent;background:#fff;color:var(--ink);font:600 14px "Barlow",sans-serif;text-decoration:none;box-shadow:0 2px 6px rgba(20,30,80,.10);white-space:nowrap;transition:transform .2s}
+.tabs a i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--rose);color:var(--red);font:700 11.5px "Barlow",sans-serif}
+.tabs a:hover{transform:translateY(-1px);border-color:var(--red)}
+.tabs a.on{background:var(--navy);color:#fff}
+.tabs a.on i{background:#fff;color:var(--navy)}
+.tabs a.nudge{animation:tn 1.8s ease-in-out infinite}
+@keyframes tn{0%,100%{box-shadow:0 2px 6px rgba(20,30,80,.1),0 0 0 0 rgba(210,38,47,.45)}50%{box-shadow:0 2px 6px rgba(20,30,80,.1),0 0 0 7px rgba(210,38,47,0)}}
+@media(prefers-reduced-motion:reduce){.tabs a.nudge{animation:none}}
+.tabrow .th{font-size:13px;color:var(--sub)}
+@media(max-width:1050px){.hd nav.sn{display:none}.hd .rt{margin-left:auto}.tabrow .th{display:none}}
+@media(max-width:700px){.hd .top .w{height:68px;gap:10px}.logo img{height:36px}.hd .rt .ph{display:none}.hd .rt .btn{padding:10px 12px;font-size:13px;letter-spacing:.08em}.tabs{width:100%;padding:4px;gap:4px}.tabs .tl{display:none}.tabs a{flex:1 1 0;min-width:0;justify-content:center;padding:8px 4px;font-size:12px;gap:4px}.tabs a i{width:17px;height:17px;font-size:10px}header.hd{position:static}}
+
+/* hero */
+.hero{position:relative;min-height:600px;display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,30,64,.82) 0%,rgba(10,30,64,.55) 42%,rgba(10,30,64,0) 72%),linear-gradient(0deg,rgba(10,30,64,.45),rgba(10,30,64,0) 40%)}
+.hero .w{position:relative;z-index:2;width:100%;padding-top:80px;padding-bottom:56px}
+.hero .in{max-width:600px}
+.hero .since{display:inline-flex;gap:10px;align-items:center;font:800 13px "Barlow",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--red);padding:7px 12px;margin-bottom:16px}
+.hero h1{color:#fff;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(44px,6vw,80px);line-height:.98;text-transform:uppercase;letter-spacing:.01em}
+.hero h1 em{display:block;color:#9CC0FF}
+.hero p{font-size:18px;margin:16px 0 24px;color:#E7EEFA;max-width:540px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff;border-color:#fff}
+.hero .btn.ghost:hover{background:#fff;color:var(--navy)}
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .w{display:grid;grid-template-columns:repeat(5,1fr)}
+.trust div{padding:18px 10px;text-align:center;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font:400 24px Anton,Impact,sans-serif;color:var(--navy);letter-spacing:.02em}
+.trust span{font:700 11.5px "Barlow",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+@media(max-width:900px){.hero{min-height:520px}.hero:before{background:linear-gradient(0deg,rgba(10,30,64,.85) 10%,rgba(10,30,64,.35) 70%)}.trust .w{grid-template-columns:1fr 1fr}.trust div{border-bottom:1px solid var(--line)}}
+
+/* booking */
+.bookw{background:var(--ice2)}
+.bk{display:grid;grid-template-columns:.85fr 1.15fr;background:#fff;box-shadow:0 22px 50px rgba(20,30,80,.12);border-top:5px solid var(--red)}
+.bk .l{padding:36px;background:var(--ice)}
+.bk .l h2{font-size:36px}
+.bk .l p{color:var(--sub)}
+.bk .l ul{list-style:none;padding:0;margin:16px 0 0}
+.bk .l li{position:relative;padding:8px 0 8px 28px;border-bottom:1px solid var(--line);font-size:15px}
+.bk .l li:before{content:"✓";position:absolute;left:0;top:7px;color:var(--red);font-weight:800}
+.em{margin-top:18px;background:#fff;border-left:4px solid var(--red);padding:14px 16px;font-size:14.5px}
+.em b{display:block;color:var(--red);font:800 16px "Barlow",sans-serif}
+.bk .r{padding:32px}
+.step{display:none}.step.on{display:block}
+.prog{display:flex;gap:6px;margin-bottom:18px}
+.prog i{flex:1;height:5px;background:var(--line)}
+.prog i.on{background:var(--red)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);padding:14px;cursor:pointer;font:600 15px "Barlow",sans-serif;color:var(--ink)}
+.opt .oi{flex:none;width:34px;height:34px;display:grid;place-items:center;background:var(--ice);color:var(--navy);font-size:17px}
+.opt small{display:block;color:var(--sub);font-weight:400;font-size:13px;margin-top:2px}
+.opt:hover,.opt.sel{border-color:var(--navy);background:var(--ice2)}
+.opt.urg{border-color:#F0B9BC}
+.opt.urg .oi{background:var(--rose);color:var(--red)}
+.opt.new .nb{display:inline-block;font:700 11px "Barlow",sans-serif;letter-spacing:.12em;background:var(--red);color:#fff;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:8px 0 14px}
+.days button,.slots button{border:1.5px solid var(--line);background:#fff;padding:10px 4px;font:600 14px "Barlow",sans-serif;cursor:pointer;color:var(--ink)}
+.days button small{display:block;color:var(--sub);font-size:12px;font-weight:400}
+.days button.sel,.slots button.sel{border-color:var(--navy);background:var(--navy);color:#fff}
+.days button.sel small{color:#C9D6F0}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.slots button small{display:block;font-weight:400;font-size:12px;color:var(--sub)}
+.slots button.sel small{color:#C9D6F0}
+.slots button.full{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.fld{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.fld input,.fld select{font:15px "Barlow",sans-serif;padding:12px 14px;border:1.5px solid var(--line);width:100%;background:#fff}
+.fld .full{grid-column:1/-1}
+.chk{display:flex;gap:10px;align-items:center;font-size:14.5px;margin:4px 0 16px;color:var(--sub)}
+.done{text-align:center;padding:26px 10px}
+.done .ck{width:58px;height:58px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:26px;margin:0 auto 12px}
+.back{background:none;border:0;color:var(--sub);font:600 13px "Barlow",sans-serif;cursor:pointer;padding:0;margin-bottom:10px}
+@media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}.bk .l,.bk .r{padding:24px}.opts,.fld{grid-template-columns:1fr}.slots{grid-template-columns:1fr 1fr}}
+
+/* services */
+.svc{background:#fff}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.sp{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.sp:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(20,30,80,.14)}
+.sp .im{aspect-ratio:16/10;overflow:hidden;position:relative}
+.sp .im img{width:100%;height:100%;object-fit:cover}
+.sp .im .tg{position:absolute;left:0;top:14px;background:var(--red);color:#fff;font:700 13px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px}
+.sp .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.sp h3{font-size:22px;margin-bottom:6px}
+.sp p{margin:0 0 14px;color:var(--sub);font-size:15px}
+.sp a{margin-top:auto;font:700 14px "Barlow",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);text-decoration:none}
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.more div{background:var(--ice2);border-left:4px solid var(--sky);padding:14px 16px;font-weight:600;color:var(--navy);font-size:15px}
+.more small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+@media(max-width:900px){.sg{grid-template-columns:minmax(0,1fr)}.more{grid-template-columns:1fr 1fr}}
+
+/* new services band */
+.newb{background:var(--rose)}
+.newb .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.newb .nb{display:inline-block;font:700 14px "Barlow",sans-serif;letter-spacing:.2em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 12px;margin-bottom:12px}
+.newb p{color:#5A4A50;font-size:16.5px}
+.lists{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lists>div{background:#fff;padding:20px 22px;border-top:4px solid var(--red)}
+.lists h3{font-size:21px;margin-bottom:8px}
+.lists ul{margin:0;padding-left:18px;color:var(--sub);font-size:14.5px;line-height:1.75}
+@media(max-width:900px){.newb .w,.lists{grid-template-columns:minmax(0,1fr)}}
+
+/* ESA plan */
+.esa .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.esa .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.esa .perks div{background:var(--ice);padding:18px 14px;text-align:center}
+.esa .perks b{display:block;font:900 32px/1 "Barlow",sans-serif;color:var(--red)}
+.esa .perks span{display:block;margin-top:8px;font-size:13.5px;color:var(--sub)}
+.esa .pic{position:relative}
+.esa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:0 22px 46px rgba(20,30,80,.18)}
+.esa .rem{position:absolute;left:-26px;bottom:-26px;width:290px;background:#fff;box-shadow:0 18px 40px rgba(20,30,80,.2);padding:16px;border-top:4px solid var(--navy);font-size:14px}
+.esa .rem .lb{font:700 12px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.esa .rem p{margin:6px 0 0;color:var(--ink)}
+@media(max-width:900px){.esa .w{grid-template-columns:minmax(0,1fr)}.esa .rem{position:static;width:auto;margin-top:12px}.esa .perks{grid-template-columns:1fr}}
+
+/* financing */
+.fin{background:var(--ice2)}
+.fin .box{display:grid;grid-template-columns:1fr 1fr;background:#fff;box-shadow:0 18px 44px rgba(20,30,80,.1)}
+.fin .l{padding:34px}
+.fin .l ul{list-style:none;padding:0;margin:16px 0 0}
+.fin .l li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--sub)}
+.fin .l li b{color:var(--navy)}
+.fin .r{padding:34px;background:var(--ice)}
+.calc label{display:block;font:700 13px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.calc .amt{font:900 40px "Barlow",sans-serif;color:var(--navy);margin:4px 0}
+.calc input[type=range]{width:100%;accent-color:var(--red)}
+.calc .pm{margin-top:16px;background:#fff;padding:16px 18px;border-left:4px solid var(--red)}
+.calc .pm b{font:900 34px "Barlow",sans-serif;color:var(--red)}
+.calc .pm span{color:var(--sub);font-size:14px}
+.calc small{display:block;margin-top:10px;color:var(--sub);font-size:12.5px}
+.payrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:900px){.fin .box{grid-template-columns:minmax(0,1fr)}.fin .l,.fin .r{padding:24px}}
+
+/* story */
+.story .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.story .ph{position:relative}
+.story .ph img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.story .ph .stamp{position:absolute;right:-18px;bottom:24px;background:var(--navy);color:#fff;padding:14px 18px;text-align:center}
+.story .ph .stamp b{display:block;font:900 34px/1 "Barlow",sans-serif}
+.story .ph .stamp span{font:600 13px "Barlow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C9D6F0}
+.story p{color:var(--sub);font-size:16.5px}
+.story .q{font:600 italic 21px/1.45 "Barlow",sans-serif;color:var(--navy);border-left:4px solid var(--red);padding-left:18px;margin:22px 0 8px}
+.story .qa{font-size:14px;color:var(--sub);padding-left:22px}
+@media(max-width:900px){.story .w{grid-template-columns:minmax(0,1fr)}.story .ph .stamp{right:12px}}
+
+/* reviews */
+.rev{background:var(--ice)}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rg>div{background:#fff;padding:24px;display:flex;flex-direction:column;border-top:4px solid var(--red);box-shadow:0 12px 28px rgba(20,30,80,.08)}
+.rg .st{color:var(--red);letter-spacing:.12em;font-size:17px}
+.rg p{margin:10px 0 14px;font-size:15.5px}
+.rg b{margin-top:auto;font:700 15px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+@media(max-width:900px){.rg{grid-template-columns:minmax(0,1fr)}}
+
+/* team + area */
+.team .w{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.team img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.tm{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.tm div{border-left:4px solid var(--sky);padding:8px 12px;background:var(--ice2)}
+.tm b{display:block;color:var(--navy)}
+.tm span{font-size:13px;color:var(--sub)}
+.area{margin-top:22px;font-size:15px;color:var(--sub)}
+.area b{color:var(--navy)}
+@media(max-width:900px){.team .w{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--ice);color:var(--sub);padding:46px 0 28px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px;align-items:start}
+footer img{height:46px;width:auto;margin-bottom:12px}
+footer b{display:block;color:var(--navy);margin-bottom:8px;font:700 14px "Barlow",sans-serif;letter-spacing:.16em;text-transform:uppercase}
+footer a{text-decoration:none}
+footer .bot{border-top:1px solid var(--line);margin-top:26px;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px}
+@media(max-width:860px){footer .cols{grid-template-columns:1fr 1fr}}
+
+/* chat */
+.fab{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;align-items:center;background:none;border:0;padding:0;cursor:pointer}
+.fab .fc{width:62px;height:62px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 5px rgba(255,255,255,.9),0 18px 36px rgba(20,30,80,.25);transition:transform .25s}
+.fab:hover .fc{transform:translateY(-2px);background:var(--red2)}
+.fab .fl{display:flex;flex-direction:column;align-items:flex-end;margin-right:14px;background:#fff;border:1px solid var(--line);padding:9px 16px 10px;box-shadow:0 12px 28px rgba(20,30,80,.12);text-align:right;line-height:1.2;transition:opacity .3s,transform .3s}
+.fab .fl em{font:800 15px "Barlow",sans-serif;font-style:normal;color:var(--navy)}
+.fab .fl small{font:500 12px "Barlow",sans-serif;color:var(--sub);margin-top:3px}
+.fab.top .fl,.fab.away .fl{opacity:0;transform:translateX(8px);pointer-events:none}
+body:has(.chat.open) .fab .fl,body:has(.aicall:not([hidden])) .fab .fl{display:none}
+.chat{position:fixed;right:22px;bottom:96px;z-index:61;width:380px;max-width:calc(100vw - 28px);height:560px;max-height:calc(100vh - 120px);background:#fff;box-shadow:0 24px 60px rgba(20,30,80,.3);display:none;flex-direction:column;border:1px solid var(--line)}
+.chat.open{display:flex}
+.chat .ch{background:var(--navy);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.chat .ch .inc{display:inline-block;font:700 11px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--red);padding:2px 8px;margin-bottom:6px}
+.chat .ch b{display:block;font:800 17px "Barlow",sans-serif}
+.chat .ch small{display:block;color:#C9D6F0;font-size:12px}
+.chat .ch button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.log{flex:1;overflow:auto;padding:14px;background:var(--ice2);display:flex;flex-direction:column;gap:10px}
+.b{max-width:88%;padding:10px 13px;font-size:14px;line-height:1.5}
+.b.me{align-self:flex-end;background:var(--navy);color:#fff}
+.b.ai{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.b.ai .bkbtn{display:inline-block;margin-top:8px;font:700 13px "Barlow",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--red);padding:6px 11px;cursor:pointer;border:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;border-top:1px solid var(--line)}
+.chips button{border:1px solid var(--line);background:#fff;color:var(--ink);font:500 12.5px "Barlow",sans-serif;padding:6px 10px;cursor:pointer}
+.chat form{display:flex;border-top:1px solid var(--line)}
+.chat input{flex:1;border:0;padding:13px 14px;font:14px "Barlow",sans-serif;outline:none}
+.chat form button{border:0;background:var(--red);color:#fff;padding:0 16px;font:700 14px "Barlow",sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.disc{font-size:11px;color:var(--sub);padding:6px 12px 8px;background:#fff}
+.aicall{position:fixed;right:24px;bottom:104px;z-index:61;width:300px;background:#fff;border-top:4px solid var(--red);padding:18px 18px 16px;box-shadow:0 22px 50px rgba(20,30,80,.22);font-size:14px}
+.aicall:after{content:"";position:absolute;right:34px;bottom:-9px;width:16px;height:16px;background:#fff;transform:rotate(45deg)}
+.aicall .tg{display:inline-block;font:700 12px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);background:var(--rose);padding:3px 9px;margin-bottom:8px}
+.aicall b{display:block;font:800 19px "Barlow",sans-serif;color:var(--navy)}
+.aicall p{margin:6px 0 12px;color:var(--sub);line-height:1.5}
+.aicall .try{background:var(--red);color:#fff;border:0;padding:10px 16px;font:700 14px "Barlow",sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.aicall .x,.mkc .x{position:absolute;right:8px;top:6px;border:0;background:none;font-size:20px;color:#98A2B8;cursor:pointer;line-height:1;padding:4px}
+body:has(.chat.open) .aicall{display:none}
+.mk{position:fixed;left:20px;bottom:22px;z-index:62;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 6px;box-shadow:0 12px 30px rgba(20,30,80,.16);cursor:pointer;text-align:left}
+.mk .av{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 11px "Barlow",sans-serif;letter-spacing:.04em}
+.mk b{display:block;font:700 13px "Barlow",sans-serif;color:var(--ink)}
+.mk small{display:block;font:500 11.5px "Barlow",sans-serif;color:var(--red)}
+.mkc{position:fixed;left:20px;bottom:84px;z-index:63;width:310px;background:#fff;border-top:4px solid var(--navy);padding:20px;box-shadow:0 24px 54px rgba(20,30,80,.25)}
+.mkc h3{font-size:22px}
+.mkc .r{margin:2px 0 10px;color:var(--red);font-size:13px;font-weight:600}
+.mkc p{color:var(--sub);font-size:14px;margin:0 0 12px}
+.mkc .btn{width:100%;margin-top:4px}
+.mkc .em2{text-align:center;font-size:12.5px;margin:6px 0 8px}
+.mkc .lk{display:block;margin-top:12px;font-size:13px;font-weight:700;color:var(--navy);text-decoration:none}
+@media(max-width:900px){.fab{right:14px;bottom:14px}.fab .fl{display:none}.fab .fc{width:56px;height:56px}}
+@media(max-width:700px){.aicall{right:12px;left:12px;width:auto;bottom:84px;padding:14px;display:none}body.scrolled .aicall:not([hidden]){display:block}.aicall p{display:none}.mk{left:12px;bottom:14px;padding:5px 12px 5px 5px}.mk .av{width:32px;height:32px}.mkc{left:12px;right:12px;width:auto;bottom:72px}}
+
+/* plan */
+.pl-hero{background:linear-gradient(180deg,var(--ice),#fff);padding:60px 0 36px}
+.pl-hero h1{font-size:clamp(36px,4.8vw,58px);line-height:1.04;max-width:940px}
+.pl-hero p{font-size:18px;color:var(--sub);max-width:800px;margin:16px 0 0}
+.find{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fcd{background:#fff;border-top:4px solid var(--red);padding:22px;box-shadow:0 12px 30px rgba(20,30,80,.10)}
+.fcd h3{font-size:21px;margin-bottom:6px}
+.fcd p{margin:0;color:var(--sub);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.cards>div{background:#fff;border-top:4px solid var(--navy);padding:22px;box-shadow:0 12px 30px rgba(20,30,80,.10);display:flex;flex-direction:column}
+.cards .n{font:700 14px "Barlow",sans-serif;letter-spacing:.14em;color:var(--red)}
+.cards h3{font-size:21px;margin:6px 0 8px}
+.cards p{margin:0;color:var(--sub);font-size:15px}
+.cards em{margin-top:14px;padding-top:10px;border-top:1px solid var(--line);font:500 italic 13.5px "Barlow",sans-serif;color:var(--red)}
+.cards .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--rose);color:var(--red);font:700 19px "Barlow",sans-serif;margin-bottom:12px}
+.cards>div.hl{border-top-color:var(--red);background:var(--ice2)}
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:24px}
+.safe div{background:#fff;padding:22px;border-left:4px solid var(--sky)}
+.safe h3{font-size:20px;margin-bottom:8px}
+.safe ul{margin:0;padding-left:18px;color:var(--sub);font-size:15px}
+.samples{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.phone{background:#fff;box-shadow:0 14px 34px rgba(20,30,80,.12);padding:22px}
+.phone .lbl{font:700 13px "Barlow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:10px}
+.sms{background:var(--ice2);padding:14px;font-size:15px;border-left:3px solid var(--navy)}
+.mail h3{font-size:23px;margin:8px 0}
+.mail p{color:var(--sub);font-size:15px;margin:0 0 12px}
+.payx{background:var(--ice)}
+.payx .w{padding-top:64px;padding-bottom:60px}
+.payx .pl p{color:var(--sub);font-size:17px;margin-top:12px;max-width:820px}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.pg>div{background:#fff;border-top:4px solid var(--red);padding:24px;box-shadow:0 14px 34px rgba(20,30,80,.1)}
+.pg b{display:block;font:900 40px/1 "Barlow",sans-serif;color:var(--navy)}
+.pg span{display:block;margin-top:10px;color:var(--sub);font-size:15px}
+.roi{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:24px;background:#fff;padding:26px;box-shadow:0 14px 34px rgba(20,30,80,.1)}
+.roi h3{font-size:24px;margin-bottom:8px}
+.roi .rl p:not(.kick){color:var(--sub);margin:0;font-size:15px}
+.roi .rr{background:var(--ice2);padding:16px 18px}
+.roi .rr>div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--sub)}
+.roi .rr>div b{font:800 20px "Barlow",sans-serif;color:var(--navy);white-space:nowrap}
+.roi .rr>div.t{border-bottom:0;flex-wrap:wrap}.roi .rr>div.t b{color:var(--red);font:700 14px "Barlow",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.payx .pn{color:var(--sub);font-size:13px;margin-top:18px}
+.svg4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.svg4>div{background:#fff;border-top:4px solid var(--navy);padding:22px;box-shadow:0 12px 30px rgba(20,30,80,.10)}
+.svg4>div:nth-child(4){border-top-color:var(--red)}
+.svg4 .when{display:inline-block;font:700 12px "Barlow",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red);background:var(--rose);padding:4px 10px;margin-bottom:12px}
+.svg4 h3{font-size:21px;margin-bottom:10px}
+.svg4 ul{margin:0;padding:0;list-style:none}
+.svg4 li{position:relative;padding:7px 0 7px 18px;border-bottom:1px solid #EDF1F7;font-size:14.5px;color:var(--sub)}
+.svg4 li:last-child{border-bottom:0}
+.svg4 li:before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;background:var(--red)}
+.steps5{margin-top:36px;background:var(--ice);padding:26px}
+.steps5 ol{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:st}
+.steps5 li{counter-increment:st;background:#fff;padding:16px;box-shadow:0 6px 16px rgba(0,0,0,.06)}
+.steps5 li:before{content:counter(st);display:grid;place-items:center;width:30px;height:30px;background:var(--navy);color:#fff;font:700 13px "Barlow",sans-serif;margin-bottom:10px}
+.steps5 b{display:block;font-weight:700;color:var(--navy)}
+.steps5 span{font-size:13.5px;color:var(--sub)}
+.cz{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+.cz>div{background:var(--rose);padding:24px;border-left:4px solid var(--red)}
+.cz h3{font-size:22px;margin-bottom:6px}
+.cz p:not(.kick){margin:0;color:#5A4A50;font-size:15px}
+.offer{background:var(--ice);border-top:5px solid var(--red)}
+.offer .w{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;padding-top:60px;padding-bottom:60px}
+.offer p:not(.kick),.offer li{color:var(--sub)}
+.offer ul{padding-left:18px}
+.ofg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin:20px 0 14px}
+.ofg>div{padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:center}
+.ofg span{grid-row:1;font:700 13px "Barlow",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.ofg b{grid-row:2;white-space:nowrap;font:900 40px/1 "Barlow",sans-serif}
+.ofg b s{font-size:.5em;opacity:.7;margin-right:6px}
+.ofg small{grid-column:2;grid-row:1/3;font-size:14px;line-height:1.45}
+.ofg .wv{background:var(--red);color:#fff}
+.ofg .ad{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.ofg .ad b{color:var(--navy)}
+.ofg .ad small{color:var(--sub)}
+.offer .mo{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;background:#fff;border:2px solid var(--navy);padding:16px 18px}
+.offer .mo b{font:900 46px/1 "Barlow",sans-serif;color:var(--navy)}
+.offer .mo span{font-size:16px;font-weight:600;color:var(--navy)}
+.offer .mo small{flex-basis:100%;color:var(--sub);font-size:14px}
+.excl{background:#fff;border-left:4px solid var(--red);padding:14px 16px;margin:16px 0;color:var(--sub)}
+.excl b{color:var(--navy)}
+.who{background:#fff;color:var(--ink);padding:26px;align-self:start;box-shadow:0 14px 34px rgba(20,30,80,.1)}
+.who h3{font-size:23px}
+.who p:not(.kick){color:var(--sub);font-size:14.5px}
+.who .btn{width:100%;margin-top:8px}
+@media(max-width:1000px){.svg4{grid-template-columns:repeat(2,minmax(0,1fr))}.steps5 ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.find,.cards,.safe,.samples,.pg,.roi,.cz,.offer .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.ofg>div{grid-template-columns:minmax(0,1fr)}.ofg small{grid-column:1;grid-row:auto;margin-top:6px}}
+@media(max-width:600px){.svg4,.steps5 ol{grid-template-columns:minmax(0,1fr)}}
+
+/* office */
+.of-wrap{background:var(--ice);padding:46px 0 64px}
+.app{background:#fff;box-shadow:0 22px 50px rgba(20,30,80,.16);border:1px solid var(--line)}
+.app .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:#F8FAFD}
+.app .bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.app .bar span{margin-left:10px;font-size:12.5px;color:var(--sub);background:#fff;border:1px solid var(--line);padding:4px 12px}
+.app .in{display:grid;grid-template-columns:210px minmax(0,1fr)}
+.side{background:var(--ice2);padding:18px 0;border-right:1px solid var(--line)}
+.side b{display:block;font:800 17px "Barlow",sans-serif;color:var(--navy);padding:0 18px 14px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.side a{display:flex;justify-content:space-between;padding:10px 18px;font-size:14px;text-decoration:none;border-left:3px solid transparent;color:var(--sub);cursor:pointer}
+.side a.on{background:#fff;color:var(--ink);border-left-color:var(--red);font-weight:600}
+.side a em{font-style:normal;background:var(--red);color:#fff;font-size:11px;padding:1px 7px}
+.mainp{padding:24px}
+.mainp h2{font-size:28px}
+.demo{display:inline-block;background:#FFF3D6;color:#8A6412;font:700 12px "Barlow",sans-serif;letter-spacing:.1em;padding:3px 8px;margin-left:8px;vertical-align:middle}
+.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 22px}
+.k4 div{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px}
+.k4 div.r{border-top-color:var(--red)}
+.k4 b{display:block;font:900 30px "Barlow",sans-serif;color:var(--navy)}
+.k4 span{font-size:13px;color:var(--sub)}
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.pipe .col{background:var(--ice2);padding:10px}
+.pipe .col>b{display:flex;justify-content:space-between;font:700 13px "Barlow",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.pipe .cd{background:#fff;border-left:3px solid var(--sky);padding:10px;margin-bottom:8px;font-size:13.5px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.pipe .cd.u{border-left-color:var(--red)}
+.pipe .cd strong{display:block}
+.pipe .cd small{display:block;color:var(--sub);font-size:12px}
+.pipe .col:nth-child(4) .cd{border-left-color:var(--ok)}
+.panel{border:1px solid var(--line);margin-bottom:18px}
+.panel .ph{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);background:#F8FAFD}
+.panel .ph b{font:800 16px "Barlow",sans-serif;color:var(--navy)}
+.panel .ph span{font-size:13px;color:var(--sub)}
+.li{display:grid;grid-template-columns:1.3fr 1.5fr .9fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.li:last-child{border-bottom:0}
+.li small{display:block;color:var(--sub);font-size:12.5px}
+.pill{font:700 12px "Barlow",sans-serif;letter-spacing:.06em;padding:4px 9px;white-space:nowrap;text-transform:uppercase}
+.pill.new{background:var(--ice);color:var(--navy)}
+.pill.ok{background:#E2F2E9;color:var(--ok)}
+.pill.q{background:#FFF3D6;color:#8A6412}
+.pill.u{background:var(--rose);color:var(--red)}
+.li button{border:1px solid var(--navy);background:#fff;color:var(--navy);font:700 13px "Barlow",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;cursor:pointer}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.inv .li{grid-template-columns:1.5fr .7fr .7fr .8fr}
+.bar2{height:6px;background:var(--line);margin-top:5px}
+.bar2 i{display:block;height:100%;background:var(--ok)}
+.bar2 i.lo{background:var(--red)}
+.scan{display:flex;gap:12px;align-items:center;background:var(--ice2);padding:12px 16px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--sub)}
+.scan .bc{font:500 15px monospace;letter-spacing:2px;color:var(--ink);background:#fff;border:1px dashed var(--sky);padding:4px 10px}
+@media(max-width:900px){.app .in{grid-template-columns:minmax(0,1fr)}.side{display:flex;overflow-x:auto;padding:0}.side b{display:none}.side a{flex:none;border-left:0;border-bottom:3px solid transparent}.side a.on{border-bottom-color:var(--red)}.k4,.pipe{grid-template-columns:1fr 1fr}.li,.inv .li{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* phone: shorter page, swipe rows */
+@media(max-width:700px){
+section.s{padding:48px 0}
+.sh{margin-bottom:22px}
+.hero .pic{height:240px}
+.hero p{font-size:16.5px}
+.sg,.rg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:0 24px 8px}
+.sg>.sp,.rg>div{flex:0 0 84%;scroll-snap-align:start}
+.more{grid-template-columns:1fr 1fr;gap:8px}
+.more div{padding:10px 12px;font-size:14px}
+.lists{grid-template-columns:minmax(0,1fr);gap:10px}
+.lists>div{padding:14px}
+.lists ul{padding-left:14px;font-size:13.5px;line-height:1.6}
+.esa .perks{grid-template-columns:repeat(3,1fr);gap:8px}
+.esa .perks b{font-size:24px}
+.esa .perks span{font-size:12px}
+.story .ph img{aspect-ratio:4/3}
+.team img{aspect-ratio:16/9}
+.tm{grid-template-columns:minmax(0,1fr);gap:8px}
+.tm div{overflow-wrap:anywhere}
+.cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:0 24px 8px}
+.cards>div{flex:0 0 84%;scroll-snap-align:start}
+.svg4{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:0 24px 8px}
+.svg4>div{flex:0 0 84%;scroll-snap-align:start}
+.samples{gap:14px}
+.pipe{grid-template-columns:minmax(0,1fr)!important}
+.k4{grid-template-columns:1fr 1fr!important}
+.mainp{padding:16px}
+.bk .l ul,.bk .l>p:not(.kick){display:none}
+.bk .l h2{font-size:28px}
+.em{margin-top:12px}
+.opts{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+.opt{padding:10px;gap:8px;font-size:14px}
+.opt .oi{width:28px;height:28px;font-size:14px}
+.opt small{font-size:12px}
+.fin .l ul li:last-child{display:none}
+.hero .pic .tag{display:none}
+footer .cols{grid-template-columns:minmax(0,1fr)!important;gap:18px}
+footer,.who,.li,.k4,.cd{overflow-wrap:anywhere}
+.hero h1{font-size:34px;letter-spacing:-.02em}
+.trust .w{grid-template-columns:1fr 1fr!important}.trust b{font-size:18px}.trust span{font-size:12px;letter-spacing:.06em}
+.more{grid-template-columns:minmax(0,1fr)!important}
+.esa .perks{grid-template-columns:minmax(0,1fr)!important}
+.pg b{font-size:28px}
+.k4{grid-template-columns:minmax(0,1fr)!important}
+.li,.inv .li{grid-template-columns:minmax(0,1fr)!important;gap:6px}
+.mainp{padding:12px!important}
+.aicall{display:none;left:auto!important;right:14px!important;bottom:84px!important;width:auto!important;max-width:240px;padding:8px 30px 8px 12px!important;border-top:0!important;border-left:4px solid var(--red)}
+.aicall:after,.aicall .tg,.aicall p{display:none!important}
+.aicall b{font-size:14px;display:inline}
+.aicall .try{display:block;margin-top:4px;padding:6px 10px;font-size:12px}
+body.scrolled .aicall:not([hidden]){display:block}
+
+.hero h1{font-size:32px}
+.hero .since{font-size:13px;letter-spacing:.14em}
+.tabs a i{display:none!important}
+.tabs a{font-size:12px;padding:8px 2px!important;overflow:hidden}
+.mk .av{font-size:9px}
+h2{font-size:26px}
+}
+.mk{z-index:59}
+
+@media(max-width:700px){
+.mk{max-width:calc(100vw - 110px);padding:5px 14px 5px 5px}
+.mk .t{min-width:0}
+.mk b{font-size:0}
+.mk b:after{content:"Built by CMS";font-size:13px}
+.mk small{white-space:nowrap}
+}
+.keep{background:#EAF5EE;border-left:5px solid var(--ok);padding:22px 24px}
+.keep .kick{color:var(--ok)}
+.keep h3{font-size:22px;margin-bottom:6px}
+.keep p:not(.kick){margin:0;color:var(--sub);font-size:15.5px}
+
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase}
+h2{font-size:clamp(32px,3.8vw,48px);line-height:1.02}
+h3{font-family:"Barlow",sans-serif;font-weight:800}
+.kick{font-weight:800;font-size:12.5px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .lm{width:44px;height:44px;background:var(--navy);display:grid;place-items:center}
+.logo b{display:block;font:400 26px/1 Anton,Impact,sans-serif;color:var(--navy);letter-spacing:.04em}
+.logo small{display:block;font:800 10px "Barlow",sans-serif;letter-spacing:.2em;color:var(--red);margin-top:3px}
+.claim{background:var(--ice)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.steps4{display:grid;gap:12px;margin-top:18px}
+.steps4 div{display:grid;grid-template-columns:44px 1fr;gap:14px;background:#fff;padding:16px;border-left:4px solid var(--navy2)}
+.steps4 i{font-style:normal;width:44px;height:44px;display:grid;place-items:center;background:var(--navy);color:#fff;font:400 20px Anton,sans-serif}
+.steps4 b{display:block;color:var(--navy)}
+.steps4 span{font-size:14.5px;color:var(--sub)}
+.tracker{background:#fff;box-shadow:0 18px 44px rgba(15,45,92,.14);border-top:5px solid var(--red)}
+.tracker .th{padding:18px 20px;border-bottom:1px solid var(--line)}
+.tracker .th b{display:block;color:var(--navy);font-size:18px}
+.tracker .th span{font-size:13px;color:var(--sub)}
+.tl{list-style:none;margin:0;padding:12px 20px 18px}
+.tl li{position:relative;padding:10px 0 10px 30px;border-bottom:1px solid #EEF2F8;font-size:14.5px}
+.tl li:last-child{border-bottom:0}
+.tl li:before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--line)}
+.tl li.d:before{background:var(--ok)}
+.tl li.n:before{background:var(--red);box-shadow:0 0 0 4px var(--rose)}
+.tl li small{display:block;color:var(--sub);font-size:12.5px}
+.ftf{background:#fff}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:230px 230px;gap:10px;margin-top:8px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal img:first-child{grid-row:span 2}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.certs span{border:1.5px solid var(--navy);color:var(--navy);font:800 12.5px "Barlow",sans-serif;letter-spacing:.06em;padding:8px 12px;text-transform:uppercase}
+.warr{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.warr div{background:var(--ice);padding:18px;text-align:center}
+.warr b{display:block;font:400 34px/1 Anton,sans-serif;color:var(--red)}
+.warr span{display:block;margin-top:6px;font-size:13.5px;color:var(--sub)}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}.gal{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gal img:first-child{grid-column:span 2;grid-row:auto}.warr{grid-template-columns:minmax(0,1fr)}}
+.hd nav.sn{gap:18px}.hd nav.sn a,.hd .rt .ph b{white-space:nowrap}
+.roi .rr>div{flex-wrap:wrap}.roi .rr>div b{white-space:normal!important;overflow-wrap:anywhere}
+@media(max-width:700px){.trust .w{grid-template-columns:1fr 1fr!important}.trust b{font-size:20px}.gal{grid-template-rows:140px 140px 140px}.logo b{font-size:20px}.logo .lm{width:36px;height:36px}.alert{font-size:12px;padding:6px 10px}.hd .top .w{height:auto!important;min-height:64px;padding-top:8px;padding-bottom:8px}.logo small{letter-spacing:.1em}.hd .rt .btn{white-space:normal;max-width:110px;overflow:hidden;padding:8px 10px!important;text-align:center;line-height:1.15}.hd .top .w{gap:8px}}
+.hero p{font-weight:500;line-height:1.5;letter-spacing:.1px;font-size:19px}@media(max-width:700px){.hero p{font-size:17px}}body{font-weight:400}
+/* ===== redesigned site body ===== */
+#v-site section.xsv,#v-site section.xbook,#v-site section.xclaim,#v-site section.xwork,#v-site section.xfort,#v-site section.xrev,#v-site section.xfin,#v-site section.xstory{scroll-margin-top:140px}
+.xhead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:34px}
+.xhead h2,.xbook h2,.xclaim h2,.xfort h2,.xstory h2,.xfin h2,.xend h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:1.02;font-size:clamp(34px,4.4vw,58px);color:var(--navy);margin:0}
+.xhead h2 em,.xclaim h2 em,.xfort h2 em,.xstory h2 em{font-style:normal;color:var(--red)}
+.xlede{font-size:18px;line-height:1.55;color:#4A5570;max-width:470px;margin:14px 0 0;font-weight:500}
+.xhead .xlede{margin:0}
+/* services */
+.xsv{padding:96px 0 90px;background:#fff}
+.xcards{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:250px 250px;gap:14px}
+.xc{position:relative;overflow:hidden;display:block;color:#fff;text-decoration:none;background:var(--navy)}
+.xc.big{grid-row:span 2}
+.xc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.xc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,45,92,0) 30%,rgba(10,28,60,.92) 100%)}
+.xc:hover img{transform:scale(1.06)}
+.xct{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 24px}
+.xct small{display:block;font:700 12px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9CC0FF}
+.xct b{display:block;font:400 32px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:6px 0 8px}
+.xc.big .xct b{font-size:52px}
+.xct i{font-style:normal;font:700 13px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px solid var(--red);padding-bottom:3px}
+.xtag{position:absolute;top:18px;left:18px;z-index:2;background:#fff;color:var(--navy);font:800 11.5px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px}
+.xtag.red{background:var(--red);color:#fff}
+/* booking */
+.xbook{padding:0 0 100px;background:#fff}
+.xbk{display:grid;grid-template-columns:1fr 1.1fr;box-shadow:0 30px 70px -30px rgba(15,45,92,.45);border-top:5px solid var(--red)}
+.xbl{background:var(--navy);color:#fff;padding:52px 46px;position:relative;overflow:hidden}
+.xbl:before{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border:40px solid rgba(255,255,255,.05);transform:rotate(45deg)}
+.xbl h2{color:#fff}.xbl h2 em{font-style:normal;color:#9CC0FF}
+.xbl>p{color:#D6E2F7;font-size:17.5px;line-height:1.55;margin:16px 0 26px;font-weight:500}
+.kick.lt{color:#FF8A9B}
+.xfeat{display:grid;gap:18px;margin-bottom:30px}
+.xfeat>div{display:flex;gap:14px;align-items:flex-start}
+.xi{flex:0 0 44px;height:44px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.xi svg{width:22px;height:22px;fill:none;stroke:#9CC0FF;stroke-width:1.8}
+.xfeat p{margin:0;color:#C9D7F0;font-size:15.5px;line-height:1.45}
+.xfeat b{display:block;color:#fff;font-size:17px;font-weight:700;margin-bottom:2px}
+.xcall{display:block;color:#fff;text-decoration:none;font:400 30px Anton,Impact,sans-serif;letter-spacing:.02em;border-top:1px solid rgba(255,255,255,.18);padding-top:20px}
+.xcall small{display:block;font:600 13px Barlow,sans-serif;letter-spacing:.06em;color:#9FB3D6;margin-bottom:4px}
+.xbr{background:#fff;padding:40px 40px 36px}
+.xbr .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.xbr .opt{display:flex;gap:12px;align-items:center;text-align:left;padding:16px;border:1.5px solid #DCE3EE;background:#fff;border-radius:0;cursor:pointer;font:700 16px Barlow,sans-serif;color:var(--navy);transition:.2s}
+.xbr .opt:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 10px 22px -14px rgba(15,45,92,.5)}
+.xbr .opt small{display:block;font-weight:500;font-size:13.5px;color:#66718A;margin-top:2px}
+.xbr .opt .oi{flex:0 0 38px;height:38px;display:grid;place-items:center;background:#EEF3FB;color:var(--navy);font-size:17px;border-radius:0}
+.xbr .opt.urg{border-color:var(--red)}.xbr .opt.urg .oi{background:var(--red);color:#fff}
+/* claims */
+.xclaim{padding:100px 0;background:linear-gradient(180deg,#F2F6FC,#fff)}
+.xcg{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.xsteps{list-style:none;margin:34px 0 0;padding:0;counter-reset:s;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.xsteps li{counter-increment:s;background:#fff;border:1px solid #DCE3EE;padding:20px 20px 18px;position:relative}
+.xsteps li:before{content:"0" counter(s);font:400 30px Anton,Impact,sans-serif;color:var(--red);display:block;margin-bottom:6px}
+.xsteps b{display:block;font-size:17px;color:var(--navy)}
+.xsteps span{display:block;font-size:14.5px;color:#5A6580;line-height:1.45;margin-top:3px}
+.xphone{position:relative;justify-self:center;width:330px;max-width:100%}
+.xscr{background:#0B1F42;padding:12px;border-radius:42px;box-shadow:0 40px 80px -30px rgba(15,45,92,.6)}
+.xsb{display:flex;justify-content:space-between;color:#fff;font:600 12px Barlow,sans-serif;padding:6px 22px 8px}
+.xapp{background:#fff;border-radius:30px;padding:20px 18px 18px;overflow:hidden}
+.xah{display:flex;gap:10px;align-items:center;padding-bottom:14px;border-bottom:1px solid #E5EAF2}
+.xah .lm{width:34px;height:34px;display:grid;place-items:center;background:var(--navy)}
+.xah b{display:block;font-size:16px;color:var(--navy)}.xah small{font-size:12px;color:#7A859C}
+.xpct{display:flex;gap:12px;align-items:center;margin:14px 0 6px}
+.xpct b{font:400 22px Anton,Impact,sans-serif;color:var(--navy)}.xpct small{display:block;font-size:11px;color:#7A859C;margin-top:-3px}
+.xbar{flex:1;height:8px;background:#E5EAF2}.xbar i{display:block;height:100%;background:var(--red)}
+.xtl{list-style:none;margin:6px 0 0;padding:0}
+.xtl li{position:relative;padding:8px 0 8px 26px;font-size:14px;font-weight:700;color:#9AA4B8}
+.xtl li:before{content:"";position:absolute;left:3px;top:12px;width:12px;height:12px;border:2px solid #C9D2E0;background:#fff;border-radius:50%}
+.xtl li small{display:block;font-weight:500;font-size:12px}
+.xtl li.d{color:var(--navy)}.xtl li.d:before{background:#1E7A4C;border-color:#1E7A4C}
+.xtl li.d small{color:#6A758C}
+.xtl li.n{color:var(--red)}.xtl li.n:before{background:var(--red);border-color:var(--red);box-shadow:0 0 0 5px rgba(200,16,46,.15)}
+.xmsg{margin-top:10px;background:#EEF3FB;padding:11px 13px;font-size:13px;line-height:1.4;color:#2A3555;border-left:3px solid var(--navy)}
+.xmsg b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin-bottom:2px}
+.xlabel{position:absolute;top:-12px;right:-10px;background:var(--red);color:#fff;font:800 11px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+/* work */
+.xwork{padding:100px 0;background:#fff}
+.xbento{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.xbento figure{margin:0;position:relative;overflow:hidden}
+.xbento .a{grid-row:span 2}.xbento .wide{grid-column:span 2;max-width:none;padding:0;font-size:inherit}
+.xbento img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.xbento figure:hover img{transform:scale(1.05)}
+.xbento figcaption{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--navy);font:800 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+/* fortified */
+.xfort{padding:100px 0;background:#F2F6FC;border-top:1px solid #E2E8F2;border-bottom:1px solid #E2E8F2}
+.xfg{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.xfimg{position:relative;height:100%;min-height:520px}
+.xfimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.xfb{position:absolute;right:-22px;bottom:34px;background:var(--red);color:#fff;padding:20px 24px}
+.xfb b{display:block;font:400 30px Anton,Impact,sans-serif;letter-spacing:.03em}.xfb span{font:700 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.xwar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 18px}
+.xwar div{background:#fff;border-top:4px solid var(--navy);padding:18px 16px}
+.xwar b{display:block;font:400 40px/1 Anton,Impact,sans-serif;color:var(--navy)}
+.xwar b small{font-size:18px;margin-left:3px}
+.xwar span{display:block;font-size:13.5px;color:#5A6580;margin-top:8px;line-height:1.35;font-weight:600}
+.xcert{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.xcert span{border:1.5px solid var(--navy);color:var(--navy);font:800 12px Barlow,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px}
+/* reviews */
+.xrev{padding:100px 0;background:#fff}
+.xrg{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:stretch}
+.xrate{background:var(--navy);color:#fff;padding:36px 30px;display:flex;flex-direction:column;justify-content:center}
+.xrate b{font:400 96px/1 Anton,Impact,sans-serif}
+.xrate .st{color:#FFC93C;font-size:22px;letter-spacing:3px;margin:6px 0}
+.xrate p{margin:0;font:800 14px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.xrate small{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);color:#B9C8E4;font-size:13.5px;font-weight:600}
+.xrc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.xrc figure{margin:0;border:1px solid #DCE3EE;padding:26px 24px;display:flex;flex-direction:column}
+.xrc .st{color:#E8A400;letter-spacing:2px}
+.xrc blockquote{margin:12px 0 18px;font-size:16.5px;line-height:1.5;color:#1E2742;font-weight:500;flex:1}
+.xrc figcaption{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--navy)}
+.xrc figcaption i{width:34px;height:34px;display:grid;place-items:center;background:var(--red);color:#fff;font-style:normal;font-weight:800}
+/* financing band */
+.xfin{background:var(--red);color:#fff;padding:46px 0}
+.xfin-in{display:flex;align-items:center;justify-content:space-between;gap:34px;flex-wrap:wrap}
+.xfin h2{color:#fff;font-size:clamp(32px,3.6vw,46px)}.xfin h2 em{font-style:normal;color:#FFD9DF}
+.xfp{display:flex;gap:34px;flex-wrap:wrap}
+.xfp p{margin:0;font-size:14px;font-weight:600;color:#FFE3E8;max-width:150px;line-height:1.35}
+.xfp b{display:block;font:400 30px Anton,Impact,sans-serif;color:#fff}
+.btn.wh{background:#fff;border-color:#fff;color:var(--red)}
+/* story */
+.xstory{padding:100px 0;background:#fff}
+.xsg{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.xarea{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.xarea span{background:#EEF3FB;color:var(--navy);font-weight:700;font-size:14px;padding:8px 12px}
+.xsimg{position:relative}
+.xsimg img{width:100%;height:460px;object-fit:cover;display:block}
+.xsb2{position:absolute;left:-22px;top:30px;background:var(--navy);color:#fff;padding:20px 24px}
+.xsb2 b{display:block;font:400 54px/1 Anton,Impact,sans-serif}.xsb2 span{font:700 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9CC0FF}
+/* end cta */
+.xend{position:relative;padding:110px 0;overflow:hidden;color:#fff}
+.xend>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.xend:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,28,60,.92),rgba(15,45,92,.55))}
+.xend .w{position:relative;z-index:2}
+.xend h2{color:#fff}.xend h2 em{font-style:normal;color:#9CC0FF}
+.xend .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.xend .btn.ghost{color:#fff;border-color:#fff;background:transparent}
+@media(max-width:960px){
+ .xhead{flex-direction:column;align-items:flex-start;gap:12px}
+ .xcards{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:200px}
+ .xc.big{grid-column:span 2;grid-row:auto;height:auto}
+ .xbk,.xcg,.xfg,.xsg,.xrg{grid-template-columns:1fr}
+ .xcg,.xfg,.xsg{gap:44px}
+ .xbento{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:200px}
+ .xbento .a{grid-row:auto;grid-column:span 2}.xbento .wide{grid-column:span 2;max-width:none;padding:0;font-size:inherit}
+ .xfimg{min-height:320px}.xfb{right:12px;bottom:12px}
+ .xrc{grid-template-columns:1fr}
+ .xsb2{left:12px;top:12px}
+}
+@media(max-width:600px){
+ .xsv,.xclaim,.xwork,.xfort,.xrev,.xstory{padding:64px 0}
+ .xbook{padding-bottom:64px}
+ .xcards{grid-template-columns:1fr;grid-auto-rows:190px}.xc.big{grid-column:auto}
+ .xc.big .xct b,.xct b{font-size:30px}
+ .xbl{padding:36px 22px}.xbr{padding:28px 18px}
+ .xbr .opts{grid-template-columns:1fr}
+ .xsteps{grid-template-columns:1fr}
+ .xbento{grid-template-columns:1fr;grid-auto-rows:210px}.xbento .a,.xbento .wide{grid-column:auto}
+ .xwar{grid-template-columns:1fr 1fr 1fr;gap:8px}.xwar b{font-size:28px}.xwar span{font-size:12px}
+ .xsimg img{height:300px}
+ .xfin-in{flex-direction:column;align-items:flex-start}
+ .xend{padding:72px 0}
+ .xlede{font-size:16.5px}
+}
+.xurg{margin-top:18px;background:#FFF3F5;border-left:4px solid var(--red);padding:14px 16px;font-size:15px;line-height:1.45;color:#3A2A30}.xurg b{display:block;color:var(--red);margin-bottom:2px}
+.xbento figure{width:100%;height:100%}
+.xlabel{right:10px}
+@media(max-width:600px){.xwar{grid-template-columns:1fr}.xwar div{display:flex;align-items:center;gap:14px}.xwar span{margin-top:0}.xfb{right:0;bottom:0}.xsb2{left:0;top:0}}
+@media(max-width:600px){.xcards{grid-auto-rows:auto}.xc{min-height:200px;display:flex;flex-direction:column;justify-content:flex-end}.xct{position:relative;padding-top:60px}.xtag{position:relative;top:auto;left:auto;align-self:flex-start;margin:16px 0 auto 16px}.xtag~.xct{padding-top:16px}}
+.xcall{white-space:nowrap}.xcall small{white-space:normal}
+
+.xfeed{padding:100px 0;background:#fff;border-top:1px solid #E2E8F2}
+.xfdg{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.xfeed h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;font-size:clamp(34px,4.4vw,58px);color:var(--navy);margin:0}.xfeed h2 em{font-style:normal;color:var(--red)}
+.xfdn{display:flex;gap:30px;margin-top:28px;padding-top:24px;border-top:1px solid #DCE3EE;flex-wrap:wrap}
+.xfdn b{display:block;font:400 30px Anton,Impact,sans-serif;color:var(--navy)}.xfdn span{font-size:14px;font-weight:600;color:#5A6580}
+.xposts{position:relative;height:540px}
+.xposts article{position:absolute;background:#fff;box-shadow:0 26px 60px -24px rgba(15,45,92,.45);border:1px solid #E2E8F2;padding:10px}
+.xposts header{display:flex;gap:9px;align-items:center;padding:2px 2px 10px}
+.xposts .lm{width:28px;height:28px;display:grid;place-items:center;background:var(--navy);flex:0 0 28px}
+.xposts header b{display:block;font-size:13.5px;color:var(--navy);line-height:1.1}.xposts header small{font-size:11.5px;color:#7A859C}
+.xposts img{display:block;width:100%;object-fit:cover}
+.xposts .p1{left:0;top:40px;width:56%;z-index:2}.xposts .p1 img{height:330px}
+.xposts .p2{right:0;top:0;width:46%;transform:rotate(2deg)}.xposts .p2 img{height:220px}
+.xposts .p3{right:4%;bottom:0;width:48%;z-index:3;transform:rotate(-1.5deg)}.xposts .p3 img{height:200px}
+.xlive{position:absolute;left:8px;bottom:22px;z-index:4;background:var(--navy);color:#fff;font:800 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px 13px;display:flex;align-items:center;gap:8px}
+.xlive i{width:8px;height:8px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.25)}
+.xspanel{display:grid;gap:12px}
+.xbig{background:var(--navy);color:#fff;padding:34px 34px 30px;border-bottom:6px solid var(--red)}
+.xbig b{display:block;font:400 120px/0.9 Anton,Impact,sans-serif}.xbig span{font:800 14px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9CC0FF}
+.xsr{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.xsr div{border:1.5px solid #DCE3EE;padding:18px 18px 16px}
+.xsr b{display:block;font:400 26px Anton,Impact,sans-serif;color:var(--navy);text-transform:uppercase}.xsr span{font-size:14px;font-weight:600;color:#5A6580}
+.xend2{padding:90px 0;background:#fff;border-top:6px solid var(--navy)}
+.xe{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.xend2 h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;font-size:clamp(34px,4.4vw,58px);color:var(--navy);margin:0}.xend2 h2 em{font-style:normal;color:var(--red)}
+.xer{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.xph{text-decoration:none;color:var(--navy);font:400 32px Anton,Impact,sans-serif;white-space:nowrap}.xph small{display:block;font:700 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+@media(max-width:960px){.xfdg{grid-template-columns:1fr;gap:40px}.xposts{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}.xposts article{position:static;width:auto!important;transform:none!important}.xposts .p1{grid-column:span 2}.xposts .p1 img{height:240px}.xposts .p2 img,.xposts .p3 img{height:150px}.xlive{position:static;grid-column:span 2;justify-self:start}}
+@media(max-width:600px){.xfeed,.xend2{padding:64px 0}.xbig b{font-size:90px}.xsr{grid-template-columns:1fr}}
+
+.xtease{display:flex;gap:14px;align-items:center;margin-top:14px;border:1.5px solid #DCE3EE;padding:10px;text-decoration:none;color:var(--navy);transition:.2s}
+.xtease:hover{border-color:var(--navy)}
+.xtease img{width:84px;height:84px;object-fit:cover;flex:0 0 84px}
+.xtease small{display:block;font-size:13px;color:#66718A;font-weight:600}.xtease b{display:block;font-size:17px;margin:2px 0}.xtease i{font-style:normal;font-size:13.5px;color:var(--red);font-weight:700}
+.xest{padding:100px 0;background:#fff;border-top:1px solid #E2E8F2}
+.xeg{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.xest h2,.xfaq h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;font-size:clamp(34px,4.4vw,58px);color:var(--navy);margin:0}.xest h2 em,.xfaq h2 em{font-style:normal;color:var(--red)}
+.xchk{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.xchk li{padding-left:30px;position:relative;font-weight:600;color:var(--navy);font-size:16px}
+.xchk li:before{content:"✓";position:absolute;left:0;top:-1px;width:20px;height:20px;background:var(--red);color:#fff;font-size:12px;display:grid;place-items:center}
+.xestc{background:var(--navy);padding:30px;box-shadow:0 30px 70px -30px rgba(15,45,92,.5);border-top:5px solid var(--red);color:#fff;min-height:360px;display:flex;flex-direction:column;justify-content:center}
+.xein label{display:block;font:800 13px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9CC0FF;margin-bottom:10px}
+.xrow{display:flex;gap:8px;flex-wrap:wrap}.xrow input{flex:1 1 220px;padding:15px 14px;border:0;font:500 16px Barlow,sans-serif;border-radius:0;min-width:0}
+.xnote{margin:12px 0 0;font-size:13px;color:#9FB3D6}
+.xeload{text-align:center;padding:30px 0}.xeload b{display:block;font-size:19px;margin-top:16px}.xeload span{font-size:14px;color:#9FB3D6}
+.xspin{width:46px;height:46px;margin:0 auto;border:4px solid rgba(255,255,255,.2);border-top-color:#fff;border-radius:50%;animation:xsp 1s linear infinite}
+@keyframes xsp{to{transform:rotate(360deg)}}
+.xemap{position:relative;height:170px;overflow:hidden}.xemap img{width:100%;height:100%;object-fit:cover;display:block}
+.xemap svg{position:absolute;inset:0;width:100%;height:100%}.xemap polygon{fill:rgba(200,16,46,.28);stroke:#FF5A72;stroke-width:.8}
+.xsamp{position:absolute;top:8px;right:8px;background:var(--red);font:800 11px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px}
+.xest-n{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.xest-n div{background:rgba(255,255,255,.07);padding:10px 12px}.xest-n b{display:block;font:400 26px Anton,Impact,sans-serif}.xest-n span{font-size:12.5px;color:#B9C8E4;font-weight:600}
+.xrange{border-left:4px solid var(--red);padding:4px 0 4px 14px;margin-bottom:16px}.xrange small{display:block;font-size:13px;color:#B9C8E4;font-weight:600}.xrange b{display:block;font:400 34px Anton,Impact,sans-serif}.xrange span{font-size:12.5px;color:#FF9AAA;font-weight:600}
+.xeres .btn{width:100%}
+.xfaq{padding:100px 0;background:#F2F6FC;border-top:1px solid #E2E8F2}
+.xfqg{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.xq details{background:#fff;border:1px solid #DCE3EE;margin-bottom:10px}
+.xq summary{cursor:pointer;list-style:none;padding:20px 54px 20px 22px;font-weight:700;font-size:17.5px;color:var(--navy);position:relative}
+.xq summary::-webkit-details-marker{display:none}
+.xq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:26px;height:26px;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:18px}
+.xq details[open] summary:after{content:"–";background:var(--red)}
+.xq details p{margin:0;padding:0 22px 20px;font-size:16px;line-height:1.55;color:#4A5570;font-weight:500}
+@media(max-width:960px){.xeg,.xfqg{grid-template-columns:1fr;gap:40px}}
+@media(max-width:600px){.xest,.xfaq{padding:64px 0}.xestc{padding:22px 18px}.xrow .btn{width:100%}.xest-n b{font-size:22px}.xrange b{font-size:28px}.xtease img{width:64px;height:64px;flex-basis:64px}}
+.xeg>*,.xfqg>*{min-width:0}.xrow .btn{white-space:normal}@media(max-width:600px){.xrow input{flex-basis:100%}}
+.xeres .btn{white-space:normal;text-align:center}
+.xest-n{grid-template-columns:repeat(auto-fit,minmax(96px,1fr))}.xq summary:after{line-height:1}
+
+.xbook{padding:90px 0;background:#EEF3FA;border-top:1px solid #E0E7F1;border-bottom:1px solid #E0E7F1}
+.xbox{background:#fff;box-shadow:0 40px 90px -30px rgba(15,45,92,.45),0 2px 6px rgba(15,45,92,.08);border-top:6px solid var(--red)}
+.xbtop{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;padding:40px 44px 32px;border-bottom:1px solid #E2E8F2;flex-wrap:wrap}
+.xbtop h2{font-size:clamp(30px,3.4vw,46px)!important;color:var(--navy)}.xbtop h2 em{font-style:normal;color:var(--red)}
+.xbtop>div>p:not(.kick){margin:10px 0 0;font-size:18px;color:#4A5570;font-weight:500}
+.xcall2{text-decoration:none;color:var(--navy);font:400 30px Anton,Impact,sans-serif;white-space:nowrap}.xcall2 small{display:block;font:700 12.5px Barlow,sans-serif;letter-spacing:.06em;color:#66718A;white-space:normal}
+.xbox .xbk{box-shadow:none;border-top:0}
+.xhow{list-style:none;padding:0;margin:8px 0 28px;counter-reset:h;display:grid;gap:22px}
+.xhow li{counter-increment:h;position:relative;padding-left:56px;color:#C9D7F0;font-size:16px;line-height:1.45}
+.xhow li:before{content:counter(h);position:absolute;left:0;top:0;width:40px;height:40px;display:grid;place-items:center;background:var(--red);color:#fff;font:400 22px Anton,Impact,sans-serif}
+.xhow b{display:block;color:#fff;font-size:18px;margin-bottom:2px}
+.xfree{display:flex;gap:16px;align-items:center;border-top:1px solid rgba(255,255,255,.18);padding-top:22px}
+.xfree b{font:400 44px Anton,Impact,sans-serif;color:#9CC0FF}.xfree span{color:#D6E2F7;font-size:15.5px;font-weight:600}
+.xti{flex:0 0 56px;height:56px;display:grid;place-items:center;background:var(--navy)}.xti svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2}
+.xtease{background:#F7F9FD}
+@media(max-width:600px){.xbook{padding:56px 0}.xbtop{padding:26px 18px 22px}.xbox{margin:0 -8px}}
+@media(min-width:961px){.xbtop{flex-wrap:nowrap}.xbtop>div{flex:1 1 auto}.xcall2{flex:none;text-align:right}}
+/* ===== plan tab redesign ===== */
+#v-plan h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;font-size:clamp(32px,4vw,54px);color:var(--navy);margin:0}
+#v-plan h2 em{font-style:normal;color:var(--red)}
+.plh{position:relative;overflow:hidden;color:#fff;padding:96px 0 84px}
+.plh>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plh:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,28,60,.95) 0%,rgba(15,45,92,.78) 55%,rgba(15,45,92,.45))}
+.plh .w{position:relative;z-index:2}
+.plh h1{color:#fff;font:400 clamp(40px,5.6vw,78px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0;max-width:900px}
+.plh h1 em{font-style:normal;color:#9CC0FF;display:block}
+.phl{font-size:19px;line-height:1.55;color:#DCE6F7;max-width:640px;margin:20px 0 28px;font-weight:500}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills span,.pkey span{font:800 13px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px}
+.pw{background:#fff;color:var(--navy)}.pa{background:#2F6FE0;color:#fff}.pm{background:var(--red);color:#fff}.pd{background:transparent;color:#fff;border:2px solid #fff}
+.pfind{padding:80px 0;background:#fff}
+.pfg{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:stretch}
+.pkeep{background:#F0F8F3;border:1.5px solid #BFE0CC;padding:34px 30px;position:relative}
+.pok{width:46px;height:46px;display:grid;place-items:center;background:#1E7A4C;color:#fff;font-size:22px;font-weight:800;margin-bottom:18px}
+.pkeep .kick{color:#1E7A4C}
+.pkeep h3{font:400 30px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;color:var(--navy);margin:0 0 12px}
+.pkeep p:last-child{font-size:16.5px;line-height:1.55;color:#3E4A63;margin:0;font-weight:500}
+.pleaks{border:1.5px solid #DCE3EE;padding:30px 30px 10px}
+.pl1{display:flex;gap:18px;padding:16px 0;border-top:1px solid #E5EAF2}
+.pl1 b{font:400 34px/1 Anton,Impact,sans-serif;color:var(--red);flex:0 0 46px}
+.pl1 h3{margin:0 0 4px;font-size:18px;color:var(--navy)}.pl1 p{margin:0;font-size:15.5px;line-height:1.5;color:#4A5570}
+.pjour{padding:90px 0;background:#F2F6FC;border-top:1px solid #E2E8F2;border-bottom:1px solid #E2E8F2}
+.pjh{max-width:720px;margin-bottom:26px}.pjh p:not(.kick){font-size:18px;color:#4A5570;margin:14px 0 0;font-weight:500}
+.pkey{display:flex;gap:8px;margin-bottom:30px;flex-wrap:wrap}.pkey span{padding:7px 11px;font-size:11.5px}
+.ptl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;position:relative}
+.ptl:before{content:"";position:absolute;left:4%;right:4%;top:22px;height:3px;background:#C9D5E8}
+.ptl li{position:relative;background:#fff;border:1px solid #DCE3EE;padding:62px 14px 16px;display:flex;flex-direction:column;border-top:4px solid var(--navy)}
+.ptl li i{position:absolute;top:-1px;left:14px;width:44px;height:44px;display:grid;place-items:center;font:400 22px Anton,Impact,sans-serif;font-style:normal;color:#fff;background:var(--navy);transform:translateY(0)}
+.ptl b{font-size:16px;color:var(--navy);line-height:1.2}
+.ptl span{font-size:13.5px;line-height:1.45;color:#4A5570;margin:6px 0 12px;flex:1}
+.ptl em{font-style:normal;font:800 11px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;align-self:flex-start;padding:5px 8px;background:var(--navy);color:#fff}
+.ptl li.m{border-top-color:var(--red)}.ptl li.m i,.ptl li.m em{background:var(--red)}
+.ptl li.a{border-top-color:#2F6FE0}.ptl li.a i,.ptl li.a em{background:#2F6FE0}
+.ppil{padding:96px 0;background:#fff}
+.pp3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pc{padding:30px 28px;border:1.5px solid #DCE3EE;position:relative}
+.pc .ptag{display:inline-block;font:800 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;background:var(--navy);color:#fff}
+.pc h3{font:400 34px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:14px 0 18px;color:var(--navy)}
+.pc ul{list-style:none;margin:0;padding:0}
+.pc li{padding:13px 0 13px 28px;border-top:1px solid #E5EAF2;position:relative;font-size:14.5px;color:#4A5570;line-height:1.4}
+.pc li:before{content:"";position:absolute;left:0;top:18px;width:12px;height:12px;background:var(--navy)}
+.pc li b{display:block;font-size:16px;color:var(--navy)}
+.pca{background:var(--navy);border-color:var(--navy);color:#fff;transform:translateY(-14px);box-shadow:0 30px 70px -30px rgba(15,45,92,.6)}
+.pca .ptag{background:#2F6FE0}.pca h3,.pca li b{color:#fff}.pca li{color:#C9D7F0;border-color:rgba(255,255,255,.14)}.pca li:before{background:#5B9BFF}
+.pno{margin:16px 0 0;padding:14px;background:rgba(255,255,255,.07);font-size:13.5px;line-height:1.45;color:#C9D7F0}.pno b{color:#fff}
+.pcm{border-top:5px solid var(--red)}.pcm .ptag{background:var(--red)}.pcm li:before{background:var(--red)}
+.pcw{border-top:5px solid var(--navy)}
+.psam{padding:90px 0;background:#F2F6FC;border-top:1px solid #E2E8F2}
+.psg{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.psm{display:grid;gap:14px}
+.pbub{max-width:520px;background:#fff;padding:16px 18px;border:1px solid #DCE3EE;box-shadow:0 14px 30px -20px rgba(15,45,92,.4);border-left:4px solid var(--navy)}
+.pbub.pbr{margin-left:auto;border-left-color:var(--red)}
+.pbub small{font:800 11px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7A859C}
+.pbub p{margin:6px 0 0;font-size:15.5px;line-height:1.5;color:#1E2742;font-weight:500}
+.proi{padding:96px 0;background:var(--navy);color:#fff}
+.prg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+#v-plan .proi h2{color:#fff}#v-plan .proi h2 em{color:#9CC0FF}
+.proi p{font-size:17px;line-height:1.55;color:#C9D7F0;font-weight:500}
+.pbig{border-top:1px solid rgba(255,255,255,.18);padding-top:18px;margin-top:22px}.pbig b{font:400 26px Anton,Impact,sans-serif;color:#fff;letter-spacing:.02em}
+.pdash{background:#fff;color:var(--navy);padding:28px;position:relative;box-shadow:0 30px 70px -30px rgba(0,0,0,.5)}
+.smp2{position:absolute;top:-12px;right:16px;background:var(--red);color:#fff;font:800 11px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px}
+.pdk{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pdk div{background:#F2F6FC;padding:14px}.pdk b{display:block;font:400 40px/1 Anton,Impact,sans-serif}.pdk span{font-size:12.5px;font-weight:700;color:#5A6580}
+.pdl{margin:20px 0 10px;font:800 12px Barlow,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:var(--red)!important}
+.pbars div{display:grid;grid-template-columns:120px 1fr 28px;gap:10px;align-items:center;padding:6px 0;font-size:13.5px;font-weight:700;color:#3E4A63}
+.pbars i{display:block;height:12px;background:var(--navy)}.pbars div:nth-child(2) i{background:#2F6FE0}.pbars div:nth-child(3) i,.pbars div:nth-child(4) i{background:var(--red)}
+.pbars b{text-align:right}
+.pme{padding:96px 0;background:#fff}
+.pmg{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.pmc>p:not(.kick){font-size:17px;line-height:1.55;color:#4A5570;font-weight:500;margin:16px 0}
+.pex{border-left:4px solid var(--red);background:#FFF3F5;padding:14px 16px;margin:0 0 22px;font-size:15.5px;color:#3A2A30}.pex b{color:var(--red)}
+.pmc .btn{margin:0 8px 8px 0}
+.pcal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pcal div{border:1.5px solid #DCE3EE;padding:22px 20px}
+.pcal span{font:800 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--navy);padding:5px 9px}
+.pcal div:nth-child(1) span{background:#2F6FE0}.pcal div:nth-child(3) span{background:var(--red)}
+.pcal h3{margin:14px 0 6px;font-size:19px;color:var(--navy)}.pcal p{margin:0;font-size:14.5px;line-height:1.5;color:#4A5570}
+.poff{padding:90px 0 70px;background:#EEF3FA;border-top:1px solid #E0E7F1}
+.pof{display:grid;grid-template-columns:1fr 1fr;background:#fff;box-shadow:0 40px 90px -30px rgba(15,45,92,.45);border-top:6px solid var(--red)}
+.pol{background:var(--navy);color:#fff;padding:44px 40px}
+#v-plan .pol h2{color:#fff}#v-plan .pol h2 em{color:#9CC0FF}
+.pol>p:not(.kick){color:#C9D7F0;font-size:16.5px;line-height:1.55;font-weight:500;margin:16px 0 20px}
+.pol ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pol li{padding-left:28px;position:relative;font-weight:600;color:#fff;font-size:15.5px}.pol li:before{content:"✓";position:absolute;left:0;width:18px;height:18px;background:var(--red);font-size:11px;display:grid;place-items:center;top:2px}
+.por{padding:44px 40px}
+.pprice b{font:400 96px/0.9 Anton,Impact,sans-serif;color:var(--navy)}.pprice span{font:800 14px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-left:8px}
+.pprice p{font-size:16px;color:#4A5570;margin:12px 0 22px;font-weight:500}
+.prow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.prow div{border:1.5px solid #DCE3EE;padding:16px}.prow span{font:800 11.5px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A859C}
+.prow b{display:block;font:400 30px Anton,Impact,sans-serif;color:var(--navy);margin:4px 0}.prow s{color:#9AA4B8;font-size:20px;margin-right:4px}
+.prow small{font-size:13px;line-height:1.4;color:#5A6580;display:block}
+.por .btn{width:100%}.pct{text-align:center;margin:10px 0 0;font-size:14px;color:#5A6580;font-weight:600}
+.pn{margin:22px 0 0;font-size:13px;color:#7A859C;text-align:center}
+@media(max-width:1100px){.ptl{grid-template-columns:repeat(4,1fr)}.ptl:before{display:none}}
+@media(max-width:960px){.pfg,.psg,.prg,.pmg,.pof{grid-template-columns:1fr}.pp3{grid-template-columns:1fr}.pca{transform:none}.ptl{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.plh{padding:64px 0 56px}.pfind,.pjour,.ppil,.psam,.proi,.pme,.poff{padding:60px 0}.ptl{grid-template-columns:1fr}.pcal,.prow{grid-template-columns:1fr}.pol,.por{padding:30px 20px}.pdk{grid-template-columns:1fr 1fr 1fr;gap:6px}.pdk b{font-size:28px}.pbars div{grid-template-columns:92px 1fr 24px;font-size:12.5px}.pprice b{font-size:72px}.pleaks,.pkeep{padding:24px 20px}.pdash{padding:22px 16px}}
+#v-plan>section>.w>*,.pfg>*,.psg>*,.prg>*,.pmg>*,.pof>*,.pp3>*{min-width:0}
+@media(max-width:600px){.pc h3{font-size:28px}.pdk{grid-template-columns:1fr}.pdk div{display:flex;gap:12px;align-items:center}.pbars div{grid-template-columns:1fr 24px}.pbars i{grid-column:1/-1;grid-row:2}.pmc .btn{width:100%;margin:0 0 8px;white-space:normal}}
+#v-plan h3,#v-plan p,#v-plan b,#v-plan span{overflow-wrap:break-word}.pct{overflow-wrap:anywhere}
+/* ===== office tab redesign ===== */
+#v-office h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;color:var(--navy);margin:0}
+#v-office .pjh h2{font-size:clamp(32px,4vw,54px)}#v-office h2 em{font-style:normal;color:var(--red)}
+.ofh{padding:84px 0 150px}
+.oapp-s{background:#EEF3FA;padding:0 0 80px;border-bottom:1px solid #E0E7F1}
+.oapp{position:relative;z-index:3;margin-top:-100px;display:grid;grid-template-columns:230px 1fr;background:#fff;box-shadow:0 40px 90px -30px rgba(15,45,92,.5),0 2px 6px rgba(15,45,92,.08);border-top:6px solid var(--red);min-height:640px}
+.oside{background:var(--navy);color:#fff;display:flex;flex-direction:column;padding:22px 0}
+.obrand{display:flex;gap:10px;align-items:center;padding:0 20px 22px;border-bottom:1px solid rgba(255,255,255,.12)}
+.obrand .lm{width:36px;height:36px;display:grid;place-items:center;background:var(--red);flex:0 0 36px}
+.obrand b{display:block;font:400 17px Anton,Impact,sans-serif;letter-spacing:.04em}.obrand small{font:700 11px Barlow,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9CC0FF}
+.oside .side{background:transparent;padding:14px 0;border:0;flex:1}
+.oside .side a{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;color:#C9D7F0;font-size:15px;font-weight:600;border-left:4px solid transparent;text-decoration:none;cursor:pointer}
+.oside .side a:hover{background:rgba(255,255,255,.05);color:#fff}
+.oside .side a.on{background:rgba(255,255,255,.1);color:#fff;border-left-color:var(--red)}
+.oside .side a em{font-style:normal;background:var(--red);color:#fff;font-size:11.5px;font-weight:800;padding:2px 8px}
+.ostorm{margin:0 16px;padding:14px;border:1px dashed rgba(255,255,255,.3)}
+.ostorm span{display:flex;gap:8px;align-items:center;font-weight:800;font-size:14px}.ostorm i{width:28px;height:16px;background:rgba(255,255,255,.25);border-radius:9px;position:relative}.ostorm i:after{content:"";position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff}
+.ostorm small{display:block;font-size:12px;color:#9FB3D6;margin-top:4px}
+.omain{min-width:0;display:flex;flex-direction:column}
+.otop{display:flex;align-items:center;gap:12px;padding:14px 26px;border-bottom:1px solid #E5EAF2}
+.osearch{flex:1;background:#F2F6FC;padding:11px 14px;font-size:14px;color:#8A94A8}
+.odemo{background:var(--red);color:#fff;font:800 11px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 9px}
+.oav{width:36px;height:36px;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800;font-size:13px}
+.opg{padding:26px}
+.oh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.oh h2{font-size:38px!important}.oh p{margin:4px 0 0;color:#5A6580;font-size:15.5px;font-weight:500}
+.odate{font:800 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7A859C}
+.ok4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}.ok4.o3{grid-template-columns:repeat(3,1fr)}
+.ok4>div{border:1.5px solid #DCE3EE;border-top:4px solid var(--navy);padding:16px}
+.ok4 b{display:block;font:400 40px/1 Anton,Impact,sans-serif;color:var(--navy)}
+.ok4 span{display:block;font-weight:700;font-size:14px;color:var(--navy);margin-top:6px}.ok4 small{font-size:12.5px;color:#7A859C;font-weight:600}
+.ok4 .okr{border-top-color:var(--red);background:#FFF5F7}.ok4 .okr b{color:var(--red)}
+.opipe{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.ocol{background:#F2F6FC;padding:12px}
+.ocol h4{margin:0 0 10px;display:flex;justify-content:space-between;font:800 12px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.ocol h4 span{background:var(--navy);color:#fff;padding:1px 7px}
+.ocd{background:#fff;padding:11px 12px;margin-bottom:8px;border-left:4px solid var(--navy);box-shadow:0 6px 14px -10px rgba(15,45,92,.4)}
+.ocd.ou{border-left-color:var(--red)}.ocd.oki{border-left-color:#1E7A4C}
+.ocd b{display:block;font-size:14.5px;color:var(--navy)}.ocd small{display:block;font-size:12.5px;color:#5A6580;margin:2px 0 7px}
+.ocd em,.otr em{font-style:normal;font:800 10.5px Barlow,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;display:inline-block}
+.s-ai{background:#2F6FE0;color:#fff}.s-fb{background:#E8EEF9;color:#1F4FB8}.s-web{background:var(--navy);color:#fff}.s-g{background:#FFF0D6;color:#8A5A00}.s-ph{background:#EEF0F4;color:#3E4A63}.s-cr{background:#E3F4EA;color:#1E7A4C}
+.og2{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.opanel{border:1.5px solid #DCE3EE}
+.oph{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-bottom:1px solid #E5EAF2}.oph b{color:var(--navy);font-size:15px}.oph span{font:800 10.5px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7A859C}
+.oai{padding:12px 16px;border-bottom:1px solid #EEF1F6;display:grid;gap:6px}
+.oq{font-size:14px;color:#3E4A63;font-style:italic}
+.oan{font-size:13.5px;color:var(--navy);font-weight:600;padding-left:12px;border-left:3px solid #2F6FE0}
+.obars{padding:10px 16px}
+.obars div{display:grid;grid-template-columns:110px 1fr 24px;gap:10px;align-items:center;padding:6px 0;font-size:13px;font-weight:700;color:#3E4A63}
+.obars i{display:block;height:10px;background:var(--navy)}.obars i.ba{background:#2F6FE0}.obars i.bm{background:var(--red)}.obars i.bg{background:#9AA4B8}.obars b{text-align:right}
+.orev{margin:6px 16px 16px;background:#F2F6FC;padding:12px 14px;display:flex;gap:12px;align-items:center}.orev b{font:400 34px Anton,Impact,sans-serif;color:var(--red)}.orev span{font-size:14px;font-weight:700;color:var(--navy)}
+.otbl{border:1.5px solid #DCE3EE}
+.otr{display:grid;grid-template-columns:1.2fr 1.6fr .9fr .7fr;gap:12px;align-items:center;padding:13px 16px;border-bottom:1px solid #EEF1F6;font-size:14px;color:#3E4A63}
+.otr:last-child{border-bottom:0}
+.otr b{color:var(--navy);display:block}.otr small{display:block;font-size:12.5px;color:#7A859C}
+.oth{background:#F2F6FC;font:800 11px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5A6580}
+.ost{font-style:normal;font:800 11px Barlow,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;display:inline-block}
+.o-u{background:var(--red);color:#fff}.o-n{background:var(--navy);color:#fff}.o-q{background:#FFF0D6;color:#8A5A00}.o-f{background:#E8EEF9;color:#1F4FB8}.o-ok{background:#E3F4EA;color:#1E7A4C}
+.otr button{border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:800 12px Barlow,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;cursor:pointer;border-radius:0}
+.olvl{height:6px;background:#E5EAF2;margin-top:6px}.olvl i{display:block;height:100%;background:#1E7A4C}.olvl i.blo{background:var(--red)}
+.oscan{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--navy);color:#fff;padding:14px 16px;margin-bottom:14px;font-size:14px}
+.obc{font-family:ui-monospace,Menlo,monospace;background:#fff;color:var(--navy);padding:6px 10px;font-weight:700;letter-spacing:.04em}
+.ocl{display:grid;gap:10px}
+.ocl>div{display:grid;grid-template-columns:170px 1fr 220px;gap:16px;align-items:center;border:1.5px solid #DCE3EE;padding:14px 16px}
+.ocl b{display:block;color:var(--navy)}.ocl span small,.ocl>div>small{font-size:13px;color:#5A6580;font-weight:600}
+.ostep{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}.ostep i{height:10px;background:#E5EAF2}.ostep i.o-d{background:#1E7A4C}.ostep i.o-x{background:var(--red)}
+.olegend{margin:12px 0 0;font-size:12.5px;color:#7A859C;font-weight:600}
+.onote{text-align:center;margin:18px 0 0;font-size:13.5px;color:#5A6580;font-weight:600}
+.ofeat{padding:90px 0;background:#fff}
+.of4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.of4>div{border:1.5px solid #DCE3EE;padding:24px 22px}
+.ofn{display:inline-block;font:400 26px Anton,Impact,sans-serif;color:#fff;padding:4px 10px;background:var(--navy)}.ofn.a{background:#2F6FE0}.ofn.m{background:var(--red)}
+.of4 h3{margin:14px 0 6px;font-size:19px;color:var(--navy)}.of4 p{margin:0;font-size:15px;line-height:1.5;color:#4A5570}
+.octa{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--navy);color:#fff;padding:24px 28px;border-left:6px solid var(--red)}
+.octa b{display:block;font:400 26px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em}.octa span{color:#C9D7F0;font-weight:500}
+@media(max-width:1100px){.opipe{grid-template-columns:1fr 1fr}.of4{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.oapp{grid-template-columns:minmax(0,1fr)}.oside{padding:0}.obrand{padding:14px 16px}.oside .side{display:flex;overflow-x:auto;padding:0}.oside .side a{flex:none;border-left:0;border-bottom:4px solid transparent;padding:12px 14px;gap:8px}.oside .side a.on{border-bottom-color:var(--red)}.ostorm{display:none}.og2{grid-template-columns:minmax(0,1fr)}.ocl>div{grid-template-columns:1fr}.otr{grid-template-columns:1fr 1fr}.oth{display:none}}
+@media(max-width:600px){.ofh{padding:60px 0 130px}.opg{padding:18px 14px}.otop{padding:12px 14px}.ok4,.ok4.o3{grid-template-columns:1fr 1fr}.opipe{grid-template-columns:minmax(0,1fr)}.of4{grid-template-columns:1fr}.ofeat{padding:60px 0}.oh h2{font-size:30px!important}.obars div{grid-template-columns:1fr 24px}.obars i{grid-column:1/-1;grid-row:2}.otr{grid-template-columns:minmax(0,1fr)}.octa .btn{width:100%}}
+#v-office *{overflow-wrap:break-word}.oapp>*,.og2>*,.opipe>*,.ok4>*{min-width:0}
+@media(max-width:600px){.ok4,.ok4.o3{grid-template-columns:minmax(0,1fr)}.osearch{display:none}.otop{justify-content:flex-end}#v-office *{overflow-wrap:normal}}
+</style>
+</head>
+<body>
+<div class="pv">Private preview made for <b>Strong Roofing</b> by <a href="https://cmsgulfcoast.com">Demian San Martin, Coastal Mississippi Systems</a>. Not a live site. Photos from your Facebook page. <a class="pvc" href="mailto:Demian@cmsgulfcoast.com?subject=Your%20preview%20for%20Strong%20Roofing">Questions? Email Demian →</a></div>
+<div class="alert"><b>Never any money down.</b> State-licensed adjuster on staff for storm claims. <a href="#book" data-goto="book">Book a free inspection →</a></div>
+<header class="hd">
+  <div class="top"><div class="w">
+    <a class="logo" href="#site"><span class="lm"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="miter"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><span><b>STRONG ROOFING</b><small>SINCE 1988 · GULFPORT</small></span></a>
+    <nav class="sn" aria-label="Site"><a href="#claims" data-goto="claims">Storm &amp; claims</a><a href="#work" data-goto="work">Our work</a><a href="#warranty" data-goto="warranty">Warranties</a><a href="#story" data-goto="story">About</a></nav>
+    <div class="rt"><a class="ph" href="tel:+12283133997"><small>Free inspections</small><b>(228) 313-3997</b></a><a class="btn" href="#book" data-goto="book">Free inspection</a></div>
+  </div></div>
+  <div class="tabrow"><div class="w"><nav class="tabs" aria-label="Preview sections"><span class="tl">Explore your preview</span><a href="#site" id="t-site"><i>1</i>The website</a><a href="#plan" id="t-plan"><i>2</i>Your plan</a><a href="#office" id="t-office"><i>3</i>Back office</a></nav><span class="th">Tap each one: the site, what's included, and what your team sees.</span></div></div>
+</header>
+
+<main id="v-site">
+<section class="hero">
+  <img src="img/hero.jpg" alt="Drone view of a new roof by Strong Roofing on a Gulf Coast waterfront home">
+  <div class="w"><div class="in">
+    <span class="since">Veteran-owned · Since 1988</span>
+    <h1>Built strong. <em>Built to last.</em></h1>
+    <p>Roof replacements, repairs and storm damage across the Mississippi Gulf Coast. Book a free inspection any time, day or night, and get help with your insurance claim from an adjuster on our staff.</p>
+    <div class="cta"><a class="btn" href="#book" data-goto="book">Book a free inspection</a><a class="btn ghost" href="#claims" data-goto="claims">Storm claim help</a></div>
+  </div></div>
+</section>
+<div class="trust"><div class="w">
+  <div><b>4.9 ★</b><span>On Google</span></div>
+  <div><b>Since 1988</b><span>Family business</span></div>
+  <div><b>BBB A+</b><span>Accredited since 2006</span></div>
+  <div><b>$0 down</b><span>Never any money down</span></div>
+  <div><b>4</b><span>Manufacturer certifications</span></div>
+</div></div>
+
+<section class="xbook" id="book"><div class="w"><div class="xbox">
+ <div class="xbtop"><div><p class="kick">Free roof inspection · book online</p><h2>Book your free roof inspection.<br><em>Day or night.</em></h2><p>No phone call needed. It takes about a minute, even at 2 a.m. after a storm.</p></div><a class="xcall2" href="tel:+12283133997"><small>Rather call? Mon–Fri 7:30–5 · Sat 8–3</small>(228) 313-3997</a></div>
+ <div class="xbk">
+ <div class="xbl">
+  <p class="kick lt">How it works</p>
+  <ol class="xhow">
+   <li><b>Tell us what's wrong</b>Storm damage, a leak, a new roof or not sure. Just pick one from the list.</li>
+   <li><b>Pick a day and time</b>Choose a time that works for you.</li>
+   <li><b>Get a text</b>The office texts you to confirm. Your inspector photographs the roof and sends you the pictures.</li>
+  </ol>
+  <div class="xfree"><b>$0</b><span>The inspection is free and there's never any money down.</span></div>
+ </div>
+ <div class="xbr">
+  <div class="prog"><i class="on" id="p1"></i><i id="p2"></i><i id="p3"></i></div>
+  <div class="step on" id="s1"><p class="kick">Step 1 of 3 · What do you need?</p>
+   <div class="opts">
+    <button class="opt urg" data-c="Storm damage or active leak"><span class="oi">!</span><span>Storm damage<small>Leak, wind or hail</small></span></button>
+    <button class="opt" data-c="Insurance claim inspection"><span class="oi">✓</span><span>Insurance claim<small>Documented for your insurer</small></span></button>
+    <button class="opt" data-c="Roof replacement estimate"><span class="oi">⌂</span><span>New roof<small>Free replacement estimate</small></span></button>
+    <button class="opt" data-c="Roof repair"><span class="oi">⚒</span><span>Repair<small>Shingles, flashing, vents</small></span></button>
+    <button class="opt new" data-c="FORTIFIED roof consultation"><span class="oi">★</span><span>FORTIFIED<small>Can lower your insurance</small></span></button>
+    <button class="opt" data-c="General roof check-up"><span class="oi">?</span><span>Not sure<small>We'll take a look</small></span></button>
+   </div>
+   <div class="xurg"><b>Active leak or fresh storm damage?</b>Pick Storm damage. It's flagged urgent and the team calls you back first thing.</div>
+   <a class="xtease" href="#estimate" data-goto="estimate"><span class="xti"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></span><span><small>Not ready to book yet?</small><b>See what a new roof might cost</b><i>Type your address, get a price range in 30 seconds →</i></span></a>
+  </div>
+  <div class="step" id="s2"><button class="back" data-back="1">← Back</button><p class="kick">Step 2 of 3 · Pick a time</p><p class="muted" id="pick"></p><div class="days" id="days"></div><div class="slots" id="slots"></div><button class="btn nv" id="to3" disabled style="opacity:.5">Continue</button></div>
+  <div class="step" id="s3"><button class="back" data-back="2">← Back</button><p class="kick">Step 3 of 3 · Where's the roof?</p><p class="muted" id="sum"></p>
+   <div class="fld"><input placeholder="Your name" maxlength="60" id="bn"><input placeholder="Mobile number" maxlength="20"><input class="full" placeholder="Street address" maxlength="80"><select class="full"><option>Gulfport</option><option>Biloxi</option><option>Long Beach</option><option>Pass Christian</option><option>Bay St. Louis</option><option>Waveland</option><option>Diamondhead</option><option>Ocean Springs</option><option>D'Iberville</option><option>Gautier</option><option>Pascagoula</option><option>Moss Point</option><option>Saucier</option><option>Wiggins</option><option>Picayune</option><option>Other</option></select></div>
+   <label class="chk"><input type="checkbox"> I've already filed an insurance claim</label>
+   <button class="btn" id="conf">Request my inspection</button></div>
+  <div class="step" id="s4"><div class="done"><div class="ck">✓</div><h3 style="font-size:24px">Inspection requested</h3><p class="muted" id="fin" style="font-size:15px"></p><p class="muted">You'd get a text confirming your time, and photos of your roof after the inspection. (Demo only.)</p></div></div>
+ </div>
+</div></div></div></section>
+
+<section class="xest" id="estimate"><div class="w"><div class="xeg">
+ <div>
+  <p class="kick">Instant roof estimate</p>
+  <h2>Know your number <em>before anyone climbs a ladder.</em></h2>
+  <p class="xlede">Type your address. Your roof is measured from satellite imagery and you get a ballpark range in about 30 seconds. No sales visit, no pressure. When you're ready, book the free inspection for an exact price.</p>
+  <ul class="xchk"><li>Roof size and pitch measured for you</li><li>Ballpark for a new roof, not a guess</li><li>Free inspection confirms the real number</li></ul>
+ </div>
+ <div class="xestc">
+  <div class="xein" id="ein"><label>Your home's address</label><div class="xrow"><input id="eaddr" placeholder="e.g. 123 Beach Blvd, Gulfport" maxlength="80"><button class="btn" id="ego">Measure my roof</button></div><p class="xnote">Demo: any address shows a sample result.</p></div>
+  <div class="xeload" id="eload" hidden><div class="xspin"></div><b>Measuring your roof…</b><span>Finding roof edges from satellite imagery</span></div>
+  <div class="xeres" id="eres" hidden>
+   <div class="xemap"><img src="img/coast1.jpg" alt="Aerial view of a roof"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="38,40 62,33 70,58 47,66" /></svg><span class="xsamp">Sample result</span></div>
+   <div class="xest-n"><div><b>2,400</b><span>sq ft of roof</span></div><div><b>24</b><span>squares</span></div><div><b>6/12</b><span>pitch</span></div></div>
+   <div class="xrange"><small>Ballpark for a new architectural shingle roof</small><b>$10,800 – $14,400</b><span>Sample numbers. Real pricing set by Strong Roofing.</span></div>
+   <a class="btn" href="#book" data-goto="book">Get my exact price, free</a>
+  </div>
+ </div>
+</div></div></section>
+
+<section class="xclaim" id="claims"><div class="w"><div class="xcg">
+ <div>
+  <p class="kick">Storm claims</p>
+  <h2>Your claim, <em>on your phone.</em></h2>
+  <p class="xlede">Insurance claims are stressful. You'll always know where yours stands, and a state-licensed adjuster on our staff helps you every step of the way.</p>
+  <ol class="xsteps">
+   <li><b>Free inspection</b><span>Wind, hail and rain damage documented with photos.</span></li>
+   <li><b>Claim help</b><span>Our licensed adjuster helps you file and answers your questions.</span></li>
+   <li><b>Free upgrade</b><span>Everyone gets 50-year shingles at no extra cost.</span></li>
+   <li><b>We wait for depreciation</b><span>We get it recovered and take it as our final payment.</span></li>
+  </ol>
+ </div>
+ <div class="xphone"><div class="xscr">
+  <div class="xsb"><span>9:41</span><span>●●● ▮</span></div>
+  <div class="xapp">
+   <div class="xah"><span class="lm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><div><b>Your roof claim</b><small>Sample homeowner · Gulfport</small></div></div>
+   <div class="xpct"><div><b>3 of 6</b><small>steps done</small></div><div class="xbar"><i style="width:50%"></i></div></div>
+   <ul class="xtl">
+    <li class="d">Inspection done<small>38 photos sent to you</small></li>
+    <li class="d">Claim filed<small>Our adjuster helped with the paperwork</small></li>
+    <li class="d">Adjuster meeting set<small>Our team will be there</small></li>
+    <li class="n">Insurance approval<small>Waiting on your insurer</small></li>
+    <li>Pick your shingle color<small>Opens after approval</small></li>
+    <li>New roof installed</li>
+   </ul>
+   <div class="xmsg"><b>Strong Roofing</b>Your adjuster meeting is Thursday at 10. Jose will be there with the photos.</div>
+  </div>
+ </div><span class="xlabel">Sample screen</span></div>
+</div></div></section>
+
+<section class="xfeed" id="work"><div class="w"><div class="xfdg">
+ <div class="xfdt">
+  <p class="kick">Fresh off the roof</p>
+  <h2>Every job, <em>posted.</em></h2>
+  <p class="xlede">We share our work on Facebook as it happens, and every new post shows up right here. See the roofs our crews are finishing now, not a gallery from years ago.</p>
+  <div class="xfdn"><div><b>Thousands</b><span>of local roofs since 1988</span></div><div><b>Live</b><span>straight from our Facebook</span></div></div>
+ </div>
+ <div class="xposts">
+  <article class="p1"><header><span class="lm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><div><b>Strong Roofing</b><small>Facebook · latest post</small></div></header><img src="img/coast2.jpg" alt="New roof going on a waterfront home"></article>
+  <article class="p2"><header><span class="lm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><div><b>Strong Roofing</b><small>Facebook</small></div></header><img src="img/home2.jpg" alt="Finished roof replacement, aerial view"></article>
+  <article class="p3"><header><span class="lm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><div><b>Strong Roofing</b><small>Facebook</small></div></header><img src="img/home1.jpg" alt="Roof replacement in a Gulf Coast neighborhood"></article>
+  <span class="xlive"><i></i>Live from our Facebook</span>
+ </div>
+</div></div></section>
+
+<section class="xfort" id="fortified"><div class="w"><div class="xfg">
+ <div class="xfimg"><img src="img/coast1.jpg" alt="Roof going on a waterfront home"><div class="xfb"><b>FORTIFIED</b><span>Roofing systems installed</span></div></div>
+ <div>
+  <p class="kick">Built for hurricane country</p>
+  <h2>A stronger roof <em>can lower your insurance.</em></h2>
+  <p class="xlede">FORTIFIED roofing is built to stand up to Gulf Coast storms, and it can help lower what you pay for insurance. Ask about it at your free inspection.</p>
+  <div class="xwar" id="warranty">
+   <div><b>50<small>yr</small></b><span>Material warranty, up to</span></div>
+   <div><b>15<small>yr</small></b><span>Wind warranty, qualifying installs</span></div>
+   <div><b>Labor</b><span>Manufacturer-backed, qualifying systems</span></div>
+  </div>
+  <div class="xcert"><span>Owens Corning Preferred</span><span>GAF</span><span>CertainTeed</span><span>Atlas</span></div>
+  <a class="btn" href="#book" data-svc="FORTIFIED roof consultation">Ask about FORTIFIED</a>
+ </div>
+</div></div></section>
+
+<section class="xrev"><div class="w"><div class="xrg">
+ <div class="xrate"><b>4.9</b><span class="st">★★★★★</span><p>On Google</p><small>BBB A+ accredited since 2006</small></div>
+ <div class="xrc">
+  <figure><span class="st">★★★★★</span><blockquote>"Working with Jose Alonso at Strong Roofing for a full roof replacement was a flawless experience. The crew was professional, fast, punctual, and demanded no deposit upfront."</blockquote><figcaption><i>G</i>Google review · roof replacement</figcaption></figure>
+  <figure><span class="st">★★★★★</span><blockquote>"The communication was excellent from day one, Conner was always available to answer my questions."</blockquote><figcaption><i>T</i>Tommy C.</figcaption></figure>
+  <figure><span class="st">★★★★★</span><blockquote>"Jose, Travis, and the team are top notch!! Excellent work from start to finish, the professionals among roofers."</blockquote><figcaption><i>H</i>Google review</figcaption></figure>
+ </div>
+</div></div></section>
+
+<section class="xfin"><div class="w"><div class="xfin-in">
+ <h2>Never any <em>money down.</em></h2>
+ <div class="xfp"><p><b>$0</b>down, ever</p><p><b>~2 hr</b>financing answer, soft credit check</p><p><b>Cards</b>accepted</p></div>
+ <a class="btn wh" href="#book" data-goto="book">Book free inspection</a>
+</div></div></section>
+
+<section class="xstory" id="story"><div class="w"><div class="xsg">
+ <div>
+  <p class="kick">Truly local since 1988</p>
+  <h2>A veteran-owned <em>family business.</em></h2>
+  <p class="xlede">For nearly four decades, Gulf Coast homeowners have trusted Strong Roofing to do the job right the first time. No shortcuts. No high-pressure sales. Just quality roofing backed by experience.</p>
+  <div class="xarea"><span>Gulfport</span><span>Biloxi</span><span>Ocean Springs</span><span>Long Beach</span><span>Pass Christian</span><span>Bay St. Louis</span><span>Waveland</span><span>Diamondhead</span><span>D'Iberville</span><span>Gautier</span><span>Pascagoula</span><span>Moss Point</span><span>Picayune</span><span>Wiggins</span><span>Saucier</span></div>
+ </div>
+ <div class="xspanel">
+  <div class="xbig"><b>38</b><span>years on the Coast</span></div>
+  <div class="xsr"><div><b>Veteran</b><span>owned &amp; family run</span></div><div><b>A+</b><span>BBB accredited since 2006</span></div><div><b>Licensed</b><span>&amp; fully insured in Mississippi</span></div><div><b>2701</b><span>Pine Ave, Gulfport</span></div></div>
+ </div>
+</div></div></section>
+
+<section class="xfaq" id="faq"><div class="w"><div class="xfqg">
+ <div><p class="kick">Questions</p><h2>Straight <em>answers.</em></h2><p class="xlede">Still wondering about something? Ask our front desk in the corner, day or night.</p></div>
+ <div class="xq">
+  <details open><summary>Is the inspection really free?</summary><p>Yes. Roof inspections and estimates are free, and there's never any money down.</p></details>
+  <details><summary>Will you help with my insurance claim?</summary><p>Yes. We have a state-licensed insurance adjuster on staff who helps you file and answers your questions. We get your depreciation recovered and wait for it as our final payment. Your insurance company makes the final call on coverage.</p></details>
+  <details><summary>What is a FORTIFIED roof?</summary><p>A stronger roofing standard built for Gulf Coast storms. It can help lower what you pay for insurance. Ask about it at your free inspection.</p></details>
+  <details><summary>What warranties do you offer?</summary><p>Up to a 50-year material warranty, up to a 15-year wind warranty on qualifying installations, and manufacturer-backed labor warranties on qualifying systems.</p></details>
+  <details><summary>Do you offer financing?</summary><p>Yes. Our financing partner runs a soft credit check and gets you an answer within about 2 hours. Credit cards are accepted too.</p></details>
+  <details><summary>What areas do you serve?</summary><p>The Mississippi Gulf Coast and the lower six counties, from Bay St. Louis and Picayune to Pascagoula and Moss Point.</p></details>
+ </div>
+</div></div></section>
+
+<section class="xend2"><div class="w"><div class="xe">
+ <h2>Storm just rolled through?<br><em>Book before the rush.</em></h2>
+ <div class="xer"><a class="btn" href="#book" data-goto="book">Book a free inspection</a><a class="xph" href="tel:+12283133997"><small>Or call the office</small>(228) 313-3997</a></div>
+</div></div></section>
+
+<footer><div class="w">
+ <div class="cols">
+  <div><a class="logo" href="#site"><span class="lm"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><span><b>STRONG ROOFING</b><small>SINCE 1988</small></span></a><p style="margin-top:12px">State-licensed and fully insured. Veteran-owned family business. Never any money down.</p></div>
+  <div><b>Call</b><a href="tel:+12283133997">(228) 313-3997</a><br>Mon–Fri 7:30–5 · Sat 8–3</div>
+  <div><b>Visit</b>2701 Pine Ave<br>Gulfport, MS 39501</div>
+  <div><b>Financing</b>Soft credit check, answer within about 2 hours. Credit cards accepted.</div>
+ </div>
+ <div class="bot"><span>© Strong Roofing · Preview by Coastal Mississippi Systems</span><span>BBB A+ since 2006</span></div>
+</div></footer>
+
+</main>
+
+<main id="v-plan" hidden>
+<section class="plh"><img src="img/coast1.jpg" alt=""><div class="w">
+ <p class="kick lt">Your plan · made for Strong Roofing</p>
+ <h1>This isn't a website.<br><em>It's a system that books roofs.</em></h1>
+ <p class="phl">Almost 40 years, thousands of roofs and a licensed adjuster on staff. That's a story most roofers can't tell. Here's how I'd put it to work day and night, and then run it with you every month.</p>
+ <div class="pills"><span class="pw">Website</span><span class="pa">AI working 24/7</span><span class="pm">Marketing</span><span class="pd">Me, every month</span></div>
+</div></section>
+
+<section class="pfind"><div class="w"><div class="pfg">
+ <div class="pkeep"><span class="pok">✓</span><p class="kick">What's already working</p><h3>Your reputation is the hard part. You've built it.</h3><p>4.9 stars on Google, BBB A+ since 2006, four manufacturer certifications, and a Facebook page full of real drone shots. Everything new is built on top of that.</p></div>
+ <div class="pleaks"><p class="kick">What I found · where jobs slip away</p>
+  <div class="pl1"><b>01</b><div><h3>After 5 and Sundays, it's a form</h3><p>A storm hits at night and homeowners get a phone number and a contact form. The roofer who answers first usually gets the inspection.</p></div></div>
+  <div class="pl1"><b>02</b><div><h3>Your best work isn't on your site</h3><p>The great drone photos are on Facebook. The website mostly has badges and a stock photo.</p></div></div>
+  <div class="pl1"><b>03</b><div><h3>Your numbers don't match</h3><p>"390+ Google reviews" in one spot, "650+ reviews" in another, and Google shows its own count. Buyers notice.</p></div></div>
+ </div>
+</div></div></section>
+
+<section class="pjour"><div class="w">
+ <div class="pjh"><p class="kick">How it works together</p><h2>One homeowner, <em>start to finish.</em></h2><p>Every step is handled by the website, the AI or the marketing, and I watch all of it.</p></div>
+ <div class="pkey"><span class="pw">Website</span><span class="pa">AI</span><span class="pm">Marketing</span></div>
+ <ol class="ptl">
+  <li class="m"><i>1</i><b>Storm hits Gulfport</b><span>Storm posts and ads for free inspections go out in the zip codes that got hit.</span><em>Marketing</em></li>
+  <li class="m"><i>2</i><b>Homeowner searches</b><span>"Roofer near me" and "storm damage roof." Your Google listing and reviews are right there.</span><em>Marketing</em></li>
+  <li class="a"><i>3</i><b>Midnight question</b><span>The AI front desk answers about claims, money down and FORTIFIED. No voicemail.</span><em>AI</em></li>
+  <li class="w"><i>4</i><b>Inspection booked</b><span>They pick a time, get a text, and it's flagged urgent if it's leaking.</span><em>Website</em></li>
+  <li class="a"><i>5</i><b>Claim keeps moving</b><span>The claim tracker and texts keep them updated, so your office gets fewer "any update?" calls.</span><em>AI</em></li>
+  <li class="m"><i>6</i><b>Roof done, review asked</b><span>A review request goes out after every roof, with replies drafted for you.</span><em>Marketing</em></li>
+  <li class="m"><i>7</i><b>They send a neighbor</b><span>Warranty reminders and referral asks go out to past customers.</span><em>Marketing</em></li>
+ </ol>
+</div></section>
+
+<section class="ppil"><div class="w">
+ <div class="pjh"><p class="kick">Everything you get</p><h2>Three engines. <em>One monthly price.</em></h2></div>
+ <div class="pp3">
+  <div class="pc pcw"><span class="ptag">The website</span><h3>Built to book</h3><ul><li><b>Inspections booked 24/7</b>Storm, claim, repair or new roof, any hour</li><li><b>Claim tracker</b>Homeowners see their claim step by step</li><li><b>Instant roof estimate</b>A price range from a satellite view</li><li><b>Live work feed</b>Your Facebook jobs show up on the site</li><li><b>Storm-day mode</b>One switch puts the site on storm messaging</li></ul></div>
+  <div class="pc pca"><span class="ptag">The AI</span><h3>Works while you sleep</h3><ul><li><b>AI front desk</b>Answers from your own info and books inspections</li><li><b>Claim updates</b>Texts at every step, reminders before adjuster visits</li><li><b>Estimate follow-up</b>Checks in with homeowners who haven't decided</li><li><b>Materials and barcodes</b>Shingles and supplies scanned out, low-stock alerts</li><li><b>Job board</b>Every lead from every source on one board</li></ul><p class="pno"><b>It won't:</b> promise coverage, quote a price or give insurance advice. Anything special goes to your office.</p></div>
+  <div class="pc pcm"><span class="ptag">The marketing</span><h3>Brings homeowners in</h3><ul><li><b>Google, matched up</b>Listing, photos and reviews kept current</li><li><b>Reviews after every roof</b>Requests sent, replies drafted for you</li><li><b>Local and AI search</b>Named when people ask Google or ChatGPT who to call</li><li><b>Storm campaigns</b>Posts and ads out fast when weather hits</li><li><b>Ads you control</b>Every dollar tracked to a booked inspection. First $100 on me</li></ul></div>
+ </div>
+</div></section>
+
+<section class="psam"><div class="w"><div class="psg">
+ <div><p class="kick">Samples</p><h2>What your customers <em>would get.</em></h2><p class="xlede">Sent automatically, day or night, in your name. Sample names and times.</p></div>
+ <div class="psm">
+  <div class="pbub"><small>Text · seconds after booking</small><p>Hi Linda, this is Strong Roofing. Your free inspection is set for Tuesday between 8 and 10. Our inspector will photograph any damage and walk you through your claim options. Reply C to change.</p></div>
+  <div class="pbub pbr"><small>Text · claim update</small><p>Good news: your claim was approved. Next step is picking your shingle color and a date. Everyone gets a free upgrade to 50-year shingles.</p></div>
+  <div class="pbub"><small>Text · after the roof</small><p>Thanks for trusting us with your roof, Linda. If the crew did right by you, a quick Google review helps a local family business a lot.</p></div>
+ </div>
+</div></div></section>
+
+<section class="proi"><div class="w"><div class="prg">
+ <div><p class="kick lt">Your monthly report</p><h2>Every lead tracked, <em>first click to finished roof.</em></h2><p>Where each inspection came from, which became claims and roofs, and what they were worth, next to what you paid me. One page, every month, and we go over it together.</p><p class="pbig"><b>One extra roof</b> covers the service for a long time.</p></div>
+ <div class="pdash"><span class="smp2">Sample month</span>
+  <div class="pdk"><div><b>31</b><span>Inspections booked online</span></div><div><b>12</b><span>Booked after hours</span></div><div><b>6</b><span>Roofs sold</span></div></div>
+  <p class="pdl">Where inspections came from</p>
+  <div class="pbars"><div><span>Website booking</span><i style="width:78%"></i><b>14</b></div><div><span>AI front desk</span><i style="width:50%"></i><b>9</b></div><div><span>Google</span><i style="width:28%"></i><b>5</b></div><div><span>Facebook</span><i style="width:17%"></i><b>3</b></div></div>
+ </div>
+</div></div></section>
+
+<section class="pme"><div class="w"><div class="pmg">
+ <div class="pmc"><p class="kick">Who you're working with</p><h2>Not an agency. <em>Me.</em></h2><p>Demian San Martin, Coastal Mississippi Systems. One person right here on the Coast who builds the AI systems and runs the marketing for a few local businesses, one in each line of work.</p><div class="pex"><b>One roofing company only.</b> If you sign up, you're the only roofer I work with.</div><a class="btn nv" href="https://cmsgulfcoast.com">Visit cmsgulfcoast.com</a> <a class="btn ghost" href="https://cmsgulfcoast.com/case-study.html">See our case study</a></div>
+ <div class="pcal">
+  <div><span>Every day</span><h3>The AI at work</h3><p>Answers homeowners, books inspections, flags leaks, sends claim updates and review requests.</p></div>
+  <div><span>Every week</span><h3>Me, behind the scenes</h3><p>Check every lead and how the AI answered. Add your new job photos. Fix anything before you notice it.</p></div>
+  <div><span>Every month</span><h3>Growth</h3><p>Past-customer emails, storm campaigns, Google and directory work, and the report we go over together.</p></div>
+  <div><span>Always</span><h3>Local and on call</h3><p>Text me a change and I handle it. It connects to your CRM, calendar or phone where they allow. You own your site and your data.</p></div>
+ </div>
+</div></div></section>
+
+<section class="poff"><div class="w"><div class="pof">
+ <div class="pol"><p class="kick lt">The offer · founding clients</p><h2>See it first.<br><em>Nothing due upfront.</em></h2><p>This preview shows what you'd get before you sign anything. Once you're in, I build it out with your real services, photos and schedule, then run it with you every month.</p>
+  <ul><li>You see the preview before you sign anything</li><li>Ad budget is yours to set, paid straight to Google or Facebook</li><li>Your site and your data stay yours</li><li>Anything here can be customized</li></ul></div>
+ <div class="por">
+  <div class="pprice"><b>$499</b><span>a month</span><p>Website, AI and marketing, run for you. First month is due when your new site goes live.</p></div>
+  <div class="prow"><div><span>Setup fee</span><b><s>$1,500</s> $0</b><small>Waived with a 6-month plan. If you cancel before 6 months, the setup fee comes due.</small></div><div><span>Launch ads</span><b>$100</b><small>On me, to get the new site in front of Coast homeowners.</small></div></div>
+  <a class="btn" href="mailto:Demian@cmsgulfcoast.com?subject=Strong%20Roofing%20preview">Talk to Demian</a><p class="pct">Demian@cmsgulfcoast.com</p>
+ </div>
+</div><p class="pn">Ratings, warranties and services are from your website, Facebook and Google listing. Sample texts and the sample month are for illustration only.</p></div></section>
+</main>
+
+<main id="v-office" hidden>
+<section class="plh ofh"><img src="img/home2.jpg" alt=""><div class="w">
+ <p class="kick lt">Your back office · demo</p>
+ <h1>Your whole office.<br><em>One screen.</em></h1>
+ <p class="phl">Every inspection, claim, crew and bundle of shingles in one place, whether the lead came from the website, the AI front desk, Facebook or the phone. Built in your colors, with your name on it.</p>
+ <div class="pills"><span class="pw">Leads from everywhere</span><span class="pa">AI does the sorting</span><span class="pm">Claims at a glance</span><span class="pd">Materials by barcode</span></div>
+</div></section>
+
+<section class="oapp-s"><div class="w">
+ <div class="oapp">
+  <aside class="oside">
+   <div class="obrand"><span class="lm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6"><path d="M3 11 12 4l9 7v9H3z"/></svg></span><div><b>STRONG ROOFING</b><small>Office</small></div></div>
+   <nav class="side">
+    <a class="on" data-p="today"><span>Today</span></a>
+    <a data-p="leads"><span>Leads</span><em>5</em></a>
+    <a data-p="claims"><span>Claims</span><em>9</em></a>
+    <a data-p="inv"><span>Materials</span><em>3</em></a>
+    <a data-p="today"><span>Crews</span></a>
+    <a data-p="today"><span>Reviews</span></a>
+    <a data-p="today"><span>Monthly report</span></a>
+   </nav>
+   <div class="ostorm"><span><i></i>Storm mode</span><small>Off · one tap when weather hits</small></div>
+  </aside>
+  <div class="omain">
+   <div class="otop"><div class="osearch">Search homeowners, addresses, claims…</div><span class="odemo">Demo data</span><span class="oav">SR</span></div>
+
+   <div id="pg-today" class="opg">
+    <div class="oh"><div><h2>Good morning</h2><p>Here's what came in overnight.</p></div><span class="odate">Wednesday · Gulfport</span></div>
+    <div class="ok4">
+     <div class="okr"><b>5</b><span>Storm leads overnight</span><small>3 booked by the AI</small></div>
+     <div><b>14</b><span>Inspections this week</span><small>Today: 4</small></div>
+     <div><b>9</b><span>Claims in progress</span><small>2 adjuster visits this week</small></div>
+     <div><b>3</b><span>Roofs scheduled</span><small>Crews 1 and 2</small></div>
+    </div>
+    <div class="opipe">
+     <div class="ocol"><h4>New lead <span>3</span></h4>
+      <div class="ocd ou"><b>Linda R.</b><small>Long Beach · leak after storm</small><em class="s-ai">AI · 11:52 pm</em></div>
+      <div class="ocd"><b>Mike T.</b><small>Biloxi · new roof estimate</small><em class="s-fb">Facebook</em></div>
+      <div class="ocd"><b>Greg P.</b><small>Gulfport · hail question</small><em class="s-web">Website</em></div></div>
+     <div class="ocol"><h4>Inspected <span>4</span></h4>
+      <div class="ocd"><b>Carla J.</b><small>Gulfport · wind damage, 42 photos</small><em class="s-web">Website</em></div>
+      <div class="ocd"><b>Dan W.</b><small>Diamondhead · FORTIFIED consult</small><em class="s-g">Google</em></div></div>
+     <div class="ocol"><h4>Claim open <span>9</span></h4>
+      <div class="ocd"><b>Pam S.</b><small>Bay St. Louis · adjuster Thu 10:00</small><em class="s-ai">AI reminder sent</em></div>
+      <div class="ocd"><b>Ray K.</b><small>Ocean Springs · approved, pick color</small><em class="s-ph">Phone</em></div></div>
+     <div class="ocol"><h4>Scheduled <span>3</span></h4>
+      <div class="ocd oki"><b>Joe M.</b><small>Pass Christian · install Monday</small><em class="s-cr">Crew 2</em></div></div>
+    </div>
+    <div class="og2">
+     <div class="opanel"><div class="oph"><b>Overnight, the AI front desk</b><span>Sample</span></div>
+      <div class="oai"><span class="oq">"Water's coming through the ceiling after the storm. Can someone come out?"</span><span class="oan">Booked Linda for 8–10 this morning, flagged urgent, texted her a confirmation.</span></div>
+      <div class="oai"><span class="oq">"Do you need money down for a new roof?"</span><span class="oan">Told Mike: never any money down, financing answer in about 2 hours. Estimate booked.</span></div>
+      <div class="oai"><span class="oq">"Will my policy cover hail?"</span><span class="oan">Didn't guess. Sent to your adjuster to call Greg back.</span></div>
+     </div>
+     <div class="opanel"><div class="oph"><b>Where leads came from</b><span>This month</span></div>
+      <div class="obars"><div><span>Website booking</span><i style="width:80%"></i><b>14</b></div><div><span>AI front desk</span><i class="ba" style="width:52%"></i><b>9</b></div><div><span>Google</span><i class="bm" style="width:30%"></i><b>5</b></div><div><span>Facebook</span><i class="bm" style="width:18%"></i><b>3</b></div><div><span>Phone</span><i class="bg" style="width:12%"></i><b>2</b></div></div>
+      <div class="orev"><b>9</b><span>new Google reviews from 18 requests</span></div>
+     </div>
+    </div>
+   </div>
+
+   <div id="pg-leads" class="opg" hidden>
+    <div class="oh"><div><h2>Leads</h2><p>Every lead, every source, one list.</p></div></div>
+    <div class="otbl">
+     <div class="otr oth"><span>Homeowner</span><span>What they need</span><span>Source</span><span>Status</span></div>
+     <div class="otr"><span><b>Linda R.</b><small>Long Beach</small></span><span>Leak after storm<small>Booked 8–10 today</small></span><span><em class="s-ai">AI · 11:52 pm</em></span><span><i class="ost o-u">Urgent</i></span></div>
+     <div class="otr"><span><b>Mike T.</b><small>Biloxi</small></span><span>New roof, asked about financing<small>Estimate booked Fri</small></span><span><em class="s-fb">Facebook</em></span><span><i class="ost o-n">Estimate</i></span></div>
+     <div class="otr"><span><b>Greg P.</b><small>Gulfport</small></span><span>Asked if policy covers hail<small>Sent to your adjuster</small></span><span><em class="s-web">Website</em></span><span><i class="ost o-q">Adjuster</i></span></div>
+     <div class="otr"><span><b>Tina B.</b><small>D'Iberville</small></span><span>Missing shingles<small>Repair inspection Thu</small></span><span><em class="s-g">Google</em></span><span><i class="ost o-n">Booked</i></span></div>
+     <div class="otr"><span><b>Sam L.</b><small>Gautier</small></span><span>FORTIFIED question<small>AI sent info, follow-up Mon</small></span><span><em class="s-ai">AI</em></span><span><i class="ost o-f">Follow up</i></span></div>
+    </div>
+   </div>
+
+   <div id="pg-claims" class="opg" hidden>
+    <div class="oh"><div><h2>Claims</h2><p>Where every claim stands. Homeowners see the same steps on their phone.</p></div></div>
+    <div class="ok4 o3"><div><b>11</b><span>Filed with adjuster help</span></div><div><b>6</b><span>Approved, ready to schedule</span></div><div class="okr"><b>4</b><span>Depreciation pending</span></div></div>
+    <div class="ocl">
+     <div><span><b>Pam S.</b><small>Bay St. Louis</small></span><div class="ostep"><i class="o-d"></i><i class="o-d"></i><i class="o-x"></i><i></i><i></i><i></i></div><small>Adjuster visit Thu 10:00</small></div>
+     <div><span><b>Ray K.</b><small>Ocean Springs</small></span><div class="ostep"><i class="o-d"></i><i class="o-d"></i><i class="o-d"></i><i class="o-d"></i><i class="o-x"></i><i></i></div><small>Approved · homeowner picking color</small></div>
+     <div><span><b>Carla J.</b><small>Gulfport</small></span><div class="ostep"><i class="o-d"></i><i class="o-x"></i><i></i><i></i><i></i><i></i></div><small>Filing with insurer</small></div>
+     <div><span><b>Joe M.</b><small>Pass Christian</small></span><div class="ostep"><i class="o-d"></i><i class="o-d"></i><i class="o-d"></i><i class="o-d"></i><i class="o-d"></i><i class="o-x"></i></div><small>Installed · waiting on depreciation</small></div>
+    </div>
+    <p class="olegend">Steps: inspection · filed · adjuster · approved · installed · depreciation</p>
+   </div>
+
+   <div id="pg-inv" class="opg" hidden>
+    <div class="oh"><div><h2>Materials</h2><p>Scanned in, scanned out to each job.</p></div></div>
+    <div class="ok4"><div><b>286</b><span>Bundles tracked by barcode</span></div><div class="okr"><b>3</b><span>Low stock alerts</span></div><div><b>4</b><span>Jobs supplied this week</span></div><div><b>2</b><span>Crews out today</span></div></div>
+    <div class="oscan"><span class="obc">|||| ||| SR-SHG-CHR-30</span><span>Last scan: 32 bundles, Charcoal, out to the Joe M. job in Pass Christian, 7:10 am</span></div>
+    <div class="otbl">
+     <div class="otr oth"><span>Item</span><span>On hand</span><span>Status</span><span></span></div>
+     <div class="otr"><span><b>Architectural shingles · Charcoal</b><small>Bay 1</small></span><span>14 bundles<div class="olvl"><i class="blo" style="width:14%"></i></div></span><span><i class="ost o-u">Low</i></span><span><button>Reorder</button></span></div>
+     <div class="otr"><span><b>Synthetic underlayment</b><small>Bay 2</small></span><span>3 rolls<div class="olvl"><i class="blo" style="width:12%"></i></div></span><span><i class="ost o-u">Low</i></span><span><button>Reorder</button></span></div>
+     <div class="otr"><span><b>Drip edge · White</b><small>Rack A</small></span><span>9 pieces<div class="olvl"><i class="blo" style="width:18%"></i></div></span><span><i class="ost o-u">Low</i></span><span><button>Reorder</button></span></div>
+     <div class="otr"><span><b>Architectural shingles · Weathered Wood</b><small>Bay 1</small></span><span>96 bundles<div class="olvl"><i style="width:72%"></i></div></span><span><i class="ost o-ok">OK</i></span><span><button>View</button></span></div>
+     <div class="otr"><span><b>Ridge vent</b><small>Rack B</small></span><span>40 pieces<div class="olvl"><i style="width:60%"></i></div></span><span><i class="ost o-ok">OK</i></span><span><button>View</button></span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <p class="onote">Every name, number and item on this screen is sample data for the demo. Tap the menu on the left to look around.</p>
+</div></section>
+
+<section class="ofeat"><div class="w">
+ <div class="pjh"><p class="kick">What your team gets</p><h2>Less chasing. <em>More roofs.</em></h2></div>
+ <div class="of4">
+  <div><span class="ofn w">01</span><h3>No lead slips through</h3><p>Website, AI, Facebook, Google and phone leads all land on one board, sorted by urgency.</p></div>
+  <div><span class="ofn a">02</span><h3>The AI does the first call</h3><p>Overnight questions get answered and booked. Anything it can't answer goes to the right person.</p></div>
+  <div><span class="ofn m">03</span><h3>Fewer "any update?" calls</h3><p>Claims move step by step, and homeowners get a text at each one.</p></div>
+  <div><span class="ofn w">04</span><h3>Never short on a job</h3><p>Shingles and supplies scanned out by barcode, with low-stock alerts before the crew rolls.</p></div>
+ </div>
+ <div class="octa"><div><b>Want to see it with your real jobs?</b><span>Everything here can be customized and connected to what you already use.</span></div><a class="btn" href="#plan">See your plan</a></div>
+</div></section>
+</main>
+
+<button class="mk" id="mk" aria-label="Contact Coastal Mississippi Systems"><span class="av">CMS</span><span class="t"><b>Built by Coastal Mississippi Systems</b><small>Get in touch</small></span></button>
+<div class="mkc" id="mkc" hidden>
+  <button class="x" id="mkx" aria-label="Close">×</button>
+  <p class="kick">Built by</p>
+  <h3>Coastal Mississippi Systems</h3>
+  <p class="r">Demian San Martin · Gulfport</p>
+  <p>I built this preview for Strong Roofing. Happy to walk you through it over coffee, or answer anything by email.</p>
+  <a class="btn" href="mailto:Demian@cmsgulfcoast.com?subject=Your%20preview%20for%20Strong Roofing">Email Demian</a>
+  <p class="em2">Demian@cmsgulfcoast.com</p>
+  <a class="btn ghost" href="https://cmsgulfcoast.com">Visit cmsgulfcoast.com</a>
+  <a class="lk" href="#plan">See your plan and what's included →</a>
+</div>
+<div class="aicall" id="aicall" role="note">
+  <button class="x" id="aix" aria-label="Hide">×</button>
+  <span class="tg">Included with your plan</span>
+  <b>Your AI front desk</b>
+  <p>It answers from your own information, books free inspections and handles claim questions, day or night. Go ahead, ask it something.</p>
+  <button class="try" id="aitry">Try it now →</button>
+</div>
+<button class="fab" id="fab" aria-label="Questions? Chat with Strong Roofing"><span class="fl"><em>Storm damage?</em><small>We answer day or night</small></span><span class="fc"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-4.5 3.5v-3.5H4z"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01" stroke-width="2.4"/></svg></span></button>
+<div class="chat" id="chat">
+  <div class="ch"><div><span class="inc">Included with your plan</span><b>Strong Roofing Air Conditioning &amp; Heating</b><small>AI front desk · answers from our published info</small></div><button id="cx" aria-label="Close">×</button></div>
+  <div class="log" id="log"></div>
+  <div class="chips" id="chips"></div>
+  <form id="cf" autocomplete="off"><input id="ci" placeholder="Ask about storm damage, claims, inspections…" maxlength="140"><button>Send</button></form>
+  <div class="disc">Demo. Answers come from Strong Roofing published info. Coverage is decided by your insurer; times are confirmed by the office.</div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function route(){const h=location.hash;let v='site';if(h==='#plan')v='plan';else if(h==='#office')v='office';
+['site','plan','office'].forEach(k=>{$('v-'+k).hidden=k!==v;$('t-'+k).classList.toggle('on',k===v)});
+if(['#site','#plan','#office',''].includes(h))window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+function goSite(id){if(location.hash==='#plan'||location.hash==='#office'){history.pushState(null,'','#site');route()}setTimeout(()=>{const el=$(id);el&&el.scrollIntoView({behavior:'smooth',block:'start'})},40)}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(g){e.preventDefault();goSite(g.dataset.goto)}});
+document.querySelectorAll('section.s').forEach(s=>s.style.scrollMarginTop='140px');
+
+/* shrink text that doesn't fit (large phone text settings) */
+function fitAll(){document.querySelectorAll('.hero h1,.tabs a,.hd .rt .btn,.xcall,.xph,.xcall2').forEach(el=>{el.style.fontSize='';let fs=parseFloat(getComputedStyle(el).fontSize),n=0;while(el.scrollWidth>el.clientWidth+1&&n++<40){fs-=1;el.style.fontSize=fs+'px'}})}
+addEventListener('load',fitAll);addEventListener('resize',fitAll);document.fonts&&document.fonts.ready.then(fitAll);
+
+/* service cards preselect booking */
+document.addEventListener('click',e=>{const c=e.target.closest('[data-svc]');if(!c)return;e.preventDefault();goSite('book');setTimeout(()=>{const o=[...document.querySelectorAll('.opt')].find(x=>x.dataset.c===c.dataset.svc);o&&o.click()},350)},true);
+
+/* instant estimate demo */
+$('ego').onclick=()=>{$('ein').hidden=true;$('eload').hidden=false;setTimeout(()=>{$('eload').hidden=true;$('eres').hidden=false},1800)};
+/* booking */
+let B={};
+function go(n){['s1','s2','s3','s4'].forEach((s,i)=>$(s).classList.toggle('on',i===n-1));['p1','p2','p3'].forEach((p,i)=>$(p).classList.toggle('on',i<Math.min(n,3)))}
+const dn=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function fillDays(){let html='',c=0;const d=new Date();for(let i=0;c<5&&i<10;i++){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i);const w=x.getDay();if(w===0&&!B.e)continue;const lab=i===0?'Today':dn[w]+' '+(x.getMonth()+1)+'/'+x.getDate();html+=`<button data-d="${lab}">${i===0?'Today':dn[w]}<small>${i===0&&B.e?'ASAP':(x.getMonth()+1)+'/'+x.getDate()}</small></button>`;c++}$('days').innerHTML=html}
+document.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{B={c:o.dataset.c,e:o.classList.contains('urg')};document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');$('pick').textContent=B.c+(B.e?' · flagged as urgent for the team':'');fillDays();$('slots').innerHTML='';chk();go(2)});
+const W=[['8–10','Morning'],['10–12','Late morning'],['1–4','Afternoon']];
+$('days').onclick=e=>{const b=e.target.closest('button');if(!b)return;B.d=b.dataset.d;B.t=null;[...$('days').children].forEach(x=>x.classList.toggle('sel',x===b));
+ if(B.e&&B.d==='Today'){$('slots').innerHTML='<button class="sel" style="grid-column:1/-1">As soon as possible<small>Team calls you back first thing</small></button>';B.t='ASAP'}
+ else $('slots').innerHTML=W.map((w,i)=>{const full=!B.e&&(i+B.d.length)%4===0;return `<button ${full?'class="full" disabled':''} data-t="${w[0]}">${w[0]}<small>${full?'Full':w[1]}</small></button>`}).join('');chk()};
+$('slots').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled||!b.dataset.t)return;B.t=b.dataset.t;[...$('slots').children].forEach(x=>x.classList.toggle('sel',x===b));chk()};
+function chk(){const ok=B.d&&B.t;$('to3').disabled=!ok;$('to3').style.opacity=ok?1:.5}
+$('to3').onclick=()=>{$('sum').textContent=`${B.c} · ${B.d}${B.t==='ASAP'?', as soon as possible':', '+B.t}`;go(3)};
+document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>go(+b.dataset.back));
+$('conf').onclick=()=>{const n=$('bn').value.trim()||'there';$('fin').textContent=`Thanks, ${n}. ${B.c}, ${B.d}${B.t==='ASAP'?', as soon as possible':', '+B.t}.`;go(4)};
+
+/* office pages */
+document.querySelectorAll('.side a').forEach(a=>a.onclick=()=>{document.querySelectorAll('.side a').forEach(x=>x.classList.toggle('on',x===a));document.querySelectorAll('.opg').forEach(p=>p.hidden=p.id!=='pg-'+a.dataset.p)});
+
+/* AI front desk (answers only from Strong Roofing's published info) */
+const SUG=['A storm damaged my roof','Can you help with my insurance claim?','Is the inspection free?','Do you need money down?','What is a FORTIFIED roof?','What areas do you serve?'];
+function R(q){const t=q.toLowerCase();
+ if(/storm|hail|wind|hurricane|leak|tarp|damage|missing/.test(t))return{m:"Sorry you're dealing with that. Strong Roofing specializes in storm damage. We'll inspect the roof, document the damage and walk you through your options. Book a free inspection below and the team will confirm your time.",bk:1};
+ if(/insur|claim|adjust|deductible|depreciat/.test(t))return{m:"Yes. We have a state-licensed insurance adjuster on staff to help with your claim and questions. We help make sure the damage is properly documented, and we'll get your depreciation recovered and wait for it as our final payment. Your insurance company makes the final call on coverage.",bk:1};
+ if(/free|inspect|estimate|quote|cost|price|how much/.test(t))return{m:"Roof inspections and estimates are free. Every roof is different, so I can't quote a price here, but you can book your free inspection right now.",bk:1};
+ if(/money down|deposit|down payment|financ|payment|credit card/.test(t))return{m:"Never any money down. Financing is available through our partner, who runs a soft credit check and gets you an answer within about 2 hours. We accept credit cards too.",bk:1};
+ if(/fortified|insurance discount|lower.*insurance|premium/.test(t))return{m:"FORTIFIED is a stronger roofing standard built for Gulf Coast storms, and it can help lower your insurance. We install FORTIFIED roofing systems. Ask about it at your free inspection.",bk:1};
+ if(/warrant|guarantee|how long|last/.test(t))return{m:"We offer up to a 50-year material warranty, up to a 15-year wind warranty on qualifying installations, and manufacturer-backed labor warranties on qualifying systems. We provide the written factory warranty."};
+ if(/brand|shingle|gaf|owens|certainteed|atlas|metal/.test(t))return{m:"We're certified by four manufacturers: Owens Corning Preferred Contractor, GAF, CertainTeed and Atlas. Everyone gets a free upgrade to 50-year shingles.",bk:1};
+ if(/area|serve|where|town|city|biloxi|gulfport|bay st|picayune|wiggins/.test(t))return{m:"We serve the Mississippi Gulf Coast: Gulfport, Biloxi, Ocean Springs, Long Beach, Pass Christian, Bay St. Louis, Waveland, Diamondhead, D'Iberville, Gautier, Pascagoula, Moss Point, Picayune, Wiggins, Saucier, Perkinston and the lower 6 counties. Our office is at 2701 Pine Ave in Gulfport.",bk:1};
+ if(/hour|open|sunday|saturday|night|weekend/.test(t))return{m:"Our office is open Monday to Friday 7:30 to 5 and Saturday 8 to 3. You can book an inspection here any time, day or night, and the team confirms first thing.",bk:1};
+ if(/licen|insured|veteran|bbb|trust|how long.*business|since/.test(t))return{m:"Strong Roofing is a veteran-owned family business serving the Coast since 1988, state-licensed and fully insured, and BBB accredited A+ since 2006."};
+ return{m:"I can help with storm damage, insurance claims, free inspections, financing, warranties and FORTIFIED roofs. For anything else, I'll pass you straight to the office.",bk:1}}
+function add(q){const o=R(q);$('log').insertAdjacentHTML('beforeend',`<div class="b me">${esc(q)}</div><div class="b ai">${o.m}${o.bk?'<br><button class="bkbtn" data-to="book">Book a free inspection</button>':''}${o.xx?'':''}</div>`);$('log').scrollTop=$('log').scrollHeight}
+function openChat(){$('chat').classList.add('open');if(!$('log').children.length)$('log').innerHTML='<div class="b ai">Hi, this is Strong Roofing. I can help with storm damage, insurance claims and free inspections, day or night. What\'s going on with your roof?</div>'}
+$('fab').onclick=()=>$('chat').classList.contains('open')?$('chat').classList.remove('open'):openChat();
+$('cx').onclick=()=>$('chat').classList.remove('open');
+$('chips').innerHTML=SUG.map(s=>`<button type="button">${s}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b)add(b.textContent)};
+$('cf').onsubmit=e=>{e.preventDefault();const v=$('ci').value.trim();if(v){add(v);$('ci').value=''}};
+$('log').onclick=e=>{const b=e.target.closest('[data-to]');if(!b)return;$('chat').classList.remove('open');goSite(b.dataset.to)};
+
+/* chat label, callout, contact card, tab nudge */
+addEventListener('scroll',()=>document.body.classList.toggle('scrolled',scrollY>450),{passive:true});
+(function(){const f=$('fab');let t=0;function up(){f.classList.toggle('top',scrollY<500)}up();addEventListener('scroll',()=>{up();f.classList.add('away');clearTimeout(t);t=setTimeout(()=>f.classList.remove('away'),1200)},{passive:true})})();
+(function(){const c=$('aicall');function vis(){const h=location.hash;c.hidden=(h==='#plan'||h==='#office')||c.dataset.off==='1'}
+$('aix').onclick=()=>{c.dataset.off='1';vis()};if(matchMedia('(max-width:700px)').matches){let t=0;addEventListener('scroll',()=>{if(!t&&scrollY>450)t=setTimeout(()=>{c.dataset.off='1';vis()},8000)},{passive:true})}$('aitry').onclick=()=>{c.dataset.off='1';vis();openChat()};addEventListener('hashchange',vis);vis()})();
+(function(){const b=$('mk'),c=$('mkc');b.onclick=()=>{c.hidden=!c.hidden};$('mkx').onclick=()=>{c.hidden=true};c.querySelector('.lk').addEventListener('click',()=>{c.hidden=true})})();
+(function(){const seen={};function u(){const h=location.hash||'#site';seen[h]=1;['plan','office'].forEach(k=>$('t-'+k).classList.toggle('nudge',!seen['#'+k]&&h!=='#'+k))}addEventListener('hashchange',u);u()})();
+</script>
+<script>window.CSMS_PAGE="Strong Roofing preview";
+var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
+(function(){try{
+  var PAGE=window.CSMS_PAGE||'preview';
+  var q=new URLSearchParams(location.search);
+  if(q.get('me')==='1'){localStorage.setItem('csms_me','1')}
+  if(q.get('me')==='0'){localStorage.removeItem('csms_me')}
+  if(localStorage.getItem('csms_me')==='1')return;
+  var ua0=navigator.userAgent;
+  if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|facebookexternalhit|linkedin|lighthouse|pingdom|monitor/i.test(ua0))return;
+  var day=new Date().toISOString().slice(0,10),k='csms_seen_'+PAGE.replace(/\W+/g,'_');
+  if(localStorage.getItem(k)===day)return;
+  if(screen.width>=640&&screen.height<=600)return;
+  var sent=false,evs=['pointerdown','touchstart','keydown','wheel','scroll'],y0=window.scrollY;
+  function go(e){if(sent)return;if(e&&e.type==='scroll'&&(!e.isTrusted||Math.abs(window.scrollY-y0)<150))return;if(e&&e.isTrusted===false)return;sent=true;evs.forEach(function(e){removeEventListener(e,go,true)});window.__csms={sent:true,page:PAGE};
+  localStorage.setItem(k,day);
+  var ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)?'Tablet':(/Mobi|Android|iPhone/i.test(ua)?'Phone':'Computer');
+  var t=new Date().toLocaleString('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  var src=q.get('r')?('Tagged link: '+q.get('r')):(document.referrer?document.referrer:'Direct link (email, text or typed in)');
+  var vk='csms_visits',vn=(parseInt(localStorage.getItem(vk)||'0',10)+1);localStorage.setItem(vk,String(vn));
+  var fs=localStorage.getItem('csms_first')||day;localStorage.setItem('csms_first',fs);
+  var who=vn===1?'First visit from this browser':('Returning visitor: day '+vn+' they have come back (first seen '+fs+')');
+  function send(geo){if(window.__csms&&geo&&geo.city)window.__csms.city=geo.city;fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({access_key:W3K,subject:'Someone opened the '+PAGE+(geo&&geo.city?' ('+geo.city+')':''),from_name:'Preview alert',
+      message:'The '+PAGE+' was just opened.',when:t+' (Central time)',came_from:src,page:location.pathname+(location.hash||''),
+      approx_location:geo?[geo.city,geo.region,geo.country].filter(Boolean).join(', '):'unknown',
+      network:geo&&geo.org?geo.org:'unknown',visitor:who,device:dev,screen:screen.width+'x'+screen.height,language:navigator.language})});}
+  var done=false;function fin(g){if(done)return;done=true;send(g)}
+  setTimeout(function(){fin(null)},4000);
+  fetch('https://ipapi.co/json/').then(function(r){return r.json()}).then(function(j){if(j&&!j.error)fin({city:j.city,region:j.region,country:j.country_name,org:j.org});else throw 0})
+  .catch(function(){fetch('https://ipwho.is/').then(function(r){return r.json()}).then(function(j){fin({city:j.city,region:j.region,country:j.country,org:j.connection&&(j.connection.org||j.connection.isp)})}).catch(function(){fin(null)})});
+  }
+  evs.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});
+}catch(e){}})();
+
+</script>
+<script>/* visit summary: time on page, scroll, sections seen, screens viewed, clicks */
+(function(){try{
+  var t0=Date.now(),maxS=0,seen=[],views=[],clicks=[],done=false;
+  function sc(){var h=document.documentElement,y=(window.pageYOffset||h.scrollTop||0)+innerHeight,p=Math.min(100,Math.round(y/Math.max(h.scrollHeight,1)*100));if(p>maxS)maxS=p}
+  addEventListener('scroll',sc,{passive:true});sc();
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=(e.target.innerText||'').replace(/\s+/g,' ').trim().slice(0,60);if(t&&seen.indexOf(t)<0)seen.push(t)}})},{threshold:0.6});
+    document.querySelectorAll('h2').forEach(function(h){io.observe(h)})}
+  function nm(h){h=(h||'').replace('#','');return({'':'The website',site:'The website',plan:'Your plan page',office:'Back office'})[h]||('#'+h)}
+  function vw(){setTimeout(function(){var n=nm(location.hash);if(views[views.length-1]!==n)views.push(n)},400)}
+  addEventListener('hashchange',vw);vw();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button,[data-cat],[onclick]');if(!a)return;var l=(a.innerText||a.getAttribute('aria-label')||a.getAttribute('href')||'').replace(/\s+/g,' ').trim().slice(0,50);if(l&&clicks.indexOf(l)<0)clicks.push(l)},true);
+  function leave(){var c=window.__csms;if(done||!c||!c.sent)return;done=true;
+    var s=Math.round((Date.now()-t0)/1000),dur=s<60?s+' seconds':Math.floor(s/60)+' min '+(s%60)+' sec';
+    var f=new FormData();f.append('access_key',W3K);
+    f.append('subject','Visit summary: '+c.page+(c.city?' ('+c.city+')':'')+', '+dur);
+    f.append('from_name','Preview alert');
+    f.append('message','Someone just left (or switched away from) the '+c.page+'.');
+    f.append('time_on_page',dur);
+    f.append('scrolled',maxS+'% of the page (furthest point)');
+    f.append('screens_viewed',views.join(' > ')||'Store front');
+    f.append('sections_seen',seen.length?seen.join(' | '):'none past the top');
+    f.append('clicked',clicks.length?clicks.join(' | '):'nothing');
+    try{navigator.sendBeacon('https://api.web3forms.com/submit',f)}catch(e){}}
+  addEventListener('pagehide',leave);
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')leave()});
+}catch(e){}})();
+</script>
+</body>
+</html>
