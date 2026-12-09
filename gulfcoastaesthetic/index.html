@@ -546,11 +546,25 @@ footer .bot{border-top:1px solid #CBD3C8;margin-top:24px;padding-top:14px;displa
   </div>
 </div></section>
 
+<section class="s svc" id="service"><div class="w">
+  <div class="sh"><div><p class="kick">The service</p><h2>Not just a website. <em>Someone running it with you, every month.</em></h2><p>I don't hand you a site and disappear. The AI works around the clock, and I look after the whole system so your team can stay with patients.</p></div></div>
+  <div class="svg4">
+    <div><span class="when">Every day</span><h3>The AI at work</h3><ul><li>Answers questions and books consults, day or night</li><li>Texts people who asked but didn't book</li><li>Sends review requests after visits</li><li>Sorts virtual consults for your team</li></ul></div>
+    <div><span class="when">Every week</span><h3>Me, behind the scenes</h3><ul><li>Check every inquiry and how the AI answered</li><li>Update prices, specials and photos</li><li>Post to your Facebook and Instagram</li><li>Fix anything before you notice it</li></ul></div>
+    <div><span class="when">Every month</span><h3>Growth</h3><ul><li>A new email to your patients</li><li>A fresh "This month" special</li><li>Google listing and local search work</li><li>A one-page report, and we go over it together</li></ul></div>
+    <div><span class="when">Always</span><h3>Local and on call</h3><ul><li>I'm right here in Gulfport</li><li>Text me a change, I handle it</li><li>You own your site and your data</li><li>One aesthetic practice only, so you get my full attention</li></ul></div>
+  </div>
+  <div class="steps5">
+    <p class="kick">How we get started</p>
+    <ol><li><b>Look around</b><span>This preview, on your own time</span></li><li><b>Sit down</b><span>Coffee, 30 minutes, your questions</span></li><li><b>I build it out</b><span>Your calendar, Google listing, prices and photos</span></li><li><b>Go live</b><span>The AI front desk and booking switch on</span></li><li><b>I run it</b><span>Every month, with a report you can read in two minutes</span></li></ol>
+  </div>
+</div></section>
+
 <div class="offer"><div class="w">
   <div>
     <p class="kick" style="color:#9FC3DA">The offer</p>
     <h2>See it first. Nothing due upfront.</h2>
-    <p>This preview shows what you'd get before you sign anything. Once you're in, we build it out with your real calendar, your Google listing and your patient list. We run the marketing every month.</p>
+    <p>This preview shows what you'd get before you sign anything. Once you're in, I build it out with your real calendar, your Google listing and your prices, then I run it with you every month: the AI, the follow-ups, the reviews and the marketing.</p>
     <div class="excl"><b>One aesthetic practice only.</b> If you sign up, you're the only plastic surgery and aesthetics practice we work with.</div>
     <ul><li>Setup fee waived for our founding clients</li><li>You see the preview before you sign anything</li><li>Your data stays yours</li></ul>
   </div>
@@ -872,6 +886,27 @@ footer{background:#EDF1EA}
  .hd .w{gap:8px;padding-top:8px;padding-bottom:6px}.logo .t b{font-size:17px}.logo .t small{font-size:9px;letter-spacing:.14em}.ring{width:34px;height:34px}
  .hd .btn{padding:8px 12px;font-size:11.5px;letter-spacing:.06em}.tabs a{font-size:13px;padding:6px 10px}
  .grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* the service section (Dec 9) */
+.svc{background:#fff}
+.svc h2 em{font-style:italic;color:var(--rose)}
+.svg4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.svg4>div{background:#fff;border:1px solid #E3E0D8;border-top:4px solid var(--steel);border-radius:10px;padding:22px;box-shadow:0 12px 30px rgba(0,0,0,.10)}
+.svg4>div:nth-child(4){border-top-color:var(--rose)}
+.svg4 .when{display:inline-block;font:600 11px Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);background:var(--blush);padding:5px 10px;margin-bottom:12px}
+.svg4 h3{font-size:22px;margin-bottom:10px}
+.svg4 ul{margin:0;padding:0;list-style:none}
+.svg4 li{position:relative;padding:7px 0 7px 18px;border-bottom:1px solid #F0ECE3;font-size:14.5px;color:var(--sub)}
+.svg4 li:last-child{border-bottom:0}
+.svg4 li:before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;background:var(--rose2)}
+.steps5{margin-top:36px;background:#E3E8E0;border-radius:10px;padding:26px}
+.steps5 ol{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:st}
+.steps5 li{counter-increment:st;background:#fff;border-radius:8px;padding:16px;box-shadow:0 6px 16px rgba(0,0,0,.07)}
+.steps5 li:before{content:counter(st);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font:600 13px Poppins,sans-serif;margin-bottom:10px}
+.steps5 b{display:block;color:var(--navy);font-weight:600}
+.steps5 span{font-size:13.5px;color:var(--sub)}
+@media(max-width:1000px){.svg4{grid-template-columns:repeat(2,minmax(0,1fr))}.steps5 ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svg4,.steps5 ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>
 (function(){var a=document.getElementById('vareas');if(a)a.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;a.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)})});
