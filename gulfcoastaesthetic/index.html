@@ -303,6 +303,42 @@ footer .bot{border-top:1px solid #CBD3C8;margin-top:24px;padding-top:14px;displa
 .feat.f9{grid-template-columns:repeat(3,1fr)}
 .fe.new{border-top:3px solid var(--gold)}
 .fe.new .n:after{content:" · new";color:var(--gold);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+
+@media(max-width:700px){
+.mk{max-width:calc(100vw - 110px);padding:5px 14px 5px 5px}
+.mk .t{min-width:0}
+.mk b{font-size:0}
+.mk b:after{content:"Built by CMS";font-size:13px}
+.mk small{white-space:nowrap}
+}
+
+/* phone + large text safety */
+html,body{overflow-x:hidden}
+@media(max-width:700px){
+main *,footer *{min-width:0}
+main h1,main h2,main h3,main p,main li,main small,main span,main b,footer *{overflow-wrap:break-word}
+.who,.li,.cd,.k4,footer{overflow-wrap:anywhere}
+.k4,.pipe,.find,.pg,.ofg,.ofg>div,.roi,.grid2,.tm,.facts{grid-template-columns:minmax(0,1fr)!important}
+.li{grid-template-columns:minmax(0,1fr)!important;gap:6px}
+.roi .rr>div{flex-wrap:wrap}
+.tabs a i{display:none!important}
+.tabs a{font-size:12px;padding:8px 2px!important;overflow:hidden}
+.cal{gap:3px}.cal button{aspect-ratio:auto;padding:6px 0;font-size:12px}.cal .dh{font-size:9px;letter-spacing:0}
+.mainp{padding:12px!important}
+header .tabs a{flex:1 1 0!important;min-width:0;justify-content:center;padding:8px 4px!important;font-size:12px!important;white-space:nowrap}
+header .tabs{width:100%}
+body:not(.scrolled) .aicall{display:none!important}
+.mk .av{font-size:9px!important;overflow:hidden}
+.trust .w{grid-template-columns:minmax(0,1fr)!important}.trust div{border-right:0!important;border-bottom:1px solid var(--line);padding:12px 14px!important}
+.hx-stat{flex-wrap:wrap;gap:12px}.hx-stat b{font-size:46px}.hx-stat div{padding-left:14px}
+.mk b{font-size:0!important}.mk b:after{content:"Built by CMS";font-size:13px}
+.opt{flex-wrap:wrap}.opt b,main li b{white-space:normal}
+main li{flex-wrap:wrap}
+.aicall{left:auto!important;right:14px!important;bottom:84px!important;width:auto!important;max-width:240px;padding:8px 30px 8px 12px!important}
+.aicall:after,.aicall .tg,.aicall p{display:none!important}
+.aicall b{font-size:15px}
+.aicall .try{display:block;margin-top:4px;padding:6px 10px;font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -1027,7 +1063,7 @@ body:has(.aicall:not([hidden])) .fab .fl{display:none}
 .cz p:not(.kick){margin:0;color:#4A5F72;font-size:15px}
 @media(max-width:900px){.cz{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.mk{left:12px;bottom:14px;padding:5px 12px 5px 5px}.mk .av{width:32px;height:32px;font-size:15px}.mk b{font-size:12px}.mkc{left:12px;right:12px;width:auto;bottom:72px}
- body:has(.aicall:not([hidden])) .mk{display:none}}
+ }
 
 .roi{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:24px;background:#fff;border-radius:10px;padding:26px;box-shadow:0 18px 40px rgba(0,0,0,.22)}
 .roi .kick{color:var(--rose)!important}
@@ -1159,6 +1195,11 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
   addEventListener('pagehide',leave);
   document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')leave()});
 }catch(e){}})();
+</script>
+<script>
+(function(){function fitAll(){document.querySelectorAll('main h1,.tabs a,.hero h1,.pg b,.ofg b,.offer .mo b,.k4 b').forEach(function(el){el.style.removeProperty('font-size');var fs=parseFloat(getComputedStyle(el).fontSize),n=0;while((el.scrollWidth>el.clientWidth+1||el.getBoundingClientRect().right>innerWidth)&&n++<40){fs-=1;el.style.setProperty('font-size',fs+'px','important')}})}
+addEventListener('load',fitAll);addEventListener('scroll',function(){document.body.classList.toggle('scrolled',scrollY>450)},{passive:true});addEventListener('resize',fitAll);addEventListener('hashchange',function(){setTimeout(fitAll,60)});document.fonts&&document.fonts.ready.then(fitAll);
+if(matchMedia('(max-width:700px)').matches){var c=document.getElementById('aicall'),t=0;if(c)addEventListener('scroll',function(){if(!t&&scrollY>450)t=setTimeout(function(){c.dataset.off='1';c.hidden=true},8000)},{passive:true})}})();
 </script>
 </body>
 </html>
