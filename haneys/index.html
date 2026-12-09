@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haney's Pawn · Store preview</title>
+<meta name="claude:search" content="A private preview of a polished online store for a pawn shop, in deep navy, red and gold with square buttons. It has a monthly deals campaign with a countdown, coupon cards, department tiles, a scrolling just-out row and an AI shop assistant. Other views show the owner's plan with marketing, SEO and email, and the back counter where one photo becomes a listing everywhere.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/800.css">
+<style>
+/* VOICE confident big-box retail, polished. IDEA a national chain's monthly deals site, run by a 40-year local shop. PICTURE their real items, large, on deep navy.
+   COLOUR Haney's sign: navy/royal blue lead, sign red for prices and calls to action, gold accent, white. TYPE Barlow Condensed display, Archivo body.
+   LAYOUT clean big-box retail: header with AI search, category bar, promo banners, coupon cards, just-out rail, departments, product grid. Square everything. */
+:root{--navy:#0B1B3F;--navy2:#132B5E;--blue:#1E4FA3;--red:#D11F2F;--red2:#A9141F;--gold:#E2B33C;--ink:#0E1420;--paper:#F4F6FA;--line:#E2E6EE;--grey:#5A6475}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.55 "Plus Jakarta Sans",Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.d{font-family:"Barlow Condensed","Plus Jakarta Sans",Archivo,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.95}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 14px/1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:15px 24px;min-height:48px;border:2px solid var(--red);background:var(--red);color:#fff;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}.btn.ghost:hover{background:#fff;color:var(--navy);border-color:#fff}
+.btn.dark{background:var(--navy);border-color:var(--navy)}.btn.dark:hover{background:var(--blue);border-color:var(--blue)}
+.btn.line{background:#fff;color:var(--navy);border-color:var(--navy)}.btn.line:hover{background:var(--navy);color:#fff}
+.tag{display:inline-block;background:var(--red);color:#fff;font:800 17px/1 "Plus Jakarta Sans",Archivo,sans-serif;padding:7px 10px;letter-spacing:-.01em}
+.tag.ask{background:var(--gold);color:var(--ink);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:8px 10px}
+.kick{font:700 12.5px/1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.pv{background:#000;color:#cfd5df;font-size:12.5px;text-align:center;padding:7px 12px}
+.pv b{color:var(--gold)}
+header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.hd .w{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;height:76px}
+.logo{display:block;justify-self:start;background:#fff;text-decoration:none;border:2px solid #fff;line-height:1}
+.logo .a{display:block;background:var(--blue);color:#fff;font:800 10px/1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.26em;text-align:center;padding:4px 0}
+.logo .b{display:block;font:800 31px/1 "Barlow Condensed",sans-serif;color:var(--red);padding:2px 10px 3px;letter-spacing:.01em}
+.nav{display:flex;gap:4px;justify-content:center}
+.nav a{font:700 13px/1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#c9d3e6;padding:12px 12px;border-bottom:3px solid transparent}
+.nav a:hover{color:#fff}
+.nav a.on{color:#fff;border-bottom-color:var(--red)}
+.tools{display:flex;gap:10px;align-items:center}
+.ask{position:relative;display:flex}
+.ask input{width:290px;font:15px "Plus Jakarta Sans",Archivo,sans-serif;padding:11px 12px 11px 38px;border:1px solid rgba(255,255,255,.25);background:var(--navy2);color:#fff;min-height:44px}
+.ask input::placeholder{color:#9fb0cf}
+.ask svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--gold);stroke-width:2}
+.ask button{border:0;background:var(--red);color:#fff;font:700 12.5px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:0 14px;cursor:pointer}
+.cart{display:flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.25);padding:0 14px;min-height:44px;font:700 13px "Plus Jakarta Sans",Archivo,sans-serif;color:#fff;background:transparent;cursor:pointer}
+.cart b{background:var(--red);min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.askpanel{position:absolute;left:0;right:0;top:100%;background:#fff;color:var(--ink);border-bottom:4px solid var(--red);box-shadow:0 20px 40px rgba(5,12,30,.35)}
+.askpanel .w{display:block;height:auto;padding-top:18px;padding-bottom:20px}
+.askpanel .x{float:right;border:1px solid var(--line);background:#fff;width:36px;height:36px;font-size:20px;cursor:pointer}
+.ai-l{font:700 12px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:0 0 6px}
+.msg{margin:0 0 12px;font-size:16px}.msg b{color:var(--blue)}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.mini button{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);background:#fff;padding:0;cursor:pointer;font:inherit;color:inherit;transition:border-color .15s}
+.mini button:hover{border-color:var(--navy)}
+.mini img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mini span{padding:8px 10px;font-size:13.5px;font-weight:700;line-height:1.3}
+.mini em{font-style:normal;color:var(--red);display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips button{font:600 13px "Plus Jakarta Sans",Archivo,sans-serif;border:1px solid var(--line);background:var(--paper);padding:8px 11px;cursor:pointer;color:var(--ink)}
+.chips button:hover{border-color:var(--blue);color:var(--blue)}
+.nf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px;max-width:460px}
+.nf input,.chat-in input,.news input{font:16px "Plus Jakarta Sans",Archivo,sans-serif;padding:12px 14px;border:1px solid #b9c2d0;min-height:48px;width:100%;background:#fff;color:var(--ink)}
+@media(max-width:1060px){.nav a{padding:12px 8px;font-size:12px}.ask input{width:210px}}
+@media(max-width:860px){.hd .w{grid-template-columns:1fr;height:auto;padding-top:10px;padding-bottom:6px;gap:10px}.tools{width:100%}.ask{flex:1}.ask input{width:100%}.nav{justify-content:flex-start;overflow-x:auto;order:4}.nav a{flex:none}.logo .b{font-size:26px}}
+</style>
+<div class="pv">Private preview made for <b>Haney's Pawn</b> by <a href="https://cmsgulfcoast.com" style="color:#fff">Coastal Mississippi Systems</a>. Not a live store; items and prices taken from your Facebook posts.</div>
+<header class="hd"><div class="w">
+  <a class="logo" href="#ad" aria-label="Haney's Pawn Shop home"><span class="a">PAWN SHOP</span><span class="b">HANEY'S</span></a>
+  <nav class="nav"><a href="#ad" id="n-ad" class="on">Shop deals</a><a href="#plan" id="n-plan">Your plan</a><a href="#counter" id="n-counter">Back office</a><a href="#visit" id="n-visit">Visit</a></nav>
+  <div class="tools">
+    <form class="ask" id="askform" autocomplete="off" role="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="askq" placeholder="Ask Haney's: gift for dad under $100" maxlength="120" aria-label="Ask Haney's"><button type="submit">Ask</button></form>
+    <button class="cart" type="button" aria-label="Cart">Cart <b id="cartn">0</b></button>
+  </div>
+</div>
+<div class="askpanel" id="askpanel" hidden><div class="w"><button class="x" id="askx" aria-label="Close">×</button><p class="ai-l">Haney's AI shop assistant</p><div id="askout"></div><div class="chips" id="askchips"></div></div></div>
+</header>
+
+<main id="v-ad">
+<style>
+/* Walmart-clean: products on white, solid colour promo tiles with the words on them, simple cards, green prices */
+#v-ad{background:#fff}
+.chipsrow{display:flex;gap:10px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none}
+.chipsrow a{flex:none;display:flex;align-items:center;gap:8px;border:1.5px solid #C7D4EA;color:var(--blue);background:#fff;padding:8px 14px 8px 8px;font:600 15px "Plus Jakarta Sans",Archivo,sans-serif;text-decoration:none;min-height:44px}
+.chipsrow a i{width:28px;height:28px;display:grid;place-items:center;font-style:normal;background:#F2F5F9;overflow:hidden}
+.chipsrow a i img{max-width:24px;max-height:24px}
+.chipsrow a i.dn{background:var(--red);color:#fff;font:800 16px "Plus Jakarta Sans",Archivo,sans-serif}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 34px}
+.tl{position:relative;overflow:hidden;text-decoration:none;padding:20px 18px;min-height:190px;display:flex;flex-direction:column;cursor:pointer}
+.tl h2{font:800 clamp(21px,2.4vw,32px)/1.1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 10px;max-width:15ch;position:relative;z-index:1}
+.tl u{font:600 16px "Plus Jakarta Sans",Archivo,sans-serif;position:relative;z-index:1}
+.tl img{position:absolute;filter:drop-shadow(0 10px 14px rgba(0,0,0,.28))}
+.tl.big{grid-row:span 2;background:linear-gradient(160deg,#D62B39 0%,#A9141F 100%);color:#fff;min-height:400px}
+.tl.big .a{height:64%;right:6%;bottom:4%}
+.tl.big .b{height:40%;left:6%;bottom:5%;transform:rotate(-8deg)}
+.tl.blu{background:linear-gradient(160deg,#2A5DB8 0%,#163B7A 100%);color:#fff}
+.tl.blu img{width:62%;right:-4%;bottom:12%}
+.tl.gld{background:linear-gradient(160deg,#F3CF6A 0%,#E2B33C 100%);color:var(--ink)}
+.tl.gld img{height:66%;right:4%;bottom:5%}
+.tl .note2{position:relative;z-index:1;font-size:13px;opacity:.9;margin-top:4px}
+@media(min-width:900px){.tiles{grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px}.tl.big{grid-row:span 2}.tl.blu,.tl.gld{grid-column:span 2}.tl.blu{grid-column:2/4}.tl.gld{grid-column:2/4}}
+.sec2{margin:0 0 38px}
+.sh2{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:6px}
+.sh2 h2{font:800 clamp(24px,2.6vw,32px)/1.1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:-.02em;margin:0}
+.sh2 a{font:600 15px "Plus Jakarta Sans",Archivo,sans-serif;color:var(--ink);white-space:nowrap}
+.sub2{color:var(--grey);margin:0 0 16px;font-size:15.5px}
+.scroll{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.scroll>*{flex:0 0 210px;scroll-snap-align:start}
+.gridw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px}
+@media(max-width:1100px){.gridw{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.gridw{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.scroll>*{flex-basis:46%}}
+.pc{display:flex;flex-direction:column;gap:8px;position:relative;cursor:pointer}
+.pc .im{aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.pc .im img{max-width:88%;max-height:88%;object-fit:contain;transition:transform .25s}
+.pc .im.photo img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:cover}
+.pc:hover .im img{transform:scale(1.04)}
+.bdg{position:absolute;left:0;top:0;font:800 13px "Plus Jakarta Sans",Archivo,sans-serif;padding:6px 9px;background:var(--navy);color:#fff;z-index:1}
+.bdg.cp{background:var(--red)}
+.heart{position:absolute;right:6px;top:6px;width:36px;height:36px;border-radius:50%;background:#fff;border:0;box-shadow:0 1px 4px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;z-index:1}
+.heart svg{width:18px;height:18px;fill:none;stroke:#222;stroke-width:2}
+.heart.on svg{fill:var(--red);stroke:var(--red)}
+.addb{align-self:flex-start;font:700 15px "Plus Jakarta Sans",Archivo,sans-serif;padding:8px 22px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;min-height:40px}
+.addb:hover{background:var(--ink);color:#fff}
+.addb.done{background:var(--blue);border-color:var(--blue);color:#fff}
+.gp{font:800 27px/1 "Plus Jakarta Sans",Archivo,sans-serif;color:#2A8703;letter-spacing:-.02em}
+.gp sup{font-size:14px;vertical-align:11px;margin:0 1px}
+.gp.ask{font-size:16px;color:var(--ink)}
+.pc .t{font-size:15px;line-height:1.35;color:#1c2330;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ful{font-size:13px;color:var(--grey)}.ful b{color:#2A8703;font-weight:700}
+.deps2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dp3{background:#F2F5F9;border:0;cursor:pointer;padding:14px 12px 16px;display:flex;flex-direction:column;align-items:center;gap:10px;font:700 15px "Plus Jakarta Sans",Archivo,sans-serif;color:var(--ink)}
+.dp3 span{width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.dp3 img{max-width:80%;max-height:80%;object-fit:contain;transition:transform .25s}
+.dp3:hover img{transform:scale(1.06)}
+@media(max-width:700px){.deps2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fl2{display:flex;gap:8px;overflow-x:auto;margin:0 0 18px;scrollbar-width:none}
+.fl2 button{flex:none;font:600 14px "Plus Jakarta Sans",Archivo,sans-serif;border:1.5px solid #C7D4EA;background:#fff;padding:8px 14px;cursor:pointer;color:var(--blue);min-height:40px}
+.fl2 button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.strip{background:#EEF3FB;display:flex;flex-wrap:wrap;gap:8px 24px;padding:12px 16px;font:600 15px "Plus Jakarta Sans",Archivo,sans-serif;margin:0 0 30px}
+.strip span{display:flex;align-items:center;gap:8px}
+.strip svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.7}
+.news3{background:#F2F5F9;padding:26px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;margin-bottom:40px}
+.news3 h2{font:800 26px/1.15 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 4px}
+.news3 p{margin:0;color:var(--grey)}
+.news3 form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.news3 input{font:16px "Plus Jakarta Sans",Archivo,sans-serif;padding:11px 14px;border:1px solid #b9c2d0;min-height:46px;width:100%}
+.news3 small{display:block;margin-top:6px;color:var(--grey);font-size:12px}
+@media(max-width:800px){.news3{grid-template-columns:1fr}}
+</style>
+<div class="w shopw">
+<aside class="sside" aria-label="Store sections"><div class="sb">
+  <p class="sbh">Shop Haney's</p>
+  <a href="#coupons" data-sec="coupons"><span class="ic r">%</span>This month's coupons</a>
+  <a href="#justout" data-sec="justout"><span class="ic b">★</span>Just out today</a>
+  <a href="#depsec" data-sec="depsec"><span class="ic">▦</span>Shop by department</a>
+  <a href="#all" data-sec="all"><span class="ic">≡</span>All deals</a>
+  <p class="sbh sm">Departments</p>
+  <a href="#all" class="dep" data-cat="Jewelry & watches">Jewelry &amp; watches</a>
+  <a href="#all" class="dep" data-cat="Tools & outdoor">Tools &amp; outdoor</a>
+  <a href="#all" class="dep" data-cat="Electronics & gaming">Electronics &amp; gaming</a>
+  <a href="#all" class="dep" data-cat="Music & sporting">Music &amp; sporting</a>
+  <a href="#deals" data-sec="deals" class="hot"><span class="ic y">✉</span>Get the deals first</a>
+  <a href="#visit" data-sec="visit"><span class="ic">⌂</span>Visit the store</a>
+  <a href="#ad" class="top">↑ Back to top</a>
+</div></aside>
+<div class="shopmain">
+  <nav class="chipsrow" aria-label="Shop"><a href="#coupons"><i class="dn">↓</i>This month's deals</a><a href="#justout"><i><img src="img/c-portal.png" alt=""></i>Just out</a><a href="#all" data-cat="Jewelry & watches"><i><img src="img/c-bulova.png" alt=""></i>Jewelry &amp; watches</a><a href="#all" data-cat="Tools & outdoor"><i><img src="img/c-bauer.png" alt=""></i>Tools</a><a href="#all" data-cat="Electronics & gaming"><i><img src="img/c-imac.png" alt=""></i>Electronics</a><a href="#all" data-cat="Music & sporting"><i><img src="img/c-guitar.png" alt=""></i>Music &amp; sporting</a></nav>
+  <div class="tiles">
+    <a class="tl big" href="#coupons"><h2><span id="monthname">December</span> deals are here</h2><u>Shop now</u><p class="note2" id="ends">Coupons through Dec 31</p><img class="a" src="img/c-bulova.png" alt=""><img class="b" src="img/c-bauer.png" alt=""></a>
+    <a class="tl blu" href="#justout"><h2>Just out today</h2><u>Shop now</u><img src="img/c-portal.png" alt=""></a>
+    <a class="tl gld" href="#all" data-cat="Tools & outdoor"><h2>Name-brand tools for less</h2><u>Shop now</u><img src="img/c-fan.png" alt=""></a>
+  </div>
+  <div class="strip"><span><svg viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l3 4v2h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Ships to you</span><span><svg viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v10H4z"/><path d="M9 20v-6h6v6"/></svg>Free pickup at the counter</span><span><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Every item checked in store</span></div>
+
+  <section class="sec2" id="coupons"><div class="sh2"><h2>This month's coupons</h2><a href="#all">View all</a></div><p class="sub2" id="cpsub">Use them online or show them at the counter. Sample coupons: Haney's picks the deals each month.</p><div class="scroll" id="cplist"></div></section>
+  <section class="sec2" id="justout"><div class="sh2"><h2>Just out today</h2><a href="#all">View all</a></div><p class="sub2">Fresh stock every day, same as our Facebook posts.</p><div class="scroll" id="rail"></div></section>
+  <section class="sec2" id="depsec"><div class="sh2"><h2>Shop by department</h2></div><div class="deps2" id="deps"></div></section>
+  <section class="sec2" id="all"><div class="sh2"><h2>All deals <span id="cnt" style="font-size:16px;color:var(--grey);font-weight:600"></span></h2></div><div class="fl2" id="flt"></div><div class="gridw" id="grid"></div></section>
+  <div class="news4" id="deals"><div class="tag"><span class="pct">%</span><b>Save first</b><small>Members hear before anyone</small></div><div class="bd"><p class="k">Free · one email a month</p><h2>Get the monthly deals <em>first.</em></h2><ul><li>This month's coupons in your inbox before they hit Facebook</li><li>A text when the item you're looking for comes in</li><li>Use the coupons online or at the counter</li></ul></div><div class="fm"><form class="nf2"><input placeholder="Email or phone" aria-label="Email or phone" maxlength="80"><button class="btn" type="submit">Send me the deals</button></form><small>Demo only: nothing is sent. No spam, unsubscribe anytime.</small></div></div></div></div>
+</main>
+
+<main id="v-item" hidden>
+<style>
+.pdp{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:22px 0 120px}
+.back{font:600 14px "Plus Jakarta Sans",Archivo,sans-serif;color:var(--blue);text-decoration:underline;background:none;border:0;cursor:pointer;padding:16px 0 0}
+.pdp .gal{background:#fff;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;position:sticky;top:96px}
+.pdp .gal img{max-width:86%;max-height:86%;object-fit:contain}
+.pdp .gal.photo img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:cover}
+.bdgs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.bdgs span{font:700 15px "Plus Jakarta Sans",Archivo,sans-serif;padding:7px 12px;border:1.5px solid var(--blue);color:var(--blue)}
+.bdgs span.f{background:#E6EEFB;border-color:#E6EEFB;color:#163B7A}
+.store{font:500 15px "Plus Jakarta Sans",Archivo,sans-serif;color:var(--ink);text-decoration:underline}
+.pdp h1{font:700 clamp(22px,2.4vw,28px)/1.3 "Plus Jakarta Sans",Archivo,sans-serif;margin:8px 0 14px}
+.chipbar{display:inline-flex;flex-wrap:wrap;gap:6px 18px;background:#EEF3FB;padding:10px 14px;font:500 15px "Plus Jakarta Sans",Archivo,sans-serif;margin-bottom:18px}
+.chipbar span{display:flex;align-items:center;gap:7px}
+.chipbar svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.7}
+.buy{border:1px solid var(--line);padding:18px;margin-bottom:22px}
+.buy .gp{font-size:34px}
+.buy .gp sup{font-size:17px;vertical-align:15px}
+.buy .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btnb{display:inline-flex;align-items:center;justify-content:center;font:700 17px "Plus Jakarta Sans",Archivo,sans-serif;padding:14px 28px;min-height:52px;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btnb:hover{background:#163B7A;border-color:#163B7A}
+.btnb.out{background:#fff;color:var(--blue)}
+.kf h2,.acc summary{font:800 22px/1.2 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:-.01em}
+.kf h2{margin:0 0 12px}
+.kf ul{margin:0;padding-left:22px;display:grid;gap:12px}
+.kf li b{display:block;font-size:17px}
+.kf li span{color:#555;font-size:16px}
+.gen{display:flex;justify-content:space-between;align-items:center;margin:14px 0 0;font-size:14px;color:var(--grey);gap:12px;flex-wrap:wrap}
+.gen u{color:var(--ink)}
+.acc{border-top:1px solid #d9dee6;padding:16px 0}
+.acc:last-of-type{border-bottom:1px solid #d9dee6}
+.acc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.acc summary::after{content:"⌄";font-size:22px;line-height:1}
+.acc[open] summary::after{content:"⌃"}
+.acc dl{margin:12px 0 0;display:grid;grid-template-columns:140px 1fr;gap:8px 12px;font-size:15.5px}
+.acc dt{color:var(--grey)}.acc dd{margin:0;font-weight:600}
+.pairs2{display:flex;gap:12px;overflow-x:auto;margin-top:12px}
+.pairs2 button{flex:0 0 140px;border:1px solid var(--line);background:#fff;padding:10px;cursor:pointer;text-align:left;font:600 13.5px "Plus Jakarta Sans",Archivo,sans-serif;color:var(--ink)}
+.pairs2 span{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;margin-bottom:6px}
+.pairs2 img{max-width:85%;max-height:85%;object-fit:contain}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -2px 10px rgba(0,0,0,.12);z-index:45;display:none}
+.bar .w{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+@media(max-width:860px){.pdp{display:flex;flex-direction:column;gap:0}.pdp>div:last-child{display:contents}.pdp .gal{position:static;order:5;margin:4px 0 18px}.bdgs{order:1}.store{order:2;align-self:flex-start}.pdp h1{order:3}.chipbar{order:4;align-self:flex-start}.buy{order:6}.kf{order:7}.acc{order:8}.bar{display:block}.buy .row{display:none}}
+@media(max-width:600px){.tl.gld img{height:46%;right:-4%;bottom:-2%}.tl.blu img{width:70%;bottom:6%}.tl.big .a{height:52%}.tl.big .b{height:34%}}
+</style>
+<div class="w"><button class="back" type="button" id="backbtn">‹ Back to deals</button>
+  <div class="pdp">
+    <div class="gal" id="pgal"><img id="pimg" alt=""></div>
+    <div>
+      <div class="bdgs" id="pbdg"></div>
+      <a class="store" href="#ad">Visit the Haney's Pawn store</a>
+      <h1 id="ptitle"></h1>
+      <div class="chipbar"><span><svg viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l3 4v2h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Ships to you</span><span><svg viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v10H4z"/><path d="M9 20v-6h6v6"/></svg>Free pickup at the counter</span></div>
+      <div class="buy"><div id="pprice"></div><div class="ful" style="margin-top:6px" id="pful"></div><div class="row"><button class="btnb" type="button" data-add>Add to cart</button><button class="btnb out" type="button" data-hold>Hold for pickup</button></div></div>
+      <section class="kf"><h2>Key item features</h2><ul id="pfeat"></ul><p class="gen"><u>Checked by Haney's before listing</u><span>Generated by AI ⓘ</span></p></section>
+      <details class="acc" open><summary>Specifications</summary><dl id="pspec"></dl></details>
+      <details class="acc"><summary>Pairs well with</summary><div class="pairs2" id="ppairs"></div></details>
+      <details class="acc"><summary>Tell me when one like this comes in</summary><form class="nf" style="margin-top:12px"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></details>
+    </div>
+  </div>
+</div>
+<div class="bar"><div class="w"><div id="pbarprice"></div><button class="btnb" type="button" data-add>Add to cart</button></div></div>
+</main>
+
+<main id="v-plan" hidden>
+<style>
+.pl-hero{background:radial-gradient(120% 140% at 90% 0%,#1d3f86 0%,var(--navy) 60%,#060f26 100%);color:#fff;padding:64px 0 58px}
+.pl-hero h2{font-size:clamp(52px,7vw,92px);margin:0 0 16px}
+.pl-hero h2 em{font-style:normal;color:var(--gold)}
+.pl-hero .lead{font-size:19px;max-width:760px;margin:0;color:#d3dbea}
+.pl{padding:60px 0}.pl.alt{background:var(--paper)}
+.pl h3,.offer h3{font:800 clamp(36px,4.4vw,52px)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 8px}
+.pl .sub{color:var(--grey);margin:0 0 26px;max-width:780px;font-size:17px}
+.fx{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.fx div{background:#fff;border:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:10px}
+.fx h4{margin:0;font:800 22px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--navy);padding-bottom:10px;border-bottom:3px solid var(--red)}
+.fx ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:14.5px}
+.fx li b{display:block;font-size:14.5px}
+.fx li span{color:var(--grey);font-size:13.5px}
+.aeo{margin-top:18px;background:var(--navy);color:#fff;padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.aeo b{font:800 28px/1 "Barlow Condensed",sans-serif;color:var(--gold)}
+.aeo p{margin:0;color:#d3dbea}
+@media(max-width:1100px){.fx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fx{grid-template-columns:1fr}.aeo{grid-template-columns:1fr}}
+.itm{display:grid;grid-template-columns:1fr 1.1fr;border:1px solid var(--line);background:#fff}
+.itm-ph{background:#111;display:flex;align-items:center;justify-content:center}
+.itm-ph img{width:100%;max-height:560px;object-fit:contain}
+.itm-tx{padding:30px;display:flex;flex-direction:column;gap:14px}
+.itm-tx .k2{font:700 12px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+.itm-tx h4{font:800 30px/1.05 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:-.02em;margin:0}
+.itm-tx .tag{align-self:flex-start;font-size:28px;padding:10px 14px}
+.aibox{border:1px solid #c5d3e6;background:#F3F7FC;padding:14px 16px}
+.aibox b{font-size:14px}.ai-tag{float:right;font:700 10.5px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--navy);color:#fff;padding:4px 7px}
+.aibox p{margin:8px 0 0;clear:both}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.pairs b,.notify b{display:block;font-size:14px;margin-bottom:8px}
+.pairs div{display:flex;gap:10px;flex-wrap:wrap}
+.pairs button{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:#fff;padding:6px 12px 6px 6px;font:700 13.5px "Plus Jakarta Sans",Archivo,sans-serif;cursor:pointer;color:var(--ink)}
+.pairs img{width:44px;height:44px;object-fit:cover}
+.aigrid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:start}
+.chatbox{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+.chat-hd{background:var(--navy);color:#fff;font:700 15px "Plus Jakarta Sans",Archivo,sans-serif;padding:13px 16px;display:flex;justify-content:space-between}
+.chat-hd span{font-weight:600;font-size:12.5px;color:#8fd19e}
+.chat-log{height:360px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--paper)}
+.bub{max-width:88%;padding:10px 12px;font-size:15px;line-height:1.45}
+.bub.me{align-self:flex-end;background:var(--blue);color:#fff}
+.bub.ai{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.bub .msg{font-size:15px;margin:0}
+.bub .mini{margin-top:10px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
+.chat-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.chatbox .chips{padding:0 12px 14px;margin:0}
+.ailist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ailist li{border-left:4px solid var(--red);background:#fff;padding:15px 18px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ailist b{display:block;font-size:16px;margin-bottom:4px}
+.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.fbpost,.email{background:#fff;border:1px solid var(--line);padding:14px}
+.fb-hd{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.av{width:40px;height:40px;background:var(--red);color:#fff;display:grid;place-items:center;font:800 18px "Plus Jakarta Sans",Archivo,sans-serif}
+.fb-hd small{display:block;color:var(--grey);font-size:12.5px}
+.fbpost p,.email p{margin:0 0 10px;font-size:14.5px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.g2 img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.fb-cta{display:flex;justify-content:space-between;align-items:center;background:var(--paper);padding:10px 12px;font-size:14px;font-weight:700}
+.fb-cta small{font-weight:400;color:var(--grey);display:block}
+.fb-cta b{background:var(--blue);color:#fff;padding:8px 12px;font-size:13px}
+.email .eh{background:var(--navy);color:#fff;margin:-14px -14px 12px;padding:16px;text-align:center}
+.email .eh b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.email .eh small{color:var(--gold);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+.email .ei{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding:8px 0;font-size:14px;font-weight:700}
+.email .ei img{width:64px;height:64px;object-fit:cover}
+.email .ei em{font-style:normal;color:var(--red);font:800 22px "Barlow Condensed",sans-serif}
+.samp{font-size:12px!important;color:var(--grey);margin:10px 0 0!important}
+.week{margin:0;padding:0;list-style:none;counter-reset:w;display:grid;gap:10px}
+.week li{counter-increment:w;display:grid;grid-template-columns:34px 1fr;column-gap:12px;background:#fff;border:1px solid var(--line);padding:13px;font-size:14.5px}
+.week li::before{content:counter(w);grid-row:span 2;width:30px;height:30px;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 14px "Plus Jakarta Sans",Archivo,sans-serif}
+.week b{display:block}
+.rep{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.kpis{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--navy);color:#fff}
+.kpis div{padding:20px;border-right:1px solid rgba(255,255,255,.12)}.kpis div:last-child{border-right:0}
+.kpis b{display:block;font:800 clamp(40px,4vw,54px)/1 "Barlow Condensed",sans-serif;color:#fff}
+.kpis span{font-size:13px;color:#b8c4dc;font-weight:600}
+.bars,.sit{border:1px solid var(--line);padding:20px;background:#fff}
+.bars p,.sit p{margin:0 0 14px;font-weight:800}
+.br{display:grid;grid-template-columns:80px minmax(0,1fr) 44px;gap:10px;align-items:center;margin-bottom:12px;font-size:14px}
+.br i{display:block;height:14px;background:var(--blue)}
+.br em{font-style:normal;font-weight:700;text-align:right}
+.sit div{display:flex;gap:12px;align-items:center;margin-bottom:12px;font-size:14px}
+.sit img{width:56px;height:56px;object-fit:cover}
+.sit b{display:block}
+.offer{background:#060f26;color:#fff;padding:64px 0}
+.of{display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.of h3{color:#fff;font-size:clamp(44px,5.4vw,70px)}
+.of h3 em{font-style:normal;color:var(--gold)}
+.of p{color:#d3dbea;font-size:17px}
+.of ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.of li{padding-left:30px;position:relative;font-size:17px}
+.of li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+.excl{margin:22px 0 0;border:1px solid var(--gold);background:rgba(226,179,60,.1);padding:14px 16px;font-size:17px;color:#fff}.excl b{color:var(--gold)}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:22px 0 0}.price span{flex:1 1 220px;min-width:0}
+.price b{font:800 72px/1 "Barlow Condensed",sans-serif;color:#fff}
+.price span{color:#b8c4dc}
+.who{border:1px solid rgba(255,255,255,.18);padding:24px;display:flex;flex-direction:column;gap:12px;align-items:stretch;background:rgba(255,255,255,.03)}
+.who p{margin:0}
+.who .btn.ghost{border-color:rgba(255,255,255,.4)}
+.who .em{font-size:14px}
+@media(max-width:960px){.itm,.aigrid,.mk,.rep,.of{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis div:nth-child(2){border-right:0}.kpis div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.12)}.itm-tx{padding:20px}}
+</style>
+<section class="pl-hero"><div class="w">
+  <p class="kick">Your plan · made for Haney's Pawn</p>
+  <h2 class="d">More than a <em>website.</em></h2>
+  <p class="lead">Coastal Mississippi Systems is an AI company right here on the Coast. We set up your online store and the AI system behind it, then run your marketing every week so your stock sells instead of just sitting online. We're looking for a few businesses to work with on a regular basis, only one in each line of work, so we never work for your competition. For pawn shops, that's you.</p>
+  <p style="margin:18px 0 0"><a class="btn dark" href="https://cmsgulfcoast.com">Visit cmsgulfcoast.com</a></p>
+</div></section>
+
+<section class="pl"><div class="w">
+  <h3>Everything in your system</h3>
+  <p class="sub">The same AI system already running a live online parts operation, set up for Haney's.</p>
+  <div class="fx">
+    <div><h4>Sell online</h4><ul><li><b>Your own store</b><span>In your look, with checkout and pickup holds</span></li><li><b>eBay and Facebook</b><span>Listed and kept in sync, sells once</span></li><li><b>Google Shopping</b><span>Your items in Google's product results</span></li></ul></div>
+    <div><h4>Get found</h4><ul><li><b>SEO</b><span>Pages built to show up in Google searches</span></li><li><b>AEO</b><span>Set up to show in AI answers like ChatGPT and Google's AI</span></li><li><b>Google listing</b><span>Hours, photos and items kept current</span></li></ul></div>
+    <div><h4>Bring them back</h4><ul><li><b>Monthly deals email</b><span>Your coupons, sent to your list</span></li><li><b>Text alerts</b><span>"It came in" texts for what people asked for</span></li><li><b>AI shop assistant</b><span>Answers questions day and night</span></li></ul></div>
+    <div><h4>Run the counter</h4><ul><li><b>One-photo listing</b><span>AI writes the title and write-up</span></li><li><b>Price help</b><span>What the same item really sold for online</span></li><li><b>Tags and shelves</b><span>Tag number, barcode label and shelf spot</span></li></ul></div>
+    <div><h4>Know what works</h4><ul><li><b>Monthly report</b><span>Views, sales and where buyers came from</span></li><li><b>What's sitting</b><span>Items that need a new price or a push</span></li><li><b>Local support</b><span>A real person on the Coast, a call or a visit away</span></li></ul></div>
+    <div class="aeo"><b>What's AEO?</b><p>More people now ask an AI, "Where can I buy a used chainsaw near Biloxi?" AEO is setting up your store so those AI answers can find you and point people to Haney's.</p></div>
+  </div>
+  
+</div></section>
+
+<section class="pl alt"><div class="w">
+  <h3>What your customer sees</h3>
+  <p class="sub">Every item gets its own page, written by AI from your photo and tag and checked before it goes up.</p>
+  <div class="itm">
+    <div class="itm-ph"><img src="img/bulova.jpg" alt="Bulova chronograph watch"></div>
+    <div class="itm-tx">
+      <span class="k2">Jewelry case · Tag HP-1041</span>
+      <h4>Bulova chronograph watch, gold tone</h4>
+      <span class="tag">$199</span>
+      <div class="aibox"><b>Item description</b><span class="ai-tag">Written by AI · checked by Haney's</span>
+        <p>Gold-tone Bulova chronograph with a black dial, three sub-dials and a gold-tone link bracelet. Checked in our D'Iberville store. A sharp everyday watch, or a gift that looks like more than it costs. Ships nationwide or pick it up at the counter.</p></div>
+      <div class="row"><button class="btn" data-buy>Add to cart</button><button class="btn line" data-hold>Hold at the counter</button></div>
+      <div class="pairs"><b>Pairs well with</b><div><button data-open="gold"><img src="img/goldrope.jpg" alt="">Gold rope chain</button><button data-open="citizen"><img src="img/citizen.jpg" alt="">Citizen chronograph</button></div></div>
+      <div class="notify"><b>Not quite it? Tell me when a watch like this comes in.</b><form class="nf"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="aiband"><div class="w"><div class="aibox2">
+  <div class="phonewrap">
+    <div class="phone"><div class="notch"></div>
+      <div class="ph-hd"><span class="ph-av">AI</span><div><b>Ask Haney's</b><small><i></i>Online now · answers from your shelves</small></div></div>
+      <div class="ph-log" id="planlog"></div>
+      <div class="chips2b" id="planchips"></div>
+      <form class="ph-in" id="planform" autocomplete="off"><input id="planq" placeholder="Ask about an item…" maxlength="120" aria-label="Ask a question"><button type="submit" aria-label="Send">➤</button></form>
+    </div>
+    <p class="tryit">Live demo · tap a question</p>
+  </div>
+  <div class="ai-tx">
+    <p class="kick" style="color:var(--red)">New for Haney's</p>
+    <h3>Your AI shop assistant</h3>
+    <p class="lead2">It works the online counter day and night. It answers from what's really on your shelves, holds items for pickup and brings people back when the thing they want comes in. It only sells; buying and pawning stay at your counter.</p>
+    <div class="feat2">
+      <div><span class="ic">?</span><b>Answers questions</b><p>"Got any cordless drills?" "Is the Bulova still there?"</p></div>
+      <div><span class="ic">!</span><b>Tell me when it comes in</b><p>Customers ask for a PlayStation or Ridgid tools and get a text when you post one.</p></div>
+      <div><span class="ic">$</span><b>Gift finder</b><p>"Gift for my dad under $100" pulls real items off your shelves.</p></div>
+      <div><span class="ic">+</span><b>Sells the next item</b><p>"Pairs well with" on every item, so one sale can turn into two.</p></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="pl alt"><div class="w">
+  <h3>Marketing we run for you</h3>
+  <p class="sub">You keep snapping photos at the counter. We make sure people see them, and come buy.</p>
+  <div class="mk">
+    <div class="fbpost">
+      <div class="fb-hd"><span class="av">H</span><div><b>Haney's Pawn</b><small>Sponsored · D'Iberville, Biloxi, Gulfport</small></div></div>
+      <p>Just out! Bulova and Citizen chronographs, a Ridgid cordless set and a PlayStation Portal. Shop them online now, ship it home or pick up at the counter.</p>
+      <div class="g2"><img src="img/bulova.jpg" alt=""><img src="img/ridgid.jpg" alt=""><img src="img/portal.jpg" alt=""><img src="img/citizen.jpg" alt=""></div>
+      <div class="fb-cta"><span>Haney's online store<small>Fresh deals every day</small></span><b>Shop now</b></div>
+      <p class="samp">Sample Facebook post and ad</p>
+    </div>
+    <div class="email">
+      <div class="eh"><small>Haney's Pawn · monthly deals</small><b id="emonth">December deals</b></div>
+      <p>Hi! Here are this month's coupons. Show this email at the counter or shop online.</p>
+      <div class="ei"><img src="img/ridgid.jpg" alt=""><span>Ridgid cordless set</span><em>$249</em></div>
+      <div class="ei"><img src="img/bulova.jpg" alt=""><span>Bulova chronograph</span><em>$199</em></div>
+      <div class="ei"><img src="img/portal.jpg" alt=""><span>PlayStation Portal</span><em>$129.95</em></div>
+      <a class="btn" style="width:100%;margin-top:8px" href="#coupons">See all deals</a>
+      <p class="samp">Sample monthly email</p>
+    </div>
+    <ol class="week">
+      <li><b>Every week</b>"Just out!" posts linked to the item in your store, so people can buy, not just look.</li>
+      <li><b>Every month</b>Your coupons: the email, the texts, the posts and the deals page.</li>
+      <li><b>Local ads</b>Facebook ads aimed at D'Iberville, Biloxi, Gulfport and Ocean Springs. You set the budget, paid straight to Facebook.</li>
+      <li><b>Google</b>SEO, AEO, Google Shopping and your Google listing kept current.</li>
+      <li><b>Big seasons</b>Christmas, tax season and back-to-school pushes on what sells best then.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="pl"><div class="w">
+  <h3>Your monthly report</h3>
+  <p class="sub">One page a month: what people saw, what sold and what to push next. <b>Sample numbers below, to show the layout. Your real report starts after launch.</b></p>
+  <div class="rep">
+    <div class="kpis"><div><b>1,240</b><span>Store visits</span></div><div><b>3,880</b><span>Item views</span></div><div><b>18</b><span>Online orders</span></div><div><b>11</b><span>Holds for pickup</span></div></div>
+    <div class="bars"><p>Where your visitors came from</p>
+      <div class="br"><span>Google</span><i style="width:41%"></i><em>41%</em></div>
+      <div class="br"><span>Facebook</span><i style="width:33%"></i><em>33%</em></div>
+      <div class="br"><span>eBay</span><i style="width:18%"></i><em>18%</em></div>
+      <div class="br"><span>Email</span><i style="width:8%"></i><em>8%</em></div></div>
+    <div class="sit"><p>Sitting too long</p><div><img src="img/mower.jpg" alt=""><span><b>Troy-Bilt mower</b>Listed 38 days · suggest a spring push in March</span></div><div><img src="img/fan.jpg" alt=""><span><b>Commercial Electric fan</b>Listed 31 days · suggest a new price</span></div></div>
+  </div>
+</div></section>
+
+<section class="offer"><div class="w">
+  <div class="of">
+    <div>
+      <p class="kick">The offer for Haney's</p>
+      <h3>See it first. <em>Nothing due upfront.</em></h3>
+      <p>This preview shows you what you're getting before you sign anything. Once you're in, we set up the whole thing: your store, the counter system, the AI shop assistant, the email list and your eBay, Google and Facebook connections. Nothing is due until your store goes live.</p>
+      <div class="excl"><b>Only one pawn shop.</b> If Haney's signs up, you're the only pawn shop we work with. We won't take on another one.</div>
+      <ul><li>You're our only pawn shop client</li><li><b>$1,500 setup fee waived</b> with a 6-month plan</li><li><b>$100 in ads on us</b> to launch your store</li><li>You see the preview before you sign anything</li><li>Ad budget is yours to set, paid straight to Facebook or Google</li></ul>
+      <div class="waive"><span>Setup fee</span><b><s>$1,500</s> $0</b><small>Waived when you sign up for 6 months. Your store, counter system, AI assistant and connections are set up at no cost to you. If you cancel before 6 months, the setup fee comes due.</small></div>
+      <div class="adfree"><b>$100</b><span><strong>Launch ads on us.</strong> When you sign up, we put the first $100 of Facebook and Google ads toward your new store, so people find it the week it goes live.</span></div>
+      <div class="price"><b>$499</b><span>a month for the marketing, emails, reports and upkeep. First month is due when your store goes live.</span></div>
+    </div>
+    <div class="who">
+      <p class="kick">Who you're working with</p>
+      <p><b style="font-size:21px">Coastal Mississippi Systems</b><br>AI for Gulf Coast businesses · Gulfport, MS</p>
+      <p>An AI company based on the Coast. Our system already runs a live online parts operation, from the counter photo to the shipping label. We work with a few businesses on a regular basis, one in each line of work.</p>
+      <a class="btn" href="https://cmsgulfcoast.com">Visit cmsgulfcoast.com</a>
+      <a class="btn ghost" href="https://www.facebook.com/cmsgulfcoast" target="_blank" rel="noopener">Message us on Facebook</a>
+      <a class="btn ghost" href="https://cmsgulfcoast.com/case-study.html">See our case study</a>
+      <p class="em">Your contact: Demian San Martin · Demian@cmsgulfcoast.com</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<main id="v-counter" hidden>
+<style>
+.bo{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:calc(100vh - 110px);background:var(--paper)}
+.side{background:var(--navy);color:#c9d3e6;padding:22px 0}
+.side .who2{padding:0 20px 18px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:10px}
+.side .who2 b{display:block;color:#fff;font:800 22px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.side .who2 small{font-size:12px;color:#8ea0c2}
+.side button{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;color:inherit;font:600 14.5px "Plus Jakarta Sans",Archivo,sans-serif;padding:11px 20px;cursor:pointer}
+.side button:hover{color:#fff;background:rgba(255,255,255,.05)}
+.side button.on{color:#fff;border-left-color:var(--red);background:rgba(255,255,255,.07)}
+.side button i{font-style:normal;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 6px}
+.main2{padding:26px 28px 50px}
+.top2{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.top2 h2{font-size:clamp(36px,4vw,48px);margin:0}
+.top2 p{margin:4px 0 0;color:var(--grey);font-size:14.5px}
+.demo{display:inline-block;background:var(--gold);color:var(--ink);font:800 10.5px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:4px 7px;margin-left:8px;vertical-align:middle}
+.k4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.k4 div{background:#fff;border:1px solid var(--line);padding:16px 18px;border-top:3px solid var(--navy)}
+.k4 div.warn{border-top-color:var(--red)}
+.k4 b{display:block;font:800 40px/1 "Barlow Condensed",sans-serif}
+.k4 div.warn b{color:var(--red)}
+.k4 span{font-size:13px;color:var(--grey);font-weight:600}
+.pane{background:#fff;border:1px solid var(--line);margin-bottom:20px}
+.pane-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.pane-h h3{margin:0;font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.seg{display:flex;border:1px solid var(--line)}
+.seg button{border:0;border-right:1px solid var(--line);background:#fff;font:700 12.5px "Plus Jakarta Sans",Archivo,sans-serif;padding:9px 12px;cursor:pointer;color:var(--ink);min-height:38px}
+.seg button:last-child{border-right:0}
+.seg button.on{background:var(--navy);color:#fff}
+.need{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.need div{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:16px 18px;border-right:1px solid var(--line)}
+.need div:last-child{border-right:0}
+.need img{width:64px;height:64px;object-fit:cover}
+.need b{display:block;font-size:14.5px}
+.need small{display:block;color:var(--red);font-weight:700;font-size:12.5px;margin:2px 0 8px}
+.need .acts{display:flex;gap:6px;flex-wrap:wrap;grid-column:2}
+.need .acts button{font:700 11.5px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.04em;border:1px solid var(--navy);background:#fff;color:var(--navy);padding:7px 9px;cursor:pointer}
+.need .acts button:hover,.need .acts button.done{background:var(--navy);color:#fff}
+.inv{width:100%;border-collapse:collapse;font-size:14px}
+.inv th{text-align:left;font:700 11px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--grey);background:var(--paper);padding:10px 12px;border-bottom:1px solid var(--line)}
+.inv td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.inv tr:last-child td{border-bottom:0}
+.inv .it{display:flex;align-items:center;gap:10px;font-weight:700}
+.inv .it img{width:46px;height:46px;object-fit:cover;flex:none}
+.inv code{font:700 12.5px ui-monospace,Menlo,monospace;color:var(--grey)}
+.inv .num{text-align:right;white-space:nowrap;font-weight:700}
+.days{display:flex;align-items:center;gap:8px;min-width:120px}
+.days i{display:block;height:8px;background:var(--navy);max-width:100%}
+.days i.hot{background:var(--red)}
+.days span{font-weight:700;font-size:13px;white-space:nowrap}
+.st{font:800 10.5px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;white-space:nowrap;border:1px solid var(--navy);color:var(--navy)}
+.st.live{background:var(--navy);color:#fff}.st.sit{background:var(--red);border-color:var(--red);color:#fff}.st.pick{border-style:dashed}
+.chs{display:flex;gap:3px;flex-wrap:wrap}
+.chs b{font:700 10px "Plus Jakarta Sans",Archivo,sans-serif;text-transform:uppercase;border:1px solid #C9D2DC;padding:2px 4px}
+.add{padding:18px}
+.steps{display:grid;grid-template-columns:.9fr 1.2fr 1.1fr;gap:18px}
+.step h4{margin:0 0 12px;font:800 20px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.step h4 span{font:800 13px/1 "Plus Jakarta Sans",Archivo,sans-serif;color:#fff;background:var(--navy);width:26px;height:26px;display:grid;place-items:center}
+.step .pic{position:relative}
+.step .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.step .pic span{position:absolute;left:0;bottom:0;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;padding:6px 10px}
+.tk{border:1px solid #D5DCE4;margin:0}
+.tk div{display:grid;grid-template-columns:96px 1fr;border-bottom:1px solid #D5DCE4}
+.tk div:last-child{border-bottom:0}
+.tk dt{margin:0;padding:9px;font:700 10.5px/1.2 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-right:1px solid #D5DCE4;background:var(--paper)}
+.tk dd{margin:0;padding:9px;font-size:14px}
+.tk dd i{font-style:normal;font:700 10px "Plus Jakarta Sans",Archivo,sans-serif;background:var(--navy);color:#fff;padding:2px 5px;margin-left:6px;vertical-align:2px}
+.tk dd i.y{background:var(--red)}
+.note{font-size:13px;color:var(--grey);margin:10px 0 0}
+.chk{list-style:none;margin:0;padding:0;border:1px solid #D5DCE4}
+.chk li{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;padding:10px 11px;border-bottom:1px solid #D5DCE4}
+.chk li:last-child{border-bottom:0}
+.chk .bx{width:22px;height:22px;border:2px solid var(--navy);display:grid;place-items:center;font:800 13px "Plus Jakarta Sans",Archivo,sans-serif}
+.chk .bx.on{background:var(--navy);color:#fff}
+.chk b{display:block;font-size:14.5px}
+.chk small{color:var(--grey);font-size:12px}
+.chk em{font-style:normal;font:700 10px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 6px;border:1px solid var(--navy);white-space:nowrap}
+.chk em.live{background:var(--navy);color:#fff}.chk em.no{border-style:dashed;color:var(--grey);border-color:#9aa4b4}
+.go{width:100%;margin-top:12px}
+.sold{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.sold div{display:flex;gap:10px;align-items:center;padding:14px 18px;border-right:1px solid var(--line);font-size:13.5px}
+.sold div:last-child{border-right:0}
+.sold img{width:48px;height:48px;object-fit:cover}
+.sold b{display:block}
+.sold small{color:var(--grey)}
+@media(max-width:1100px){.need,.sold{grid-template-columns:1fr 1fr}.need div:nth-child(2n),.sold div:nth-child(2n){border-right:0}}
+@media(max-width:900px){.bo{grid-template-columns:1fr}.side{display:flex;overflow-x:auto;padding:0}.side .who2{display:none}.side button{width:auto;flex:none;border-left:0;border-bottom:3px solid transparent;padding:13px 14px}.side button.on{border-bottom-color:var(--red)}.k4{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.main2{padding:20px 14px 40px}.need,.sold{grid-template-columns:1fr}.need div,.sold div{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:700px){.inv .c-tag,.inv .c-ch{display:none}.inv td,.inv th{padding:8px}}
+</style>
+<section class="boband"><div class="w">
+  <p class="kick" style="color:var(--red)">Your back office · demo</p>
+  <h2 class="boh">Here's what your counter will see</h2>
+  <p class="bop">Your own dashboard: everything in stock, what's sitting too long, what sold, and the one-photo way to add an item. Try clicking around.</p>
+  <div class="appwin"><div class="appbar"><i></i><i></i><i></i><span>Haney's back office</span></div>
+<div class="bo">
+  <aside class="side" id="side">
+    <div class="who2"><b>Haney's back office</b><small>Your system · demo</small></div>
+    <button class="on" data-go="bo-dash">Dashboard</button><button data-go="bo-add">Add an item</button><button data-go="bo-inv">Inventory <i id="sideN">13</i></button><button data-go="bo-need">Needs attention <i id="sideS">4</i></button><button data-go="bo-sold">Sold this week</button><button data-go="bo-rep">Reports</button>
+  </aside>
+  <div class="main2">
+    <div class="top2" id="bo-dash"><div><h2 class="d">Good morning, Haney's</h2><p id="bodate">Your store at a glance <span class="demo">Demo data</span></p></div><a class="btn" href="#counter" id="addbtn">+ Add an item</a></div>
+    <div class="k4"><div><b id="kIn">13</b><span>Items in stock</span></div><div><b id="kOn">13</b><span>Listed online</span></div><div><b>4</b><span>Sold this week</span></div><div class="warn"><b id="kSit">4</b><span>Sitting 30+ days</span></div></div>
+
+    <div class="pane" id="bo-need"><div class="pane-h"><h3>Needs attention</h3><span class="note" style="margin:0">Sitting the longest, with a suggested fix</span></div><div class="need" id="needl"></div></div>
+
+    <div class="pane" id="bo-inv"><div class="pane-h"><h3>Inventory</h3><div class="seg" id="seg"><button class="on" data-f="all">All</button><button data-f="sit">Sitting 30+ days</button><button data-f="new">New this week</button></div></div>
+      <div style="overflow-x:auto"><table class="inv"><thead><tr><th>Item</th><th class="c-tag">Tag · shelf</th><th class="num">Price</th><th>Days on shelf</th><th class="c-ch">Listed on</th><th>Status</th></tr></thead><tbody id="invb"></tbody></table></div></div>
+
+    <div class="pane" id="bo-add"><div class="pane-h"><h3>Add an item: one photo, everywhere</h3><span class="note" style="margin:0">Snap it at the counter like you do now</span></div>
+      <div class="add"><div class="steps">
+        <div class="step"><h4><span>1</span>Snap it</h4><div class="pic"><img src="img/chainsaw.jpg" alt="Echo chainsaw at the counter"><span>Counter phone · 2:14 PM</span></div><p class="note">The same photos you already take for Facebook.</p></div>
+        <div class="step"><h4><span>2</span>It writes the listing</h4>
+          <dl class="tk">
+            <div><dt>Title</dt><dd>Echo CS-4910 Gas Chainsaw<i>AI</i></dd></div>
+            <div><dt>Department</dt><dd>Tools &amp; outdoor<i>AI</i></dd></div>
+            <div><dt>Condition</dt><dd>Used · checked in store<i class="y">YOU</i></dd></div>
+            <div><dt>Price</dt><dd>$189.95, off your tag<i class="y">YOU</i></dd></div>
+            <div><dt>Tag · shelf</dt><dd>HP-1047 · B3 · label printed<i>AI</i></dd></div>
+            <div><dt>Write-up</dt><dd>Echo CS-4910 gas chainsaw from Haney's Pawn, D'Iberville MS. Checked in store. Ships or local pickup.<i>AI</i></dd></div>
+          </dl><p class="note">AI reads the photo and your tag. A person checks it before anything posts.</p></div>
+        <div class="step"><h4><span>3</span>Send it out</h4><ul class="chk" id="chk"></ul><button class="btn go" id="postall">Post everywhere</button><p class="note">When it sells anywhere, it comes down everywhere.</p></div>
+      </div></div></div>
+
+    <div class="pane" id="bo-sold"><div class="pane-h"><h3>Sold this week</h3><span class="note" style="margin:0">Sample sales to show the layout</span></div><div class="sold" id="soldl"></div></div>
+
+    <div class="pane" id="bo-rep"><div class="pane-h"><h3>Reports</h3><a class="btn line" href="#plan" style="min-height:40px;padding:10px 14px">See the monthly report</a></div><p class="note" style="padding:0 18px 16px">Views, sales by channel and what's sitting, sent to you once a month. A sample is on the "Your plan" page.</p></div>
+  </div>
+</div>
+</div>
+</div></section>
+</main>
+
+<style>
+.visit{border-top:1px solid var(--line)}
+.visit .grid2{display:grid;grid-template-columns:1.2fr 1fr}
+.visit img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.visit .tx{padding:40px 34px;max-width:620px}
+.visit h3{font:800 48px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 16px}
+.visit dl{margin:0 0 22px;border:1px solid var(--line)}
+.visit dl div{display:grid;grid-template-columns:90px 1fr;border-bottom:1px solid var(--line)}
+.visit dl div:last-child{border-bottom:0}
+.visit dt{padding:10px;font:700 11px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:var(--paper);border-right:1px solid var(--line)}
+.visit dd{margin:0;padding:10px}
+footer{background:#060f26;color:#aeb9cf;font-size:14px;padding:44px 0 26px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px;margin-bottom:28px}
+footer b{display:block;color:#fff;margin-bottom:10px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+footer a{display:block;text-decoration:none;margin-bottom:6px}footer a:hover{color:#fff}
+footer .bot{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+@media(max-width:860px){.visit .grid2{grid-template-columns:1fr}.visit .tx{padding:28px 20px}footer .cols{grid-template-columns:1fr 1fr}}
+</style>
+<section class="visit" id="visit"><div class="w"><div class="vcard">
+  <img src="img/cover.jpg" alt="Haney's Pawn Shop storefront on Central Ave">
+  <div class="vt"><p class="kick" style="color:var(--red)">Come see us</p><h3>10115 Central Ave, D'Iberville</h3><p class="vl">228-392-7057 · Mon–Fri 8:30–5:30 · Sat 8:30–2 · Sun closed</p><p class="vl">Jewelry repair · We buy gold, silver &amp; coins</p></div>
+  <a class="btn" href="#ad">Back to the deals</a>
+</div></div></section>
+<footer><div class="w">
+  <div class="cols">
+    <div><span class="flogo"><i>Pawn shop</i><em>HANEY'S</em></span>Clean, friendly pawn shop and discount retail store. 40+ years in D'Iberville.</div>
+    <div><b>Shop</b><a href="#coupons">This month's coupons</a><a href="#cases">Shop the store</a></div>
+    <div><b>Visit</b><a href="#visit">Directions and hours</a><span>228-392-7057</span></div>
+    <div><b>Stay in the loop</b><a href="#ad">Monthly deals email</a><a href="#ad">Text alerts</a></div>
+  </div>
+  <div class="bot"><span>© Haney's Pawn Shop · D'Iberville, MS</span><span>Preview by Coastal Mississippi Systems · <a href="https://cmsgulfcoast.com" style="display:inline;color:#fff">cmsgulfcoast.com</a></span></div>
+</div></footer>
+
+<style>
+.md{position:fixed;inset:0;background:rgba(6,15,38,.75);display:none;align-items:center;justify-content:center;z-index:60;padding:16px}
+.md.open{display:flex}
+.md .s{background:#fff;max-width:920px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1.1fr 1fr;position:relative}
+.md .im{background:#111;display:flex;align-items:center;justify-content:center}
+.md .im img{max-height:72vh;object-fit:contain}
+.md .tx{padding:30px 26px;display:flex;flex-direction:column;gap:12px}
+.md .k2{font:700 12px "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.md h4{margin:0;font:800 28px/1.1 "Plus Jakarta Sans",Archivo,sans-serif;letter-spacing:-.02em;padding-right:40px}
+.md .tag{align-self:flex-start;font-size:26px;padding:10px 14px}
+.md p{margin:0;color:var(--grey)}
+.md .x{position:absolute;right:0;top:0;width:48px;height:48px;border:0;background:var(--navy);color:#fff;font-size:24px;cursor:pointer;z-index:2}
+@media(max-width:760px){.md .s{grid-template-columns:1fr}}
+</style>
+<div class="md" id="md"><div class="s">
+  <button class="x" id="mx" aria-label="Close">×</button>
+  <div class="im"><img id="mi" alt=""></div>
+  <div class="tx"><span class="k2" id="mdp"></span><h4 id="mt"></h4><div id="mp"></div><p id="mdsc"></p>
+    <div class="row"><button class="btn" id="mbuy">Add to cart</button><button class="btn line" id="mhold">Hold at the counter</button></div>
+    <p style="font-size:13.5px">Ships nationwide or pick up at 10115 Central Ave, D'Iberville. Questions? 228-392-7057.</p></div>
+</div></div>
+
+<script>
+{
+const P=[
+{id:'ridgid',dy:3,sh:'A2',img:'ridgid',d:'Tools & outdoor',t:'Ridgid cordless set',s:'Drill, impact, grinder, multi-tool, battery',p:'249',x:'Ridgid cordless set with drill, impact driver, grinder, multi-tool and battery. Checked in store.',sku:'HP-1048',ch:['Store','FB','Mkt','eBay','Google']},
+{id:'bulova',dy:5,sh:'J1',img:'bulova',d:'Jewelry & watches',t:'Bulova chronograph',s:'Gold tone, link bracelet',p:'199',x:'Gold-tone Bulova chronograph on a link bracelet. Checked in store.',sku:'HP-1041',ch:['Store','FB','eBay','Google']},
+{id:'portal',dy:2,sh:'E4',img:'portal',d:'Electronics & gaming',t:'PlayStation Portal',s:'Sony remote player, in the box',p:'129.95',x:'PlayStation Portal in the box.',sku:'HP-1045',ch:['Store','FB','eBay','Google','Amazon']},
+{id:'echo',dy:12,sh:'B3',img:'chainsaw',d:'Tools & outdoor',t:'Echo CS-4910 chainsaw',s:'Gas, checked in store',p:'189.95',x:'Echo CS-4910 gas chainsaw. Checked in store.',sku:'HP-1047',ch:['Store','FB','Mkt','eBay','Google']},
+{id:'citizen',dy:9,sh:'J1',img:'citizen',d:'Jewelry & watches',t:'Citizen chronograph',s:'Stainless, link bracelet',p:'59.95',x:'Stainless Citizen chronograph with a link bracelet.',sku:'HP-1042',ch:['Store','FB','eBay','Google']},
+{id:'imac',dy:21,sh:'E2',img:'imac',d:'Electronics & gaming',t:'Apple iMac',s:'With keyboard & mouse, tested',p:'299',x:'Apple iMac desktop with Magic Keyboard and Magic Mouse. Tested in store.',sku:'HP-1046',ch:['Store','FB','eBay','Google']},
+{id:'bauer',dy:16,sh:'A3',img:'bauer',d:'Tools & outdoor',t:'Bauer ratchet set',s:'2 ratchets, multi-tool, battery & charger',p:'99.95',x:'Bauer cordless set: two ratchets and a multi-tool, with battery and charger.',sku:'HP-1049',ch:['Store','FB','Mkt','eBay']},
+{id:'gold',dy:27,sh:'J2',img:'goldrope',d:'Jewelry & watches',t:'Gold rope chain',s:'Karat and length confirmed in store',p:'399',x:'Gold rope chain from our jewelry cases.',sku:'HP-1043',ch:['Store','FB','Google']},
+{id:'silver',dy:34,sh:'J2',img:'silverrope',d:'Jewelry & watches',t:'Sterling rope chain',s:'Marked .925',p:'199',x:'Heavy sterling silver rope chain, marked .925.',sku:'HP-1044',ch:['Store','FB','eBay','Google']},
+{id:'guitar',dy:45,sh:'M1',img:'guitar',d:'Music & sporting',t:'Round-back acoustic guitar',s:'Natural wood top',p:'',x:'Round-back acoustic guitar with a natural wood top.',sku:'HP-1052',ch:['Store','FB','eBay']},
+{id:'reel',dy:19,sh:'S2',img:'reel',d:'Music & sporting',t:'Baitcasting reel',s:'Low-profile, spooled',p:'',x:'Low-profile baitcasting reel, spooled.',sku:'HP-1053',ch:['Store','FB','eBay']},
+{id:'mower',dy:38,sh:'Yard',img:'mower',d:'Tools & outdoor',t:'Troy-Bilt mower',s:'With bagger · pickup only',p:'',x:'Troy-Bilt mower with rear bag. Pickup only.',sku:'HP-1050',ch:['Store','FB','Mkt']},
+{id:'fan',dy:31,sh:'B1',img:'fan',d:'Tools & outdoor',t:'Commercial Electric fan',s:'High-velocity floor fan',p:'',x:'Commercial Electric drum-style floor fan.',sku:'HP-1051',ch:['Store','FB','Mkt']}
+];
+const TG={ridgid:'drill driver impact grinder tools cordless ridgid power tool dad',bauer:'ratchet tools cordless bauer mechanic dad',echo:'chainsaw saw yard outdoor echo gas dad',mower:'mower lawn yard outdoor troy-bilt',fan:'fan cooling shop garage',bulova:'watch watches bulova gold jewelry gift dad men',citizen:'watch watches citizen jewelry gift dad men stainless',gold:'chain necklace gold jewelry gift mom her',silver:'chain necklace silver sterling jewelry gift',portal:'playstation ps5 game gaming sony console gift kid',imac:'computer apple imac mac desktop',guitar:'guitar music acoustic gift',reel:'fishing reel baitcaster gift dad'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const price=x=>x.p?'$'+x.p:'Ask us';
+const tagH=x=>x.p?`<span class="tag">$${esc(x.p)}</span>`:`<span class="tag ask">Ask us</span>`;
+const card=(x,nw)=>`<div class="card" tabindex="0" data-open="${x.id}"><div class="im"><img src="img/${x.img}.jpg" alt="${esc(x.t)}" loading="lazy">${tagH(x)}${nw?'<span class="new">Just out</span>':''}</div><div class="bd"><span class="dp2">${esc(x.d)}</span><span class="t">${esc(x.t)}</span><span class="s">${esc(x.s)}</span><span class="qv">Quick view</span></div></div>`;
+/* month + store */
+const now=new Date();const mn=now.toLocaleString('en-US',{month:'long'});$('monthname').textContent=mn;$('emonth').textContent=mn+' deals';
+const end=new Date(now.getFullYear(),now.getMonth()+1,0);const endS=end.toLocaleString('en-US',{month:'short',day:'numeric'});
+$('ends').textContent='Coupons through '+endS;
+const CUT=['bulova','citizen','portal','imac','ridgid','bauer','fan','guitar','reel','mower'];
+const src=x=>{const k=x.id==='echo'?'chainsaw':x.id;return CUT.includes(x.id)?`img/c-${x.id}.png`:`img/${x.img}.jpg`};
+const isPhoto=x=>!CUT.includes(x.id);
+const gp=x=>{if(!x.p)return '<div class="gp ask">Ask us for price</div>';const [d,c]=x.p.split('.');return `<div class="gp"><sup>$</sup>${esc(d)}<sup>${c?esc(c.padEnd(2,'0')):'00'}</sup></div>`};
+const fulH=x=>x.id==='mower'?'<div class="ful"><b>Pickup today</b> · pickup only</div>':'<div class="ful"><b>Pickup today</b> · Ships to you</div>';
+const HEART='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
+const CP=['ridgid','bulova','portal'];
+const pc=(x,b)=>`<div class="pc" tabindex="0" data-open="${x.id}"><div class="im ${isPhoto(x)?'photo':''}"><img src="${src(x)}" alt="${esc(x.t)}" loading="lazy">${b?`<span class="bdg ${b==='Coupon'?'cp':''}">${b}</span>`:''}<button class="heart" type="button" aria-label="Save" data-heart>${HEART}</button></div><button class="addb" type="button" data-add>+ Add</button>${gp(x)}<span class="t">${esc(x.t)}, ${esc(x.s)}</span>${fulH(x)}</div>`;
+$('cplist').innerHTML=CP.map(id=>pc(P.find(y=>y.id===id),'Coupon')).join('');
+$('rail').innerHTML=P.slice(0,8).map(x=>pc(x,'Just out')).join('');
+const DEP=[['Jewelry & watches','c-bulova.png'],['Tools & outdoor','c-bauer.png'],['Electronics & gaming','c-imac.png'],['Music & sporting','c-guitar.png']];
+$('deps').innerHTML=DEP.map(d=>`<button class="dp3" type="button" data-cat="${esc(d[0])}"><span><img src="img/${d[1]}" alt=""></span>${esc(d[0])}</button>`).join('');
+let cur='All';const cats=['All',...DEP.map(d=>d[0])];
+function grid(){const list=P.filter(x=>x.id!=='fan'&&(cur==='All'||x.d===cur));$('flt').innerHTML=cats.map(c=>`<button type="button" class="${c===cur?'on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');$('grid').innerHTML=list.map(x=>pc(x,CP.includes(x.id)?'Coupon':'')).join('');$('cnt').textContent=list.length+' items'}
+grid();
+/* item page */
+const FEAT={bulova:[['Chronograph dial','Black face with three sub-dials for timing.'],['Gold-tone finish','Gold-tone case and link bracelet.'],['Checked in store','Looked over at our D\'Iberville counter before listing.']],
+citizen:[['Chronograph dial','Black face with sub-dials.'],['Stainless case and bracelet','Silver-tone link bracelet.'],['Checked in store','Looked over at our counter before listing.']],
+portal:[['Sony PlayStation Portal','A handheld remote player for PS5.'],['Plays from your PS5','Streams games from your PS5 over Wi-Fi.'],['In the box','Comes in its original box.']],
+imac:[['All-in-one Apple desktop','Screen and computer in one.'],['Keyboard and mouse included','Apple keyboard and mouse.'],['Tested in store','Powered on and checked at our counter.']],
+echo:[['Gas chainsaw','Echo CS-4910 model.'],['Yard-ready','For cutting firewood and clearing limbs.'],['Checked in store','Looked over before listing.']],
+ridgid:[['Five-piece cordless kit','Drill, impact driver, grinder, multi-tool and battery.'],['All in one bin','Everything shown comes together.'],['Tested in store','Checked at our counter.']],
+bauer:[['Two cordless ratchets','For tight spots under the hood.'],['Multi-tool included','Oscillating multi-tool in the set.'],['Battery and charger','Ready to use.']],
+gold:[['Gold rope chain','From our jewelry cases.'],['Karat and length','Confirmed at the counter.'],['Checked in store','Looked over before listing.']],
+silver:[['Sterling silver rope chain','Marked .925.'],['Heavy rope link','Classic twisted rope style.'],['Checked in store','Looked over before listing.']],
+guitar:[['Round-back acoustic','Bowl-back acoustic guitar.'],['Natural wood top','Wood top with a natural finish.'],['Checked in store','Looked over before listing.']],
+reel:[['Baitcasting reel','Low-profile design.'],['Spooled','Comes with line on it.'],['Checked in store','Looked over before listing.']],
+mower:[['Troy-Bilt push mower','With rear bagger.'],['Pickup only','Too big to ship. Pick it up in D\'Iberville.'],['Checked in store','Looked over before listing.']],
+fan:[['High-velocity floor fan','Commercial Electric drum style.'],['Shop or garage','Moves a lot of air.'],['Checked in store','Looked over before listing.']]};
+const BR={bulova:'Bulova',citizen:'Citizen',portal:'Sony',imac:'Apple',echo:'Echo',ridgid:'Ridgid',bauer:'Bauer',mower:'Troy-Bilt',fan:'Commercial Electric'};
+const PAIR={bulova:['gold','citizen'],citizen:['bulova','silver'],gold:['bulova','silver'],silver:['gold','citizen'],ridgid:['bauer','echo'],bauer:['ridgid','echo'],echo:['ridgid','mower'],mower:['echo','fan'],fan:['bauer','mower'],portal:['imac','guitar'],imac:['portal','guitar'],guitar:['reel','portal'],reel:['guitar','echo']};
+function showItem(id){const x=P.find(y=>y.id===id);if(!x)return false;
+$('pgal').className='gal'+(isPhoto(x)?' photo':'');$('pimg').src=src(x);$('pimg').alt=x.t;
+$('pbdg').innerHTML=(P.indexOf(x)<8?'<span>Just out</span>':'')+(CP.includes(x.id)?'<span class="f">Coupon</span>':'')+'<span class="f">Checked in store</span>';
+$('ptitle').textContent=`${x.t}, ${x.s}`;$('pprice').innerHTML=gp(x);$('pbarprice').innerHTML=gp(x);$('pful').innerHTML=fulH(x);
+$('pfeat').innerHTML=(FEAT[x.id]||[]).map(f=>`<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span></li>`).join('');
+$('pspec').innerHTML=[['Brand',BR[x.id]||'See in store'],['Condition','Used, checked in store'],['Department',x.d],['Tag #',x.sku],['Shelf',x.sh||'Ask at the counter']].map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
+$('ppairs').innerHTML=(PAIR[x.id]||[]).map(pid=>{const y=P.find(z=>z.id===pid);return `<button type="button" data-open="${y.id}"><span><img src="${src(y)}" alt=""></span>${esc(y.t)}</button>`}).join('');
+document.querySelectorAll('#v-item [data-add]').forEach(b=>{b.textContent='Add to cart';b.classList.remove('done')});
+document.querySelectorAll('#v-item [data-hold]').forEach(b=>b.textContent='Hold for pickup');
+return true}
+$('backbtn').onclick=()=>{history.length>1?history.back():location.hash='ad'};
+document.addEventListener('click',e=>{const h=e.target.closest('[data-heart]');if(h){e.stopPropagation();h.classList.toggle('on');return}const c=e.target.closest('[data-cat]');if(c){e.preventDefault();e.stopPropagation();cur=c.dataset.cat;if(location.hash.startsWith('#item-')||location.hash==='#plan'||location.hash==='#counter'){location.hash='ad'}grid();setTimeout(()=>$('all').scrollIntoView({behavior:'smooth'}),30);return}const a=e.target.closest('[data-add]');if(a){e.stopPropagation();addCart(a);a.classList.add('done');a.textContent=a.closest('#v-item')?'Added ✓':'✓ Added'}},true);
+/* modal + cart */
+let cartN=0;const md=$('md');
+function openM(id){location.hash='item-'+id;return;const x=P.find(y=>y.id===id);if(!x)return;$('mi').src='img/'+x.img+'.jpg';$('mi').alt=x.t;$('mdp').textContent=x.d+' · Tag '+x.sku;$('mt').textContent=x.t;$('mp').innerHTML=tagH(x);$('mdsc').textContent=x.x;$('mbuy').textContent='Add to cart';$('mhold').textContent='Hold at the counter';md.classList.add('open')}
+$('mx').onclick=()=>md.classList.remove('open');
+md.addEventListener('click',e=>{if(e.target===md)md.classList.remove('open')});
+function addCart(b){cartN++;$('cartn').textContent=cartN;b.textContent='Added ✓'}
+$('mbuy').onclick=e=>addCart(e.target);$('mhold').onclick=e=>e.target.textContent='Held for you ✓';
+document.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>addCart(b));
+document.querySelectorAll('[data-hold]').forEach(b=>b.onclick=()=>b.textContent='Held for you ✓');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openM(b.dataset.open)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){md.classList.remove('open');$('askpanel').hidden=true}const c=e.target.closest&&e.target.closest('.pc[data-open]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openM(c.dataset.open)}});
+/* AI assistant */
+const STOP=['got','any','the','for','under','you','have','still','there','what','tell','when','comes','let','know','with','and','your','are','show','looking','need','some','gift','something','something'];
+function find(q){const t=q.toLowerCase();const m=t.match(/under\s*\$?\s*(\d+)/);const max=m?+m[1]:Infinity;const words=t.replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>2&&!STOP.includes(w));let r=P.filter(x=>{const hay=(x.t+' '+x.s+' '+x.d+' '+(TG[x.id]||'')).toLowerCase();return words.some(w=>hay.includes(w.replace(/s$/,'')))});if(!r.length&&/gift/.test(t))r=P.slice();if(max<Infinity)r=r.filter(x=>x.p&&parseFloat(x.p)<=max);return r}
+function reply(q){const t=q.toLowerCase().trim();if(!t)return null;
+if(/pawn|loan|appraise|what.*(worth|pay)|sell you|buy my/.test(t))return{m:"For pawns, loans and selling to us, come see us at the counter. We look at every item in person. 10115 Central Ave, D'Iberville."};
+if(/open|hours|close|saturday|sunday/.test(t))return{m:"We're open Monday to Friday 8:30 to 5:30 and Saturday 8:30 to 2. Closed Sunday. We're at 10115 Central Ave in D'Iberville."};
+if(/tell me when|let me know|notify|text me|comes in/.test(t)){const w=q.trim().replace(/.*(when an?|when|about|for)\s+/i,'').replace(/comes? in.*$/i,'').trim()||'that';return{m:`Got it. I'll text you the moment a <b>${esc(w)}</b> comes in at Haney's, before it goes up on Facebook.`,form:1}}
+const r=find(t);
+if(/still|available|there/.test(t)&&r.length)return{m:`Yes, the <b>${esc(r[0].t)}</b> is still here${r[0].p?', $'+esc(r[0].p):''}. Want me to hold it for pickup?`,items:r.slice(0,1)};
+if(r.length){const g=/gift/.test(t);return{m:`${g?'Here are a few gift ideas from our shelves':"Here's what we have right now"}${/under/.test(t)?' in your budget':''}:`,items:r.slice(0,4)}}
+return{m:"I don't see that on the shelf today. Want me to text you when one comes in?",form:1}}
+function render(o){let h=`<p class="msg">${o.m}</p>`;if(o.items)h+=`<div class="mini">${o.items.map(x=>`<button type="button" data-open="${x.id}"><img src="${src(x)}" alt="" style="object-fit:${isPhoto(x)?'cover':'contain'};background:#fff"><span>${esc(x.t)}<em>${esc(price(x))}</em></span></button>`).join('')}</div>`;if(o.form)h+=`<form class="nf"><input placeholder="Your phone number" maxlength="40" aria-label="Phone number"><button class="btn dark" type="submit">Text me</button></form>`;return h}
+const SUG=['Gift for my dad under $100','Got any cordless drills?','Is the Bulova still there?','Tell me when a PS5 comes in'];
+function askBar(q){const o=reply(q);if(!o)return;$('askpanel').hidden=false;$('askout').innerHTML=render(o)}
+$('askform').addEventListener('submit',e=>{e.preventDefault();askBar($('askq').value)});
+$('askchips').innerHTML=SUG.map(s=>`<button type="button">${esc(s)}</button>`).join('');
+$('askchips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('askq').value=b.textContent;askBar(b.textContent)}});
+$('askx').onclick=()=>$('askpanel').hidden=true;
+if($('heroask'))$('heroask').onclick=()=>{$('askpanel').hidden=false;$('askout').innerHTML='<p class="msg">Hi! Ask me about anything on our shelves, or tap a question below.</p>';$('askq').focus()};
+const log=$('planlog');
+function chat(q){const o=reply(q);if(!o)return;log.insertAdjacentHTML('beforeend',`<div class="bub me">${esc(q)}</div><div class="bub ai">${render(o)}</div>`);log.scrollTop=log.scrollHeight}
+log.innerHTML='<div class="bub ai"><p class="msg">Hi! I\'m Haney\'s shop assistant. Ask me about anything on our shelves.</p></div>';
+(function(){const q='Got any cordless drills?';let done=false;function run(){if(done)return;done=true;
+ log.insertAdjacentHTML('beforeend',`<div class="bub me demo-in">${esc(q)}</div>`);
+ setTimeout(()=>{log.insertAdjacentHTML('beforeend','<div class="bub ai typing" id="ptyping"><i></i><i></i><i></i></div>');log.scrollTop=log.scrollHeight},500);
+ setTimeout(()=>{const t=$('ptyping');if(t)t.remove();const o=reply(q);log.insertAdjacentHTML('beforeend',`<div class="bub ai demo-in">${render(o)}</div>`);log.scrollTop=0},1900)}
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){run();io.disconnect()}},{threshold:.35});io.observe(log)}else run();
+ window.__planDemo=run})();
+$('planform').addEventListener('submit',e=>{e.preventDefault();const i=$('planq');chat(i.value);i.value=''});
+$('planchips').innerHTML=SUG.map(s=>`<button type="button">${esc(s)}</button>`).join('');
+$('planchips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)chat(b.textContent)});
+document.addEventListener('submit',e=>{const f=e.target.closest('.nf,.nf2');if(f){e.preventDefault();f.outerHTML='<p class="msg" style="margin:10px 0 0"><b>You\'re on the list.</b> (Demo: nothing is sent.)</p>'}});
+/* back office */
+const CH=[["Haney's online store",'Your own site','live','Live',1],['Facebook Page post','Your "Just out!" post, written for you','','Ready',1],['Facebook Marketplace','Local buyers','','Ready',1],['eBay','Buyers nationwide','','Ready',1],['Google Shopping','Shows up when people search','','Ready',1],['Amazon','Where used items are allowed','no','Not for this item',0]];
+$('chk').innerHTML=CH.map(c=>`<li><span class="bx ${c[4]?'on':''}">${c[4]?'✓':''}</span><span><b>${esc(c[0])}</b><small>${esc(c[1])}</small></span><em class="${c[2]}">${c[3]}</em></li>`).join('');
+$('postall').onclick=e=>{e.target.textContent='Posted to 5 places ✓';document.querySelectorAll('#chk em:not(.no)').forEach(m=>{m.textContent='Live';m.className='live'})};
+const N={Store:'Store',FB:'Facebook',Mkt:'Marketplace',eBay:'eBay',Google:'Google',Amazon:'Amazon'};
+$('bodate').firstChild.textContent=now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+' · your store at a glance ';
+const maxD=Math.max(...P.map(x=>x.dy));
+$('kIn').textContent=P.length;$('kOn').textContent=P.length;$('kSit').textContent=P.filter(x=>x.dy>=30).length;$('sideN').textContent=P.length;$('sideS').textContent=P.filter(x=>x.dy>=30).length;
+let ff='all';
+function inv(){const rows=P.filter(x=>ff==='all'||(ff==='sit'?x.dy>=30:x.dy<=7)).sort((a,b)=>b.dy-a.dy);$('invb').innerHTML=rows.map(x=>{const st=x.dy>=30?'<span class="st sit">Sitting</span>':'<span class="st live">Live online</span>';return `<tr><td><span class="it"><img src="img/${x.img}.jpg" alt="">${esc(x.t)}</span></td><td class="c-tag"><code>${x.sku} · ${esc(x.sh)}</code></td><td class="num">${esc(price(x))}</td><td><span class="days"><i class="${x.dy>=30?'hot':''}" style="width:${Math.round(x.dy/maxD*90)}px"></i><span>${x.dy} d</span></span></td><td class="c-ch"><span class="chs">${x.ch.map(c=>`<b>${N[c]}</b>`).join('')}</span></td><td>${st}</td></tr>`}).join('')}
+inv();
+$('seg').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;ff=b.dataset.f;$('seg').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));inv()});
+const FIX={guitar:['Drop price 10%','Boost on Facebook'],mower:['Spring push in March','Move to front'],silver:['Add to monthly coupon','Boost on Facebook'],fan:['Drop price 10%','Summer push']};
+$('needl').innerHTML=P.filter(x=>x.dy>=30).sort((a,b)=>b.dy-a.dy).slice(0,3).map(x=>`<div><img src="img/${x.img}.jpg" alt=""><span><b>${esc(x.t)}</b><small>${x.dy} days on the shelf</small></span><span class="acts">${(FIX[x.id]||['Drop price 10%','Boost on Facebook']).map(a=>`<button type="button">${esc(a)}</button>`).join('')}</span></div>`).join('');
+$('needl').addEventListener('click',e=>{const b=e.target.closest('.acts button');if(b){b.classList.add('done');b.textContent='✓ '+b.textContent.replace(/^✓ /,'')}});
+const SOLD=[['bauer','eBay','Shipped to Ohio'],['citizen','Store','Picked up'],['portal','Facebook','Picked up'],['echo','Google','Shipped to Texas']];
+$('soldl').innerHTML=SOLD.map(s=>{const x=P.find(y=>y.id===s[0]);return `<div><img src="img/${x.img}.jpg" alt=""><span><b>${esc(x.t)}</b><small>${esc(price(x))} · via ${s[1]} · ${s[2]}</small></span></div>`}).join('');
+$('side').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;$('side').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));{const t=$(b.dataset.go),m=t.closest('.main2');if(m&&m.scrollHeight>m.clientHeight){m.scrollTo({top:t.offsetTop-m.offsetTop-10,behavior:'smooth'})}else t.scrollIntoView({behavior:'smooth',block:'start'})}});
+$('addbtn').onclick=e=>{e.preventDefault();$('bo-add').scrollIntoView({behavior:'smooth'})};
+/* routing */
+function route(){const h=location.hash;let v=h==='#counter'?'counter':h==='#plan'?'plan':'ad';if(h.startsWith('#item-')&&showItem(h.slice(6)))v='item';['ad','plan','counter','item'].forEach(k=>$('v-'+k).hidden=k!==v);$('n-ad').classList.toggle('on',(v==='ad'||v==='item')&&h!=='#visit');$('n-plan').classList.toggle('on',v==='plan');$('n-counter').classList.toggle('on',v==='counter');$('n-visit').classList.toggle('on',h==='#visit');document.querySelector('.visit').hidden=v!=='ad';if(v!=='ad'||h==='#ad')window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+}
+</script>
+<style>
+/* Light pass: no black or near-black backgrounds; navy kept for the header only */
+.hero{background:linear-gradient(180deg,#F5F8FC 0%,#E4ECF5 100%);color:var(--ink)}
+.hero .kick,.pl-hero .kick,.offer .kick,.velvet .kick{color:var(--red)!important}
+.hero h1 em,.pl-hero h2 em,.of h3 em{color:var(--red)}
+.hero .rt p{color:var(--grey)}
+.cd div{background:#fff;border:1px solid var(--line)}.cd span{color:var(--grey)}
+.hero .btn.ghost,.who .btn.ghost{border-color:var(--navy);color:var(--navy)}
+.hero .btn.ghost:hover,.who .btn.ghost:hover{background:var(--navy);color:#fff}
+.sbox{background:linear-gradient(180deg,var(--blue),#163B7A);box-shadow:0 30px 60px rgba(20,40,80,.28)}
+.sbox::before{border-color:rgba(226,179,60,.8)}
+.sbox .in{background:radial-gradient(90% 120% at 50% 0%,#fff 0%,#f5f0e7 60%,#e9e1d3 100%);box-shadow:inset 0 26px 40px rgba(70,50,15,.32),inset 0 -10px 22px rgba(70,50,15,.16),inset 12px 0 24px rgba(70,50,15,.16),inset -12px 0 24px rgba(70,50,15,.16)}
+.sbox .ph{border:8px solid #fff;outline:1px solid rgba(160,130,60,.45);box-shadow:0 20px 30px rgba(40,30,10,.3)}
+.sbox .nm{color:var(--ink)}.sbox .foot{color:var(--grey)}
+.velvet{background:radial-gradient(70% 60% at 50% 0%,#fff 0%,#f7f2ea 50%,#ece4d6 100%);color:var(--ink)}
+.velvet .head p{color:var(--grey)}
+.velvet .piece{background:radial-gradient(70% 45% at 50% 38%,rgba(255,255,255,.9),transparent 70%)}
+.velvet .ph{border:6px solid #fff;outline:1px solid rgba(160,130,60,.45);box-shadow:0 18px 28px rgba(60,40,10,.25)}
+.peg .head{background:#fff;color:var(--ink)}.peg .head p{color:var(--grey)}.peg .head .kick{color:var(--red)!important}
+.news{background:#DCE7F0;color:var(--ink)}.news p,.news small{color:var(--grey)}.news input{border:1px solid #b9c2d0}
+.pl-hero{background:linear-gradient(180deg,#F5F8FC 0%,#E4ECF5 100%);color:var(--ink)}.pl-hero .lead{color:var(--grey)}
+.offer{background:#E4ECF5;color:var(--ink)}
+.of h3{color:var(--navy)}.of p{color:var(--grey)}.of li{color:var(--ink)}.of li::before{color:var(--red)}
+.price b{color:var(--navy)}.price span{color:var(--grey)}
+.excl{background:#fff;color:var(--ink);border-color:var(--gold)}.excl b{color:var(--red)}
+.who{background:#fff;border-color:var(--line)}.who p{color:var(--ink)!important}.who .em{color:var(--grey)}
+footer{background:var(--navy)}
+</style>
+<style>
+.d{font-family:"Plus Jakarta Sans",Archivo,sans-serif;font-weight:800;text-transform:none;letter-spacing:-.03em;line-height:1.03}
+.visit h3{font:800 clamp(30px,3.4vw,40px)/1.08 "Plus Jakarta Sans",Archivo,sans-serif;text-transform:none;letter-spacing:-.02em}
+.visit{background:#fff}
+.add{min-height:36px;padding:8px 14px;font-size:13.5px}
+</style>
+<style>
+header.hd{background:var(--blue)}
+.ask input{background:#fff;color:var(--ink);border:0}
+.ask input::placeholder{color:#6b7684}
+.ask svg{stroke:#6b7684}
+.ask button{background:var(--navy)}
+.nav a{color:#dfe8f7}
+.nav a.on{border-bottom-color:var(--gold)}
+.cart{border-color:rgba(255,255,255,.5)}
+.cart b{background:var(--gold);color:var(--ink)}
+.logo{border-color:#fff}
+</style>
+<style>
+@media(min-width:700px){
+#cplist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;overflow:visible;padding:0}
+#cplist>.pc{display:grid;grid-template-columns:46% minmax(0,1fr);column-gap:16px;row-gap:8px;align-content:center;border:1px solid var(--line);padding:14px;box-shadow:0 4px 14px rgba(16,24,40,.08)}
+#cplist .im{grid-column:1;grid-row:1/span 4}
+#cplist .gp{grid-column:2;order:1;align-self:end}
+#cplist .t{grid-column:2;order:2}
+#cplist .ful{grid-column:2;order:3}
+#cplist .addb{grid-column:2;order:4;margin-top:4px}
+}
+@media(min-width:700px) and (max-width:1000px){#cplist{grid-template-columns:1fr 1fr}}
+</style>
+<style>
+/* coupons + just out: each in its own square shadow box */
+#coupons,#justout,#all{background:#fff;border:1px solid #E3E7EE;box-shadow:0 10px 30px rgba(16,24,40,.16),0 2px 6px rgba(16,24,40,.08);padding:26px 26px 22px;margin-bottom:34px;border-radius:0}
+#coupons{border-top:5px solid var(--red)}
+#justout{border-top:5px solid var(--blue)}
+#all{border-top:5px solid var(--navy)}
+#cplist>.pc{box-shadow:none}
+@media(max-width:600px){#coupons,#justout,#all{padding:18px 14px 16px;margin-left:-6px;margin-right:-6px}}
+</style>
+<style>
+/* readable "Everything in your system" */
+.fx{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fx div{padding:22px 22px 24px;border:1px solid #DCE2EA;box-shadow:0 4px 14px rgba(16,24,40,.06)}
+.fx h4{font:800 20px/1.15 "Plus Jakarta Sans",sans-serif;text-transform:none;letter-spacing:-.01em;color:var(--navy);border-bottom:3px solid var(--red);padding-bottom:12px}
+.fx ul{gap:14px}
+.fx li b{font-size:17px;color:var(--ink);margin-bottom:2px}
+.fx li span{font-size:15.5px;line-height:1.5;color:#3d4654}
+.pl .sub{color:#3d4654}
+.aeo p{font-size:16.5px}
+.ful{font-size:13.5px}
+@media(max-width:1000px){.fx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fx{grid-template-columns:1fr}}
+</style>
+<style>.fx .aeo{margin:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;background:#E6EEFB;border:1px solid #C7D4EA;padding:24px;text-align:left}.fx .aeo b{font:800 22px/1.1 "Plus Jakarta Sans",sans-serif;color:var(--navy)}.fx .aeo p{color:#2b3546;line-height:1.5}</style>
+<style>
+/* AI showcase: its own band + square shadow box, phone mockup with the live chat */
+.aiband{background:linear-gradient(180deg,#EAF1FB 0%,#D9E6F7 100%);padding:70px 0;border-top:1px solid #CFDCEE;border-bottom:1px solid #CFDCEE}
+.aibox2{background:#fff;border-top:5px solid var(--blue);box-shadow:0 18px 50px rgba(16,40,90,.18),0 2px 6px rgba(16,24,40,.08);display:grid;grid-template-columns:400px minmax(0,1fr);gap:44px;padding:40px 44px;align-items:center}
+.phonewrap{display:flex;flex-direction:column;align-items:center;gap:12px}
+.phone{position:relative;width:340px;height:640px;background:#F4F6FA;border:12px solid #10141c;border-radius:42px;box-shadow:0 30px 60px rgba(16,24,40,.35);display:flex;flex-direction:column;overflow:hidden}
+.notch{position:absolute;left:50%;top:0;transform:translateX(-50%);width:120px;height:24px;background:#10141c;border-radius:0 0 16px 16px;z-index:2}
+.ph-hd{background:var(--blue);color:#fff;padding:34px 16px 14px;display:flex;gap:10px;align-items:center}
+.ph-av{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font:800 13px "Plus Jakarta Sans",sans-serif}
+.ph-hd b{display:block;font-size:16px}
+.ph-hd small{font-size:11.5px;color:#d7e3f7;display:flex;align-items:center;gap:6px}
+.ph-hd small i{width:7px;height:7px;border-radius:50%;background:#5BE08A;display:inline-block}
+.ph-log{flex:1;overflow:auto;padding:14px 12px;display:flex;flex-direction:column;gap:10px;height:auto}
+.ph-log .bub{max-width:90%;padding:9px 12px;font-size:14px;line-height:1.4;border-radius:16px}
+.ph-log .bub.me{background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.ph-log .bub.ai{background:#fff;border:1px solid #E1E6EE;border-bottom-left-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.ph-log .msg{font-size:14px;margin:0}
+.ph-log .mini{margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ph-log .mini img{aspect-ratio:1/1;object-fit:contain;background:#fff}
+.ph-log .mini span{font-size:12px;padding:6px 7px}
+.ph-log .nf{grid-template-columns:1fr;margin-top:8px}
+.ph-log .nf input{min-height:40px;font-size:14px;padding:8px 10px}
+.ph-log .nf .btn{min-height:40px;padding:8px}
+.chips2b{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 4px;scrollbar-width:none;background:#F4F6FA}
+.chips2b button{flex:none;font:600 12.5px "Plus Jakarta Sans",sans-serif;border:1.5px solid #C7D4EA;background:#fff;color:var(--blue);padding:7px 10px;cursor:pointer;border-radius:16px}
+.ph-in{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;padding:8px 10px 16px;background:#F4F6FA}
+.ph-in input{font:15px "Plus Jakarta Sans",sans-serif;border:1px solid #CCD4DF;border-radius:22px;padding:10px 14px;min-height:44px;width:100%;background:#fff}
+.ph-in button{border:0;border-radius:50%;background:var(--blue);color:#fff;font-size:16px;cursor:pointer}
+.tryit{margin:0;font:700 12.5px "Plus Jakarta Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.ai-tx h3{font:800 clamp(32px,3.6vw,46px)/1.05 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;margin:0 0 14px;text-transform:none;color:var(--navy)}
+.lead2{font-size:18px;color:#2b3546;line-height:1.55;margin:0 0 26px}
+.feat2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feat2 div{border:1px solid #DCE2EA;padding:18px;background:#FAFBFD}
+.feat2 .ic{display:grid;place-items:center;width:36px;height:36px;background:var(--red);color:#fff;font:800 17px "Plus Jakarta Sans",sans-serif;margin-bottom:10px}
+.feat2 b{display:block;font-size:17px;color:var(--ink);margin-bottom:4px}
+.feat2 p{margin:0;font-size:15px;color:#3d4654;line-height:1.5}
+@media(max-width:1060px){.aibox2{grid-template-columns:1fr;padding:30px 22px}.phonewrap{order:2}}
+@media(max-width:600px){.aiband{padding:40px 0}.feat2{grid-template-columns:1fr}.phone{width:300px;height:580px}.aibox2{margin:0 -6px}}
+</style>
+<style>
+/* back office shown as an app window inside a shadow box */
+.boband{background:linear-gradient(180deg,#EAF1FB 0%,#D9E6F7 100%);padding:50px 0 70px}
+.boh{font:800 clamp(30px,3.6vw,44px)/1.05 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--navy);margin:0 0 10px}
+.bop{font-size:17.5px;color:#2b3546;max-width:760px;margin:0 0 26px}
+.appwin{background:#fff;border-top:5px solid var(--blue);box-shadow:0 22px 60px rgba(16,40,90,.25),0 2px 6px rgba(16,24,40,.1);overflow:hidden}
+.appbar{display:flex;align-items:center;gap:7px;background:#E9EDF3;padding:10px 14px;border-bottom:1px solid #D5DCE6}
+.appbar i{width:11px;height:11px;border-radius:50%;background:#c5ccd6}
+.appbar i:nth-child(1){background:#F26B5E}.appbar i:nth-child(2){background:#F4BE4F}.appbar i:nth-child(3){background:#5CC171}
+.appbar span{margin-left:12px;background:#fff;border:1px solid #D5DCE6;padding:4px 14px;font-size:12.5px;color:var(--grey);flex:1;max-width:420px}
+.appwin .bo{min-height:0;max-height:860px}
+.appwin .main2{overflow:auto;max-height:860px}
+@media(max-width:900px){.appwin .bo{max-height:none}.appwin .main2{max-height:none}.boband{padding:30px 0 40px}}
+</style>
+<style>.side .who2 b,.pane-h h3,.k4 b,.step h4{font-family:"Plus Jakarta Sans",sans-serif;text-transform:none;letter-spacing:-.02em}.pane-h h3{font-size:20px;font-weight:800}.side .who2 b{font-size:18px;font-weight:800}.k4 b{font-size:34px;font-weight:800}.step h4{font-size:18px;font-weight:800}</style>
+<style>
+/* intro paragraphs: heavier, darker, a touch larger */
+.bop,.lead2,.pl-hero .lead,.pl .sub{font-family:"Plus Jakarta Sans",sans-serif;font-weight:500;color:#2A55A0;font-size:19px;line-height:1.55;letter-spacing:-.005em}
+</style>
+<style>.fx li span{font-family:"Plus Jakarta Sans",sans-serif;font-weight:500;color:#2A55A0;font-size:16px;line-height:1.5}</style>
+<style>.waive{margin:24px 0 0;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:18px;align-items:center;background:var(--red);color:#fff;padding:16px 20px;box-shadow:0 10px 24px rgba(209,31,47,.28)}
+.waive span{grid-row:1;font:700 13px "Plus Jakarta Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.waive b s{font-size:.55em;font-weight:600;opacity:.75;margin-right:6px}.waive b{grid-row:2;white-space:nowrap;font:800 40px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em}
+.waive small{grid-column:2;grid-row:1/3;font:500 15.5px/1.45 "Plus Jakarta Sans",sans-serif;color:#fff}
+@media(max-width:600px){.waive{grid-template-columns:1fr}.waive small{grid-column:1;grid-row:auto;margin-top:6px}}</style>
+<style>
+.news4{display:grid;grid-template-columns:auto 1.3fr 1fr;align-items:stretch;background:#fff;border:2px dashed var(--red);outline:6px solid #FDECEE;margin:8px 0 48px;box-shadow:0 14px 34px rgba(209,31,47,.18)}
+.news4 .tag{background:var(--red);color:#fff;padding:26px 24px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-width:170px}
+.news4 .pct{width:64px;height:64px;border:3px solid #fff;display:flex;align-items:center;justify-content:center;font:800 34px "Plus Jakarta Sans",sans-serif;margin-bottom:10px;background:#F7C948;color:var(--red);border-color:#F7C948}
+.news4 .tag b{font:800 22px/1.1 "Plus Jakarta Sans",sans-serif;text-transform:uppercase}
+.news4 .tag small{font:600 12.5px "Plus Jakarta Sans",sans-serif;opacity:.9;margin-top:4px}
+.news4 .bd{padding:24px 26px}
+.news4 .k{margin:0 0 6px;font:700 12px "Plus Jakarta Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.news4 h2{font:800 30px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;margin:0 0 12px;color:var(--navy,#0B1B3F)}
+.news4 h2 em{font-style:normal;color:var(--red)}
+.news4 ul{margin:0;padding:0;list-style:none}
+.news4 li{position:relative;padding-left:24px;margin:5px 0;font:500 15.5px/1.4 "Plus Jakarta Sans",sans-serif;color:#2A55A0}
+.news4 li:before{content:"✓";position:absolute;left:0;color:#1a8a3a;font-weight:800}
+.news4 .fm{padding:24px 26px;background:#FFF8E1;display:flex;flex-direction:column;justify-content:center}
+.news4 form{display:grid;gap:8px}
+.news4 input{font:16px "Plus Jakarta Sans",sans-serif;padding:12px 14px;border:1px solid #b9c2d0;min-height:48px;width:100%;background:#fff}
+.news4 .btn{background:var(--red);border-color:var(--red);color:#fff;min-height:50px;font-size:15px}
+.news4 small{display:block;margin-top:8px;color:var(--grey);font-size:12px}
+@media(max-width:900px){.news4{grid-template-columns:1fr}.news4 .tag{flex-direction:row;gap:14px;padding:16px 20px;text-align:left;justify-content:flex-start}.news4 .pct{margin:0;width:52px;height:52px;font-size:28px;flex:none}.news4 .tag small{display:none}}
+.visit{background:var(--paper,#F2F5F9)!important;border-top:0;padding:26px 0}
+.vcard{display:grid;grid-template-columns:200px 1fr auto;gap:22px;align-items:center;background:#fff;border:1px solid #E3E7EE;box-shadow:0 10px 30px rgba(16,24,40,.12);padding:14px 22px 14px 14px}
+.vcard img{width:200px;height:120px;object-fit:cover;display:block}
+.vcard .kick{margin:0 0 4px}
+.vcard h3{font:800 24px/1.15 "Plus Jakarta Sans",sans-serif;letter-spacing:-.01em;margin:0 0 6px;text-transform:none}
+.vcard .vl{margin:2px 0;font:500 14.5px "Plus Jakarta Sans",sans-serif;color:#2A55A0}
+@media(max-width:760px){.vcard{grid-template-columns:110px 1fr;padding:12px}.vcard img{width:110px;height:90px}.vcard h3{font-size:18px}.vcard .btn{grid-column:1/-1}}
+footer{background:var(--blue,#1E4FA3)!important;color:#DCE6F7;border-top:6px solid var(--red)}
+footer a{color:#DCE6F7}
+.flogo{display:inline-flex;flex-direction:column;background:#fff;padding:4px 10px 6px;margin-bottom:12px;border:2px solid #fff}
+.flogo i{font:800 9px "Plus Jakarta Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;background:var(--blue,#1E4FA3);color:#fff;padding:2px 6px;font-style:normal;text-align:center}
+.flogo em{font:800 26px/1 "Barlow Condensed",sans-serif;color:var(--red);font-style:normal;text-align:center;margin-top:2px}
+footer .cols>div:first-child{display:flex;flex-direction:column;align-items:flex-start}
+.adfree{margin:16px 0 0;display:flex;gap:16px;align-items:center;background:#FFF8E1;border:2px solid #F7C948;padding:14px 18px}
+.adfree b{font:800 34px/1 "Plus Jakarta Sans",sans-serif;color:#0B1B3F;white-space:nowrap}
+.adfree span{font:500 15px/1.45 "Plus Jakarta Sans",sans-serif;color:#2A55A0}
+.adfree strong{color:#0B1B3F}
+.vcard img{min-height:0!important;height:120px!important;width:200px!important}
+@media(max-width:760px){.vcard img{height:90px!important;width:110px!important}}
+.news4 .tag small{color:#fff;margin-top:4px}
+.adfree b{position:static!important;flex:none;display:block}
+</style>
+<style>
+:root{--hh:120px}
+.shopw{display:grid;grid-template-columns:214px minmax(0,1fr);gap:28px;align-items:start}
+.sside{position:sticky;top:calc(var(--hh) + 16px);margin-top:16px;z-index:5}
+.sb{background:#fff;border:1px solid #E3E7EE;box-shadow:0 10px 30px rgba(16,24,40,.12);padding:14px 10px}
+.sbh{margin:4px 10px 8px;font:800 12px "Plus Jakarta Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.sbh.sm{margin-top:16px;color:#6B7689}
+.sb a{display:flex;align-items:center;gap:10px;padding:9px 10px;font:600 14.5px/1.25 "Plus Jakarta Sans",sans-serif;color:#0B1B3F;text-decoration:none;border-left:3px solid transparent}
+.sb a:hover{background:#EEF3FB}
+.sb a.on{background:#EEF3FB;border-left-color:var(--blue,#1E4FA3);color:var(--blue,#1E4FA3)}
+.sb a.dep{padding-left:23px;font-weight:500;color:#2A55A0}
+.sb a.dep.on{border-left-color:var(--red);background:#FDECEE;color:var(--red)}
+.sb .ic{width:24px;height:24px;flex:none;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;background:#EEF3FB;color:var(--blue,#1E4FA3)}
+.sb .ic.r{background:var(--red);color:#fff}.sb .ic.b{background:var(--blue,#1E4FA3);color:#fff}.sb .ic.y{background:#F7C948;color:var(--red)}
+.sb a.hot{margin-top:14px;background:#FFF8E1;border-left-color:#F7C948}
+.sb a.top{margin-top:8px;font-size:13px;color:#6B7689;justify-content:center;border-top:1px solid #E3E7EE}
+#coupons,#justout,#depsec,#all,#deals,#visit{scroll-margin-top:calc(var(--hh) + 18px)}
+@media(min-width:1001px){.shopmain .gridw{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1000px){
+ .shopw{display:block}
+ .sside{position:sticky;top:var(--hh);margin:0 -20px;z-index:30}
+ .sb{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;box-shadow:0 6px 14px rgba(16,24,40,.12);border-width:0 0 1px;scrollbar-width:none}
+ .sb::-webkit-scrollbar{display:none}
+ .sbh,.sb a.dep,.sb a.top{display:none}
+ .sb a{flex:none;border:1px solid #E3E7EE;border-left-width:1px;padding:7px 10px;font-size:13.5px;margin:0;white-space:nowrap}
+ .sb a.on{border-color:var(--blue,#1E4FA3);border-left-width:1px}
+ .sb a.hot{margin:0}
+ .sb .ic{width:20px;height:20px;font-size:11px}
+ #coupons,#justout,#depsec,#all,#deals,#visit{scroll-margin-top:calc(var(--hh) + 64px)}
+}
+</style>
+<script>
+(function(){const hd=document.querySelector('header.hd');const setH=()=>document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px');setH();addEventListener('resize',setH);
+const links=[...document.querySelectorAll('.sb a[data-sec]')];const deps=[...document.querySelectorAll('.sb a.dep')];
+function mark(){let c=null;const y=hd.offsetHeight+(innerWidth<=1000?230:160);links.forEach(a=>{const el=document.getElementById(a.dataset.sec);if(el&&el.offsetParent!==null&&el.getBoundingClientRect().top<=y)c=a.dataset.sec});
+ links.forEach(a=>a.classList.toggle('on',a.dataset.sec===c));
+ deps.forEach(a=>a.classList.toggle('on',c==='all'&&typeof cur!=='undefined'&&a.dataset.cat===cur));
+ const on=document.querySelector('.sb a.on');if(on&&innerWidth<=1000){const sb=on.parentElement;const l=on.offsetLeft-12;if(l<sb.scrollLeft||l+on.offsetWidth>sb.scrollLeft+sb.clientWidth)sb.scrollTo({left:l,behavior:'smooth'})}}
+addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});addEventListener('hashchange',()=>setTimeout(mark,60));document.addEventListener('click',()=>setTimeout(mark,500));mark();})();
+</script>
+
+<style>
+.ph-log .typing{display:flex;gap:4px;padding:12px 14px}
+.ph-log .typing i{width:7px;height:7px;border-radius:50%;background:#9AA6B8;animation:tdot 1s infinite}
+.ph-log .typing i:nth-child(2){animation-delay:.15s}.ph-log .typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+.demo-in{animation:bin .35s ease-out}
+@keyframes bin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+</body>
+</html>
