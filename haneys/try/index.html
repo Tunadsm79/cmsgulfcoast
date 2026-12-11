@@ -19,7 +19,7 @@ html,body{height:100%}
 body{font-family:A,system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#0B1B3F,#1E4FA3);min-height:100%}
 button{font:inherit;border:0;cursor:pointer}
 .app{max-width:440px;margin:0 auto;background:var(--bg);height:100vh;height:100dvh;position:relative;display:flex;flex-direction:column;overflow:hidden}
-@media(min-width:700px){body{display:flex;align-items:center;justify-content:center;padding:30px}.app{height:860px;border-radius:44px;border:12px solid #111;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden}.side{display:block!important}}
+@media(min-width:900px) and (hover:hover){body{display:flex;align-items:center;justify-content:center;padding:30px}.app{margin:0;flex:0 0 440px;height:min(860px,calc(100vh - 60px));border-radius:44px;border:12px solid #111;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden}.side{display:block!important}}
 .side{display:none;color:#fff;max-width:340px;margin-right:56px}
 .side h1{font-weight:900;font-size:44px;line-height:1.02;letter-spacing:-.01em;margin-bottom:16px}.side h1 span{color:var(--gold)}
 .side p{color:#c9d4ea;font-size:17px;line-height:1.5;font-weight:600;margin-bottom:12px}
@@ -66,7 +66,7 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 .hint{font-size:12.5px;color:var(--mut);font-weight:600;margin-top:7px;line-height:1.4}
 .back{background:none;color:#fff;font-weight:700;font-size:14px}
 .post{margin:4px 12px 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.post div{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid var(--line);font-weight:700;font-size:15.5px}
+.post div{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:14px;border-bottom:1px solid var(--line);font-weight:700;font-size:15.5px}
 .post div:last-child{border-bottom:0}
 .post span{font-size:13px;font-weight:800;color:var(--mut)}.post span.ok{color:var(--ok)}
 .big{text-align:center;padding:26px 20px 6px}
@@ -77,6 +77,7 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 .card .btn{margin-top:14px}
 .fine{font-size:12px;color:var(--mut);text-align:center;padding:16px 20px 0;line-height:1.5;font-weight:600}
 .fine a{color:var(--blue)}
+@supports not (aspect-ratio:1){.tile{height:0;padding-top:100%}.ph{height:0;padding-top:75%;position:relative}.ph img{position:absolute;top:0;left:0}}
 </style>
 </head>
 <body>
