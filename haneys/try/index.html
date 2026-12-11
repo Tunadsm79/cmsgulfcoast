@@ -5,7 +5,7 @@
 <title>Haney's Pawn · Try it on your phone</title>
 <meta name="description" content="A sample of how Haney's Pawn could snap a batch of photos and have the listings written for them. Demo only, nothing posts.">
 <meta property="og:title" content="Haney's Pawn · Snap them all. The listings write themselves.">
-<meta property="og:description" content="A quick demo made for Haney's Pawn. Try it on your phone. Nothing posts anywhere.">
+<meta property="og:description" content="Take your photos like you always do. The listings write themselves and wait for your OK. A demo made for Haney's Pawn.">
 <meta property="og:image" content="https://cmsgulfcoast.com/haneys/og.jpg">
 <meta name="robots" content="noindex">
 <style>
@@ -83,7 +83,7 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 <body>
 <div class="side">
   <h1>Snap them all. <span>The listings write themselves.</span></h1>
-  <p>Made for Haney's Pawn. Open this page on your phone and tap through it like you would at the counter.</p>
+  <p>Take your photos like you always do. While you're still snapping, each one is already being turned into a listing, and they all wait for your OK.</p><p>Made for Haney's Pawn. Open it on your phone and tap through it like you would at the counter.</p>
   <p>It's a demo, so nothing gets posted anywhere.</p>
 </div>
 <div class="app">
@@ -92,8 +92,8 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 
   <!-- 1 pick -->
   <section class="scr on" id="s-pick">
-    <h2>1. Pick today's photos</h2>
-    <div class="n" id="pickn">12 selected, from your own "Just out" posts. Tap a photo to leave it out.</div>
+    <h2>1. Snap your photos</h2>
+    <div class="n" id="pickn">Take them like you always do. Each photo starts becoming a listing the second you take it.</div>
     <div class="grid" id="grid"></div>
     <label class="own">Or try it with a pile of your own photos
       <small>Pick as many as you want. They stay on your phone, nothing gets uploaded.</small>
@@ -104,17 +104,17 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 
   <!-- 2 writing -->
   <section class="scr" id="s-write">
-    <h2>2. Writing your listings</h2>
-    <div class="n" id="wn">Reading each photo and your price tags…</div>
+    <h2>2. The listings write themselves</h2>
+    <div class="n" id="wn">While you keep snapping, each photo becomes a listing: title, price off your tag, write-up.</div>
     <div class="bar"><u id="wbar"></u></div>
     <div id="wlist"></div>
-    <div class="dock"><button class="btn blue" id="chkbtn" disabled>Check them over</button></div>
+    <div class="dock"><button class="btn blue" id="chkbtn" disabled>See what's waiting on you</button></div>
   </section>
 
   <!-- 3 list -->
   <section class="scr" id="s-list">
-    <h2>3. Check them over</h2>
-    <div class="n" id="ln">Tap any item to fix a word or a price. Nothing goes out until you OK it.</div>
+    <h2>3. Waiting on your OK</h2>
+    <div class="n" id="ln">Nothing goes out until you approve it. Tap any item to fix a word or a price.</div>
     <div id="llist"></div>
     <div class="dock"><button class="btn" id="allbtn">Approve all and post</button></div>
   </section>
@@ -136,7 +136,7 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
     <div class="post" id="dpost"></div>
     <div class="card" id="dcard" style="display:none">
       <h3>That's the whole job.</h3>
-      <p>Snap them like you already do. The listings get written for you, you look them over, and they go out everywhere at once. When something sells in one place, it comes down from the rest.</p>
+      <p>Take your photos like you always do. While you're snapping, the listings write themselves and sit waiting for your OK. Approve them, and they go out everywhere at once. When something sells in one place, it comes down from the rest.</p>
       <p style="margin-top:10px">This was a sample, so nothing was posted. I'm Demian, local here on the Coast. If you want to see the real thing working on your own phone with your own stock, I'll come by.</p>
       <a class="btn" href="https://m.me/cmsgulfcoast" id="msgbtn">Message me on Facebook</a>
       <a class="btn line" href="mailto:demiansanmartin746@gmail.com?subject=Haney's%20Pawn%20demo">Email me instead</a>
@@ -184,7 +184,7 @@ function drawGrid(){var g=$('grid');g.innerHTML='';
     d.onclick=function(){sel[it.id]=!sel[it.id];drawGrid()};g.appendChild(d)});
   var n=ITEMS.filter(function(i){return sel[i.id]}).length;
   $('upbtn').textContent=n?'Upload all '+n:'Pick at least one';$('upbtn').disabled=!n;
-  $('pickn').textContent=n+' selected, from your own "Just out" posts. Tap a photo to leave it out.'}
+  $('pickn').textContent='Take them like you always do. Each photo starts becoming a listing the second you take it. These '+n+' are from your own "Just out" posts.'}
 drawGrid();
 $('upbtn').onclick=function(){own=false;work=ITEMS.filter(function(i){return sel[i.id]}).map(function(i){return Object.assign({},i,{ch:i.ch.map(function(c){return MAP[c]}),st:'wait'})});go('write')};
 $('ownin').onchange=function(e){var fs=[].slice.call(e.target.files||[]).slice(0,60);if(!fs.length)return;own=true;
@@ -195,23 +195,23 @@ $('ownin').onchange=function(e){var fs=[].slice.call(e.target.files||[]).slice(0
 var wt=null;
 function startWrite(){if(wt)return;var L=$('wlist');L.innerHTML='';
   work.forEach(function(it){it.st='wait';var r=document.createElement('div');r.className='row wr';r.id='w-'+it.id;
-    r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>Writing the listing<span class="dot">…</span></b><s>Reading the photo</s></div><span class="tag t-ai">AI</span>';L.appendChild(r)});
+    r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>Writing the listing<span class="dot">…</span></b><s>Started the second you took it</s></div><span class="tag t-ai">AI</span>';L.appendChild(r)});
   $('chkbtn').disabled=true;$('wbar').style.width='0';var k=0,tot=work.length,step=Math.max(180,Math.min(450,4200/tot));
-  $('wn').textContent=own?(tot+' of your photos loaded at once. Writing each one…'):'Reading each photo and your price tags…';
+  $('wn').textContent=own?(tot+' of your photos loaded at once. Writing each one…'):'While you keep snapping, each photo becomes a listing: title, price off your tag, write-up.';
   wt=setInterval(function(){var it=work[k];var r=$('w-'+it.id);it.st=it.p?'ready':'price';
-    r.className='row';r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>'+esc(it.t)+'</b><s>'+(it.p?'$'+it.p:'Needs your price')+' · '+esc(it.d)+'</s></div>'+(it.p?'<span class="tag t-ok">Ready</span>':'<span class="tag t-pr">Add price</span>');
-    k++;$('wbar').style.width=(k/tot*100)+'%';$('wn').textContent=k+' of '+tot+' written';
-    if(k>=tot){clearInterval(wt);wt=null;$('wn').textContent='All '+tot+' written. Now you check them.';$('chkbtn').disabled=false}},step)}
+    r.className='row';r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>'+esc(it.t)+'</b><s>'+(it.p?'$'+it.p:'Needs your price')+' · '+esc(it.d)+'</s></div>'+(it.p?'<span class="tag t-ok">Needs your OK</span>':'<span class="tag t-pr">Add price</span>');
+    k++;$('wbar').style.width=(k/tot*100)+'%';$('wn').textContent=k+' of '+tot+' written while you were snapping';
+    if(k>=tot){clearInterval(wt);wt=null;$('wn').textContent='All '+tot+' written and waiting on your OK.';$('chkbtn').disabled=false}},step)}
 $('chkbtn').onclick=function(){go('list')};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
 /* list */
 function drawList(){var L=$('llist');L.innerHTML='';var ap=0;
   work.forEach(function(it){if(it.st==='ok')ap++;var r=document.createElement('button');r.className='row';
-    var tg=it.st==='ok'?'<span class="tag t-ap">Approved</span>':(it.p?'<span class="tag t-ok">Ready</span>':'<span class="tag t-pr">Add price</span>');
+    var tg=it.st==='ok'?'<span class="tag t-ap">Approved</span>':(it.p?'<span class="tag t-ok">Needs your OK</span>':'<span class="tag t-pr">Add price</span>');
     r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>'+esc(it.t)+'</b><s>'+(it.p?'$'+esc(it.p):'Needs your price')+' · '+it.ch.length+' places</s></div>'+tg;
     r.onclick=function(){go('item-'+it.id)};L.appendChild(r)});
-  $('ln').textContent=ap?(ap+' of '+work.length+' approved. Tap any item to fix a word or a price.'):'Tap any item to fix a word or a price. Nothing goes out until you OK it.';
+  $('ln').textContent=ap?(ap+' of '+work.length+' approved. Tap any item to fix a word or a price.'):'Nothing goes out until you approve it. Tap any item to fix a word or a price.';
   $('allbtn').textContent=ap===work.length?'Post all '+work.length:'Approve all and post'}
 $('allbtn').onclick=function(){work.forEach(function(w){w.st='ok'});go('done')};
 
