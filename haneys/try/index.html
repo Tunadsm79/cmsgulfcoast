@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Haney's Pawn · Try it on your phone</title>
+<title>Haney's Pawn · Snap them all</title>
 <meta name="description" content="A sample of how Haney's Pawn could snap a batch of photos and have the listings written for them. Demo only, nothing posts.">
 <meta property="og:title" content="Haney's Pawn · Snap them all. The listings write themselves.">
 <meta property="og:description" content="Take your photos like you always do. The listings write themselves and wait for your OK. A demo made for Haney's Pawn.">
@@ -78,44 +78,78 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 .fine{font-size:12px;color:var(--mut);text-align:center;padding:16px 20px 0;line-height:1.5;font-weight:600}
 .fine a{color:var(--blue)}
 @supports not (aspect-ratio:1){.tile{height:0;padding-top:100%}.ph{height:0;padding-top:75%;position:relative}.ph img{position:absolute;top:0;left:0}}
+.cam{flex:1;display:none;flex-direction:column;background:#000;position:relative;overflow:hidden}
+.cam.on{display:flex}
+.vf{flex:1;position:relative;overflow:hidden;background:#111}
+.vf video,.vf img.samp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vf .br{position:absolute;inset:14%;pointer-events:none}
+.vf .br i{position:absolute;width:34px;height:34px;border:3px solid rgba(255,255,255,.85)}
+.vf .br i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}.vf .br i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}
+.vf .br i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}.vf .br i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.flash.go{animation:fl .35s ease-out}@keyframes fl{0%{opacity:.9}100%{opacity:0}}
+.stat{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:center;pointer-events:none}
+.stat span{background:rgba(11,27,63,.88);color:#fff;font-size:13.5px;font-weight:800;padding:8px 13px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.stat span u{text-decoration:none;color:var(--gold)}
+.tip{position:absolute;left:16px;right:16px;bottom:16px;text-align:center;color:#fff;font-size:14.5px;font-weight:700;text-shadow:0 1px 6px rgba(0,0,0,.8);pointer-events:none}
+.start{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:26px;text-align:center;background:linear-gradient(160deg,#0B1B3F,#1E4FA3);color:#fff}
+.start h3{font-size:26px;font-weight:900;line-height:1.1}.start h3 span{color:var(--gold)}
+.start p{color:#c9d4ea;font-size:15px;font-weight:600;line-height:1.45;max-width:320px}
+.start .btn{max-width:320px}.start .btn.line{margin-top:0}
+.start small{color:#c9d4ea;font-size:12.5px;font-weight:600;max-width:300px;line-height:1.4}
+.ctl{flex:none;display:flex;align-items:center;justify-content:space-between;padding:16px 22px calc(18px + env(safe-area-inset-bottom));background:#000}
+.thumb{width:56px;height:56px;border-radius:10px;background:#222 center/cover;border:2px solid #fff;position:relative;color:#fff}
+.thumb b{position:absolute;top:-8px;right:-8px;background:var(--red);font-size:12px;font-weight:800;min-width:22px;height:22px;border-radius:11px;display:grid;place-items:center;padding:0 5px}
+.thumb.pop{animation:pp .35s}@keyframes pp{50%{transform:scale(1.18)}}
+.shut{width:76px;height:76px;border-radius:50%;background:#fff;border:5px solid #000;box-shadow:0 0 0 4px #fff}
+.shut:active{transform:scale(.92)}.shut:disabled{opacity:.35}
+.donebtn{min-width:56px;height:44px;border-radius:22px;background:var(--gold);color:var(--navy);font-weight:900;font-size:15px;padding:0 14px}
+.donebtn:disabled{opacity:.35}
+.t-wr{background:#fff3d6;color:#9a6a00}
+.save{display:block;margin:10px 12px 0;text-align:center;font-weight:800;font-size:15px;color:var(--blue);background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px;text-decoration:none}
 </style>
 </head>
 <body>
 <div class="side">
   <h1>Snap them all. <span>The listings write themselves.</span></h1>
-  <p>Take your photos like you always do. While you're still snapping, each one is already being turned into a listing, and they all wait for your OK.</p><p>Made for Haney's Pawn. Open it on your phone and tap through it like you would at the counter.</p>
-  <p>It's a demo, so nothing gets posted anywhere.</p>
+  <p>Take your photos like you always do. While you're still snapping, each one is being processed into a listing, and they all wait for your OK.</p>
+  <p>Made for Haney's Pawn. Open it on your phone and try it at the counter. It's a demo, so nothing gets saved or posted.</p>
 </div>
 <div class="app">
   <div class="top"><span class="logo">HANEY'S</span><b>Counter phone</b></div>
-  <div class="demo">Demo made for Haney's Pawn · nothing here posts anywhere</div>
+  <div class="demo">Demo made for Haney's Pawn · nothing is saved or posted</div>
 
-  <!-- 1 pick -->
-  <section class="scr on" id="s-pick">
-    <h2>1. Snap your photos</h2>
-    <div class="n" id="pickn">Take them like you always do. Each photo starts becoming a listing the second you take it.</div>
-    <div class="grid" id="grid"></div>
-    <label class="own">Or try it with a pile of your own photos
-      <small>Pick as many as you want. They stay on your phone, nothing gets uploaded.</small>
-      <input type="file" accept="image/*" multiple id="ownin" hidden>
-    </label>
-    <div class="dock"><button class="btn" id="upbtn">Upload all 12</button></div>
+  <!-- 1 camera -->
+  <section class="cam on" id="s-cam">
+    <div class="vf" id="vf">
+      <video id="vid" playsinline muted autoplay></video>
+      <img class="samp" id="samp" alt="" style="display:none">
+      <div class="br"><i></i><i></i><i></i><i></i></div>
+      <div class="flash" id="flash"></div>
+      <div class="stat" id="stat" style="display:none"><span id="statt"></span></div>
+      <div class="tip" id="tip">Tap the shutter. Each photo starts its listing the second you take it.</div>
+      <div class="start" id="start">
+        <h3>Snap them all.<br><span>The listings write themselves.</span></h3>
+        <p>Point your camera at anything on the counter and start shooting. Every photo gets processed into a listing while you keep going.</p>
+        <button class="btn" id="camon">Turn on the camera</button>
+        <label class="btn line" id="nativebtn">Use my phone's camera instead<input type="file" accept="image/*" capture="environment" id="nativein" hidden></label>
+        <button class="btn line" id="sampbtn">Try it with Haney's own items</button>
+        <small id="startmsg">Your photos stay on your phone. Nothing is uploaded or saved.</small>
+      </div>
+    </div>
+    <div class="ctl">
+      <button class="thumb" id="thumb" aria-label="See your listings"><b id="tcount" style="display:none">0</b></button>
+      <button class="shut" id="shut" aria-label="Take photo" disabled></button>
+      <button class="donebtn" id="done" disabled>Done</button>
+    </div>
   </section>
 
-  <!-- 2 writing -->
-  <section class="scr" id="s-write">
-    <h2>2. The listings write themselves</h2>
-    <div class="n" id="wn">While you keep snapping, each photo becomes a listing: title, price off your tag, write-up.</div>
-    <div class="bar"><u id="wbar"></u></div>
-    <div id="wlist"></div>
-    <div class="dock"><button class="btn blue" id="chkbtn" disabled>See what's waiting on you</button></div>
-  </section>
-
-  <!-- 3 list -->
+  <!-- 2 list -->
   <section class="scr" id="s-list">
-    <h2>3. Waiting on your OK</h2>
+    <h2>Waiting on your OK</h2>
     <div class="n" id="ln">Nothing goes out until you approve it. Tap any item to fix a word or a price.</div>
     <div id="llist"></div>
+    <button class="save" id="more" style="margin-top:4px">+ Take more photos</button>
     <div class="dock"><button class="btn" id="allbtn">Approve all and post</button></div>
   </section>
 
@@ -127,22 +161,23 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
     <div class="f"><label>Department <em>AI</em></label><input id="id"></div>
     <div class="f"><label>Write-up <em>AI</em></label><textarea id="ix" rows="3"></textarea></div>
     <div class="f"><label>Goes out to</label><div class="chips" id="ich"></div><div class="hint" id="ihint"></div></div>
+    <a class="save" id="savebtn" download="haneys-photo.jpg">Save this photo to my phone</a>
     <div class="dock"><button class="btn blue" id="okbtn">Looks good, approve</button></div>
   </section>
 
   <!-- done -->
   <section class="scr" id="s-done">
-    <div class="big"><b id="dcount">12</b><p id="dline">items out, everywhere, in one go</p></div>
+    <div class="big"><b id="dcount">0</b><p id="dline">items going out, everywhere, in one go</p></div>
     <div class="post" id="dpost"></div>
     <div class="card" id="dcard" style="display:none">
       <h3>That's the whole job.</h3>
-      <p>Take your photos like you always do. While you're snapping, the listings write themselves and sit waiting for your OK. Approve them, and they go out everywhere at once. When something sells in one place, it comes down from the rest.</p>
-      <p style="margin-top:10px">This was a sample, so nothing was posted. I'm Demian, local here on the Coast. If you want to see the real thing working on your own phone with your own stock, I'll come by.</p>
-      <a class="btn" href="https://m.me/cmsgulfcoast" id="msgbtn">Message me on Facebook</a>
+      <p>Take your photos like you always do. While you're snapping, the listings write themselves and sit waiting for your OK. Approve them, and they go out to your website, Facebook, eBay and Google Shopping at once, and Amazon for the items they allow. When something sells in one place, it comes down from the rest.</p>
+      <p style="margin-top:10px">This was a demo, so nothing was saved or posted. I'm Demian, local here on the Coast. If you want to see the real thing working on your own stock, I'll come by.</p>
+      <a class="btn" href="https://m.me/cmsgulfcoast">Message me on Facebook</a>
       <a class="btn line" href="mailto:demiansanmartin746@gmail.com?subject=Haney's%20Pawn%20demo">Email me instead</a>
       <a class="btn line" href="../">See the full store preview</a>
     </div>
-    <div class="fine">Sample screens made for Haney's Pawn by Coastal Mississippi Systems · <a href="https://cmsgulfcoast.com">cmsgulfcoast.com</a><br><a href="#" id="again">Run it again</a></div>
+    <div class="fine">Demo made for Haney's Pawn by Coastal Mississippi Systems · <a href="https://cmsgulfcoast.com">cmsgulfcoast.com</a><br><a href="#" id="again">Start over</a></div>
   </section>
 </div>
 
@@ -150,77 +185,89 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 var CH=['Website','Facebook','Marketplace','eBay','Google Shopping','Amazon'];
 var MAP={Store:'Website',FB:'Facebook',Mkt:'Marketplace',eBay:'eBay',Google:'Google Shopping',Amazon:'Amazon'};
 var ITEMS=[
-{id:'echo',img:'chainsaw',d:'Tools & outdoor',t:'Echo CS-4910 chainsaw',p:'189.95',x:'Echo CS-4910 gas chainsaw. Checked in store. Ships or local pickup from Haney\'s Pawn, D\'Iberville MS.',ch:['Store','FB','Mkt','eBay','Google']},
-{id:'ridgid',img:'ridgid',d:'Tools & outdoor',t:'Ridgid cordless set',p:'249',x:'Ridgid cordless set with drill, impact driver, grinder, multi-tool and battery. Checked in store.',ch:['Store','FB','Mkt','eBay','Google']},
-{id:'bulova',img:'bulova',d:'Jewelry & watches',t:'Bulova chronograph',p:'199',x:'Gold-tone Bulova chronograph on a link bracelet. Checked in store.',ch:['Store','FB','eBay','Google']},
-{id:'portal',img:'portal',d:'Electronics & gaming',t:'PlayStation Portal',p:'129.95',x:'PlayStation Portal in the box.',ch:['Store','FB','eBay','Google','Amazon']},
-{id:'citizen',img:'citizen',d:'Jewelry & watches',t:'Citizen chronograph',p:'59.95',x:'Stainless Citizen chronograph with a link bracelet.',ch:['Store','FB','eBay','Google']},
-{id:'imac',img:'imac',d:'Electronics & gaming',t:'Apple iMac',p:'299',x:'Apple iMac desktop with keyboard and mouse. Tested in store.',ch:['Store','FB','eBay','Google']},
-{id:'bauer',img:'bauer',d:'Tools & outdoor',t:'Bauer ratchet set',p:'99.95',x:'Bauer cordless set: two ratchets and a multi-tool, with battery and charger.',ch:['Store','FB','Mkt','eBay']},
-{id:'gold',img:'goldrope',d:'Jewelry & watches',t:'Gold rope chain',p:'399',x:'Gold rope chain from our jewelry cases. Karat and length confirmed in store.',ch:['Store','FB','Google']},
-{id:'guitar',img:'guitar',d:'Music & sporting',t:'Round-back acoustic guitar',p:'',x:'Round-back acoustic guitar with a natural wood top.',ch:['Store','FB','eBay']},
-{id:'reel',img:'reel',d:'Music & sporting',t:'Baitcasting reel',p:'',x:'Low-profile baitcasting reel, spooled.',ch:['Store','FB','eBay']},
-{id:'mower',img:'mower',d:'Tools & outdoor',t:'Troy-Bilt mower',p:'',x:'Troy-Bilt mower with rear bag. Pickup only.',ch:['Store','FB','Mkt']},
-{id:'fan',img:'fan',d:'Tools & outdoor',t:'Commercial Electric fan',p:'',x:'Commercial Electric drum-style floor fan.',ch:['Store','FB','Mkt']}
+{img:'chainsaw',d:'Tools & outdoor',t:'Echo CS-4910 chainsaw',p:'189.95',x:'Echo CS-4910 gas chainsaw. Checked in store. Ships or local pickup from Haney\'s Pawn, D\'Iberville MS.',ch:['Store','FB','Mkt','eBay','Google']},
+{img:'ridgid',d:'Tools & outdoor',t:'Ridgid cordless set',p:'249',x:'Ridgid cordless set with drill, impact driver, grinder, multi-tool and battery. Checked in store.',ch:['Store','FB','Mkt','eBay','Google']},
+{img:'bulova',d:'Jewelry & watches',t:'Bulova chronograph',p:'199',x:'Gold-tone Bulova chronograph on a link bracelet. Checked in store.',ch:['Store','FB','eBay','Google']},
+{img:'portal',d:'Electronics & gaming',t:'PlayStation Portal',p:'129.95',x:'PlayStation Portal in the box.',ch:['Store','FB','eBay','Google','Amazon']},
+{img:'citizen',d:'Jewelry & watches',t:'Citizen chronograph',p:'59.95',x:'Stainless Citizen chronograph with a link bracelet.',ch:['Store','FB','eBay','Google']},
+{img:'imac',d:'Electronics & gaming',t:'Apple iMac',p:'299',x:'Apple iMac desktop with keyboard and mouse. Tested in store.',ch:['Store','FB','eBay','Google']},
+{img:'bauer',d:'Tools & outdoor',t:'Bauer ratchet set',p:'99.95',x:'Bauer cordless set: two ratchets and a multi-tool, with battery and charger.',ch:['Store','FB','Mkt','eBay']},
+{img:'goldrope',d:'Jewelry & watches',t:'Gold rope chain',p:'399',x:'Gold rope chain from our jewelry cases. Karat and length confirmed in store.',ch:['Store','FB','Google']},
+{img:'guitar',d:'Music & sporting',t:'Round-back acoustic guitar',p:'',x:'Round-back acoustic guitar with a natural wood top.',ch:['Store','FB','eBay']},
+{img:'reel',d:'Music & sporting',t:'Baitcasting reel',p:'',x:'Low-profile baitcasting reel, spooled.',ch:['Store','FB','eBay']},
+{img:'mower',d:'Tools & outdoor',t:'Troy-Bilt mower',p:'',x:'Troy-Bilt mower with rear bag. Pickup only.',ch:['Store','FB','Mkt']},
+{img:'fan',d:'Tools & outdoor',t:'Commercial Electric fan',p:'',x:'Commercial Electric drum-style floor fan.',ch:['Store','FB','Mkt']}
 ];
-var work=[],cur=null,own=false;
+var work=[],cur=null,mode=null,stream=null,sIdx=0,seq=0;
 function $(i){return document.getElementById(i)}
-function src(it){return it.url||('../img/'+it.img+'.jpg')}
-function show(s){document.querySelectorAll('.scr').forEach(function(e){e.classList.toggle('on',e.id==='s-'+s)});var a=document.querySelector('.scr.on');if(a)a.scrollTop=0}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function show(s){document.querySelectorAll('.scr,.cam').forEach(function(e){e.classList.toggle('on',e.id==='s-'+s)});var a=document.querySelector('.scr.on');if(a)a.scrollTop=0}
 function go(h){if(location.hash!=='#'+h)location.hash=h;else route()}
-function route(){var h=location.hash.slice(1)||'pick';
-  if(h.indexOf('item-')===0){var it=work.filter(function(w){return w.id===h.slice(5)})[0];if(!it){go('pick');return}openItem(it);show('item');return}
-  if((h==='write'||h==='list'||h==='done')&&!work.length){go('pick');return}
-  if(h==='write')startWrite();
+function route(){var h=location.hash.slice(1)||'cam';
+  if(h.indexOf('item-')===0){var it=work.filter(function(w){return w.id===h.slice(5)})[0];if(!it){go('cam');return}stopCam();openItem(it);show('item');return}
+  if((h==='list'||h==='done')&&!work.length){go('cam');return}
+  if(h==='cam'){show('cam');if(mode==='live'&&!stream)startCam();return}
+  stopCam();
   if(h==='list')drawList();
   if(h==='done')startDone();
   show(h)}
 addEventListener('hashchange',route);
 
-/* pick */
-var sel={};ITEMS.forEach(function(i){sel[i.id]=true});
-function drawGrid(){var g=$('grid');g.innerHTML='';
-  ITEMS.forEach(function(it){var d=document.createElement('button');d.className='tile'+(sel[it.id]?'':' off');d.style.backgroundImage='url('+src(it)+')';d.setAttribute('aria-label',it.t);
-    d.onclick=function(){sel[it.id]=!sel[it.id];drawGrid()};g.appendChild(d)});
-  var n=ITEMS.filter(function(i){return sel[i.id]}).length;
-  $('upbtn').textContent=n?'Upload all '+n:'Pick at least one';$('upbtn').disabled=!n;
-  $('pickn').textContent='Take them like you always do. Each photo starts becoming a listing the second you take it. These '+n+' are from your own "Just out" posts.'}
-drawGrid();
-$('upbtn').onclick=function(){own=false;work=ITEMS.filter(function(i){return sel[i.id]}).map(function(i){return Object.assign({},i,{ch:i.ch.map(function(c){return MAP[c]}),st:'wait'})});go('write')};
-$('ownin').onchange=function(e){var fs=[].slice.call(e.target.files||[]).slice(0,60);if(!fs.length)return;own=true;
-  work=fs.map(function(f,k){return{id:'own'+k,url:URL.createObjectURL(f),d:'Picked by the system',t:'Your item '+(k+1),p:'',x:'On the real system, this write-up comes from reading your photo and your tag. In this demo you can type your own.',ch:['Website','Facebook','eBay','Google Shopping'],st:'wait'}});
-  go('write')};
-
-/* write */
-var wt=null;
-function startWrite(){if(wt)return;var L=$('wlist');L.innerHTML='';
-  work.forEach(function(it){it.st='wait';var r=document.createElement('div');r.className='row wr';r.id='w-'+it.id;
-    r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>Writing the listing<span class="dot">…</span></b><s>Started the second you took it</s></div><span class="tag t-ai">AI</span>';L.appendChild(r)});
-  $('chkbtn').disabled=true;$('wbar').style.width='0';var k=0,tot=work.length,step=Math.max(180,Math.min(450,4200/tot));
-  $('wn').textContent=own?(tot+' of your photos loaded at once. Writing each one…'):'While you keep snapping, each photo becomes a listing: title, price off your tag, write-up.';
-  wt=setInterval(function(){var it=work[k];var r=$('w-'+it.id);it.st=it.p?'ready':'price';
-    r.className='row';r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>'+esc(it.t)+'</b><s>'+(it.p?'$'+it.p:'Needs your price')+' · '+esc(it.d)+'</s></div>'+(it.p?'<span class="tag t-ok">Needs your OK</span>':'<span class="tag t-pr">Add price</span>');
-    k++;$('wbar').style.width=(k/tot*100)+'%';$('wn').textContent=k+' of '+tot+' written while you were snapping';
-    if(k>=tot){clearInterval(wt);wt=null;$('wn').textContent='All '+tot+' written and waiting on your OK.';$('chkbtn').disabled=false}},step)}
-$('chkbtn').onclick=function(){go('list')};
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+/* camera */
+function setMsg(m){$('startmsg').textContent=m}
+function ready(){$('start').style.display='none';$('shut').disabled=false;$('stat').style.display='flex';updStat()}
+function startCam(){
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){setMsg("This browser won't open the camera inside the page. Use your phone's camera button above, or try it with Haney's items.");return}
+  setMsg('Opening the camera…');
+  navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}},audio:false}).then(function(s){
+    stream=s;var v=$('vid');v.srcObject=s;v.style.display='block';$('samp').style.display='none';var p=v.play();if(p&&p.catch)p.catch(function(){});mode='live';ready()
+  }).catch(function(){$('start').style.display='flex';setMsg("The camera didn't open here (Facebook's built-in browser sometimes blocks it). Use your phone's camera button above, or try it with Haney's items.")})}
+function stopCam(){if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null}}
+$('camon').onclick=startCam;
+$('sampbtn').onclick=function(){mode='samp';stopCam();$('vid').style.display='none';var im=$('samp');im.style.display='block';sIdx=0;im.src='../img/'+ITEMS[0].img+'.jpg';ready();$('tip').textContent='Pretend these are on your counter. Tap the shutter for each one.'};
+$('nativein').onchange=function(e){var f=e.target.files&&e.target.files[0];if(!f)return;mode=mode||'native';addShot(URL.createObjectURL(f),null);e.target.value='';$('start').style.display='none';$('stat').style.display='flex';
+  $('vid').style.display='none';var im=$('samp');im.style.display='block';im.src=work[work.length-1].url;$('tip').textContent="Got it. Tap the shutter to take the next one.";$('shut').disabled=false;updStat()};
+$('shut').onclick=function(){
+  var fl=$('flash');fl.classList.remove('go');void fl.offsetWidth;fl.classList.add('go');
+  if(mode==='live'){var v=$('vid');if(!v.videoWidth)return;var c=document.createElement('canvas'),sc=Math.min(1,1280/Math.max(v.videoWidth,v.videoHeight));
+    c.width=Math.round(v.videoWidth*sc);c.height=Math.round(v.videoHeight*sc);c.getContext('2d').drawImage(v,0,0,c.width,c.height);
+    c.toBlob(function(b){addShot(URL.createObjectURL(b),null)},'image/jpeg',.85);return}
+  if(mode==='samp'){if(sIdx>=ITEMS.length)return;var it=ITEMS[sIdx];addShot('../img/'+it.img+'.jpg',it);sIdx++;
+    if(sIdx<ITEMS.length){$('samp').src='../img/'+ITEMS[sIdx].img+'.jpg'}else{$('shut').disabled=true;$('tip').textContent="Counter's clear. Tap Done to see your listings."}return}
+  $('nativein').click()};
+function addShot(url,base){seq++;var k=seq;
+  var it=base?{id:'s'+k,url:url,d:base.d,t:base.t,p:base.p,x:base.x,ch:base.ch.map(function(c){return MAP[c]}),st:'wr'}
+    :{id:'p'+k,url:url,own:true,d:'',t:'',p:'',x:'',ch:['Website','Facebook','eBay','Google Shopping'],st:'wr'};
+  work.push(it);var th=$('thumb');th.style.backgroundImage='url('+url+')';th.classList.remove('pop');void th.offsetWidth;th.classList.add('pop');
+  $('tcount').style.display='grid';$('tcount').textContent=work.length;$('done').disabled=false;$('done').textContent='Done ('+work.length+')';
+  setTimeout(function(){if(it.st==='wr'){it.st='rd';if(it.own){it.t='Item '+k+', title from photo';it.d='Picked from the photo';it.x='On the real system, this write-up is written from your photo and your tag. Type here to try it.'}updStat();if(document.getElementById('s-list').classList.contains('on'))drawList()}},1600+Math.random()*1800);
+  updStat()}
+function updStat(){var w=work.filter(function(x){return x.st==='wr'}).length,r=work.filter(function(x){return x.st==='rd'}).length;
+  $('statt').innerHTML=work.length?((w?'<u>'+w+' processing for listing</u>':'')+(w&&r?' · ':'')+(r?r+' waiting on your OK':'')):'Ready when you are'}
+$('thumb').onclick=function(){if(work.length)go('list')};
+$('done').onclick=function(){go('list')};
 
 /* list */
 function drawList(){var L=$('llist');L.innerHTML='';var ap=0;
   work.forEach(function(it){if(it.st==='ok')ap++;var r=document.createElement('button');r.className='row';
-    var tg=it.st==='ok'?'<span class="tag t-ap">Approved</span>':(it.p?'<span class="tag t-ok">Needs your OK</span>':'<span class="tag t-pr">Add price</span>');
-    r.innerHTML='<i style="background-image:url('+src(it)+')"></i><div><b>'+esc(it.t)+'</b><s>'+(it.p?'$'+esc(it.p):'Needs your price')+' · '+it.ch.length+' places</s></div>'+tg;
-    r.onclick=function(){go('item-'+it.id)};L.appendChild(r)});
-  $('ln').textContent=ap?(ap+' of '+work.length+' approved. Tap any item to fix a word or a price.'):'Nothing goes out until you approve it. Tap any item to fix a word or a price.';
-  $('allbtn').textContent=ap===work.length?'Post all '+work.length:'Approve all and post'}
+    var tg=it.st==='wr'?'<span class="tag t-wr">Processing…</span>':it.st==='ok'?'<span class="tag t-ap">Approved</span>':(it.p?'<span class="tag t-ok">Needs your OK</span>':'<span class="tag t-pr">Add price</span>');
+    var ti=it.st==='wr'?'Processing for listing<span class="dot">…</span>':esc(it.t);
+    var sub=it.st==='wr'?'Started the second you took it':((it.p?'$'+esc(it.p):'Needs your price')+' · '+it.ch.length+' places');
+    r.innerHTML='<i style="background-image:url('+it.url+')"></i><div><b>'+ti+'</b><s>'+sub+'</s></div>'+tg;
+    r.onclick=function(){if(it.st!=='wr')go('item-'+it.id)};L.appendChild(r)});
+  var wr=work.filter(function(x){return x.st==='wr'}).length;
+  $('ln').textContent=wr?(wr+' still processing. Nothing goes out until you approve it.'):(ap?(ap+' of '+work.length+' approved. Tap any item to fix a word or a price.'):'Nothing goes out until you approve it. Tap any item to fix a word or a price.');
+  $('allbtn').disabled=!!wr;$('allbtn').textContent=wr?'Still processing…':(ap===work.length?'Post all '+work.length:'Approve all and post')}
 $('allbtn').onclick=function(){work.forEach(function(w){w.st='ok'});go('done')};
+$('more').onclick=function(){go('cam')};
 
 /* item */
-function openItem(it){cur=it;$('iimg').src=src(it);$('it').value=it.t;$('ip').value=it.p?('$'+it.p):'';$('ip').className=it.p?'':'need';$('id').value=it.d;$('ix').value=it.x;
-  var c=$('ich');c.innerHTML='';CH.forEach(function(n){var b=document.createElement('button');var no=n==='Amazon'&&it.ch.indexOf('Amazon')<0&&!it.amz;
+function openItem(it){cur=it;$('iimg').src=it.url;$('it').value=it.t;$('ip').value=it.p?('$'+it.p):'';$('ip').className=it.p?'':'need';$('id').value=it.d;$('ix').value=it.x;
+  $('savebtn').href=it.url;$('savebtn').setAttribute('download','haneys-'+it.id+'.jpg');
+  var c=$('ich');c.innerHTML='';CH.forEach(function(n){var b=document.createElement('button');var no=n==='Amazon'&&!it.own&&it.ch.indexOf('Amazon')<0;
     b.className='chip'+(it.ch.indexOf(n)>=0?' on':'')+(no?' no':'');b.textContent=n;
     b.onclick=function(){if(no)return;var i=it.ch.indexOf(n);if(i>=0)it.ch.splice(i,1);else it.ch.push(n);openItem(it)};c.appendChild(b)});
-  $('ihint').textContent=it.ch.indexOf('Amazon')>=0?'Amazon takes this one. It goes there too.':'Amazon only takes certain items, so it skips this one. Tap a place to turn it on or off.'}
+  $('ihint').textContent=it.ch.indexOf('Amazon')>=0?'Amazon takes this one, so it goes there too.':'Amazon only takes certain items. Tap a place to turn it on or off.'}
 $('it').oninput=function(){cur.t=this.value};$('id').oninput=function(){cur.d=this.value};$('ix').oninput=function(){cur.x=this.value};
 $('ip').oninput=function(){cur.p=this.value.replace(/[^0-9.]/g,'');this.className=cur.p?'':'need'};
 $('okbtn').onclick=function(){cur.st='ok';go('list')};
@@ -230,8 +277,8 @@ var dt=null;
 function startDone(){if(dt)return;var n=work.length;$('dcount').textContent=n;$('dline').textContent=(n===1?'item':'items')+' going out, everywhere, in one go';$('dcard').style.display='none';
   var P=$('dpost');P.innerHTML='';var places=CH.filter(function(c){return work.some(function(w){return w.ch.indexOf(c)>=0})});
   places.forEach(function(c){var cnt=work.filter(function(w){return w.ch.indexOf(c)>=0}).length;var d=document.createElement('div');d.innerHTML=c+' <span>'+cnt+' listing'+(cnt>1?'s':'')+'…</span>';P.appendChild(d)});
-  var k=0,sp=P.querySelectorAll('span');dt=setInterval(function(){if(k<sp.length){sp[k].className='ok';sp[k].textContent='✓ '+sp[k].textContent.replace('…','')+' (sample)';k++}else{clearInterval(dt);dt=null;$('dline').textContent=(n===1?'item':'items')+' out, everywhere, in one go';$('dcard').style.display='block'}},550)}
-$('again').onclick=function(e){e.preventDefault();work=[];ITEMS.forEach(function(i){sel[i.id]=true});drawGrid();go('pick')};
+  var k=0,sp=P.querySelectorAll('span');dt=setInterval(function(){if(k<sp.length){sp[k].className='ok';sp[k].textContent='✓ '+sp[k].textContent.replace('…','')+' (demo)';k++}else{clearInterval(dt);dt=null;$('dline').textContent=(n===1?'item':'items')+' out, everywhere, in one go';$('dcard').style.display='block'}},550)}
+$('again').onclick=function(e){e.preventDefault();location.href=location.pathname+location.search};
 route();
 </script>
 <script>window.CSMS_PAGE="Haney's phone demo";
@@ -276,7 +323,7 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
   addEventListener('scroll',sc,{passive:true});sc();
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=(e.target.innerText||'').replace(/\s+/g,' ').trim().slice(0,60);if(t&&seen.indexOf(t)<0)seen.push(t)}})},{threshold:0.6});
     document.querySelectorAll('h2').forEach(function(h){io.observe(h)})}
-  function nm(h){h=(h||'').replace('#','');if(!h)return'1 Pick photos';if(h.indexOf('item-')===0){return'Opened item: '+h.slice(5)}
+  function nm(h){h=(h||'').replace('#','');if(!h)return'1 Camera';if(h.indexOf('item-')===0){return'Opened item: '+h.slice(5)}
     return({pick:'1 Pick photos',write:'2 Writing listings',list:'3 Check them over',done:'4 Posted (end, contact card)'})[h]||('#'+h)}
   function vw(){setTimeout(function(){var n=nm(location.hash);if(views[views.length-1]!==n)views.push(n)},400)}
   addEventListener('hashchange',vw);vw();
@@ -290,7 +337,7 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
     f.append('message',kind==='leave'?'Someone just left (or switched away from) the '+c.page+'.':'Someone is still on the '+c.page+' right now. This is a live check-in, sent while they read.');
     f.append('time_on_page',dur);
     f.append('scrolled',maxS+'% of the page (furthest point)');
-    f.append('screens_viewed',views.join(' > ')||'1 Pick photos');
+    f.append('screens_viewed',views.join(' > ')||'1 Camera');
     f.append('sections_seen',seen.length?seen.join(' | '):'none past the top');
     f.append('clicked',clicks.length?clicks.join(' | '):'nothing');
     try{navigator.sendBeacon('https://api.web3forms.com/submit',f)}catch(e){}}
@@ -299,4 +346,5 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
   var ck={};setInterval(function(){var c=window.__csms;if(!c||!c.sent||done)return;if(!c.t1)c.t1=Date.now();var e=(Date.now()-c.t1)/1000;if(e>=15&&!ck.a){ck.a=1;report('15')}if(e>=120&&!ck.b){ck.b=1;report('120')}},1000);
 }catch(e){}})();
 </script>
+
 </body></html>
