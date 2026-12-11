@@ -274,7 +274,10 @@ $('more').onclick=function(){go('cam')};
 /* item */
 var COMPS={chainsaw:[172,195,210],ridgid:[225,260,240],bulova:[185,215,170],portal:[135,149,125],citizen:[55,68,62],imac:[280,325,260],bauer:[90,105,85],goldrope:[380,420,365],guitar:[95,140,120],reel:[38,60,45],mower:[120,175,150],fan:[40,65,55]};
 function drawComps(it){var b=$('comps');b.className='f cp';
-  if(it.own||!it.img){b.innerHTML='<h4>Sold comps <em>Real system</em></h4><div class="sk" style="width:90%"></div><div class="sk" style="width:75%"></div><div class="sk" style="width:82%"></div><div class="ex">On the real system, once the item is identified, recent sold prices for that exact item show up here with a suggested price. You still set the final price.</div>';return}
+  if(it.own||!it.img){var base=[48,65,56],sh=(parseInt(String(it.id).replace(/\D/g,''),10)||1)%5,c=base.map(function(v){return v+sh*7}),s=c.slice().sort(function(x,y){return x-y}),mid=s[1];
+    b.innerHTML='<h4>Sold comps <em>Example numbers</em></h4>'+c.map(function(v,i){return '<div class="r"><span>'+['eBay sold · 6 days ago','eBay sold · 2 weeks ago','Facebook sold · 3 weeks ago'][i]+'</span><b>$'+v+'</b></div>'}).join('')+
+    '<div class="sg"><div>Suggested<b>$'+mid+'</b></div><button id="usecomp">Use $'+mid+'</button></div><div class="ex">Example numbers for this demo. On the real system these are recent sold prices for the exact item in your photo. You always set the final price.</div>';
+    $('usecomp').onclick=function(){it.p=String(mid);$('ip').value='$'+mid;$('ip').className=''};return}
   var c=COMPS[it.img]||[],s=c.slice().sort(function(x,y){return x-y}),mid=s[1],days=['4 days ago','11 days ago','3 weeks ago'],where=['eBay sold','eBay sold','Facebook sold'];
   b.innerHTML='<h4>Sold comps <em>Example numbers</em></h4>'+c.map(function(v,i){return '<div class="r"><span>'+where[i]+' · '+days[i]+'</span><b>$'+v+'</b></div>'}).join('')+
    '<div class="sg"><div>Suggested<b>$'+mid+'</b></div><button id="usecomp">Use $'+mid+'</button></div><div class="ex">Example numbers for this demo. The real system pulls recent sold prices for the exact item. You always set the final price.</div>';
