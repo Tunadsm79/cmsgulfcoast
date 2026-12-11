@@ -107,6 +107,15 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 .donebtn:disabled{opacity:.35}
 .t-wr{background:#fff3d6;color:#9a6a00}
 .save{display:block;margin:10px 12px 0;text-align:center;font-weight:800;font-size:15px;color:var(--blue);background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px;text-decoration:none}
+.cp h4{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.cp h4 em{font-style:normal;font-size:10.5px;padding:2px 7px;border-radius:10px;background:#fff3d6;color:#9a6a00;letter-spacing:.04em}
+.cp .r{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600;padding:6px 0;border-bottom:1px solid var(--line)}.cp .r b{font-weight:800}
+.cp .r span{color:var(--mut)}
+.cp .sg{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:10px}
+.cp .sg div{font-size:14px;font-weight:700;color:var(--mut)}.cp .sg div b{display:block;font-size:22px;font-weight:900;color:var(--ink)}
+.cp .sg button{background:var(--blue);color:#fff;font-weight:800;font-size:14.5px;padding:11px 14px;border-radius:10px}
+.cp .ex{font-size:12px;color:var(--mut);font-weight:600;margin-top:8px;line-height:1.4}
+.cp .sk{height:14px;background:var(--line);border-radius:6px;margin:9px 0}
 </style>
 </head>
 <body>
@@ -158,6 +167,7 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
     <div class="ph"><img id="iimg" alt=""></div>
     <div class="f"><label>Title <em>AI</em></label><input id="it"></div>
     <div class="f"><label>Price <em class="y">You</em></label><input id="ip" inputmode="decimal" placeholder="Add your price"></div>
+    <div class="f" id="comps"></div>
     <div class="f"><label>Department <em>AI</em></label><input id="id"></div>
     <div class="f"><label>Write-up <em>AI</em></label><textarea id="ix" rows="3"></textarea></div>
     <div class="f"><label>Goes out to</label><div class="chips" id="ich"></div><div class="hint" id="ihint"></div></div>
@@ -236,7 +246,7 @@ $('shut').onclick=function(){
     if(sIdx<ITEMS.length){$('samp').src='../img/'+ITEMS[sIdx].img+'.jpg'}else{$('shut').disabled=true;$('tip').textContent="Counter's clear. Tap Done to see your listings."}return}
   $('nativein').click()};
 function addShot(url,base){seq++;var k=seq;
-  var it=base?{id:'s'+k,url:url,d:base.d,t:base.t,p:base.p,x:base.x,ch:base.ch.map(function(c){return MAP[c]}),st:'wr'}
+  var it=base?{id:'s'+k,img:base.img,url:url,d:base.d,t:base.t,p:base.p,x:base.x,ch:base.ch.map(function(c){return MAP[c]}),st:'wr'}
     :{id:'p'+k,url:url,own:true,d:'',t:'',p:'',x:'',ch:['Website','Facebook','eBay','Google Shopping'],st:'wr'};
   work.push(it);var th=$('thumb');th.style.backgroundImage='url('+url+')';th.classList.remove('pop');void th.offsetWidth;th.classList.add('pop');
   $('tcount').style.display='grid';$('tcount').textContent=work.length;$('done').disabled=false;$('done').textContent='Done ('+work.length+')';
@@ -262,7 +272,15 @@ $('allbtn').onclick=function(){work.forEach(function(w){w.st='ok'});go('done')};
 $('more').onclick=function(){go('cam')};
 
 /* item */
-function openItem(it){cur=it;$('iimg').src=it.url;$('it').value=it.t;$('ip').value=it.p?('$'+it.p):'';$('ip').className=it.p?'':'need';$('id').value=it.d;$('ix').value=it.x;
+var COMPS={chainsaw:[172,195,210],ridgid:[225,260,240],bulova:[185,215,170],portal:[135,149,125],citizen:[55,68,62],imac:[280,325,260],bauer:[90,105,85],goldrope:[380,420,365],guitar:[95,140,120],reel:[38,60,45],mower:[120,175,150],fan:[40,65,55]};
+function drawComps(it){var b=$('comps');b.className='f cp';
+  if(it.own||!it.img){b.innerHTML='<h4>Sold comps <em>Real system</em></h4><div class="sk" style="width:90%"></div><div class="sk" style="width:75%"></div><div class="sk" style="width:82%"></div><div class="ex">On the real system, once the item is identified, recent sold prices for that exact item show up here with a suggested price. You still set the final price.</div>';return}
+  var c=COMPS[it.img]||[],s=c.slice().sort(function(x,y){return x-y}),mid=s[1],days=['4 days ago','11 days ago','3 weeks ago'],where=['eBay sold','eBay sold','Facebook sold'];
+  b.innerHTML='<h4>Sold comps <em>Example numbers</em></h4>'+c.map(function(v,i){return '<div class="r"><span>'+where[i]+' · '+days[i]+'</span><b>$'+v+'</b></div>'}).join('')+
+   '<div class="sg"><div>Suggested<b>$'+mid+'</b></div><button id="usecomp">Use $'+mid+'</button></div><div class="ex">Example numbers for this demo. The real system pulls recent sold prices for the exact item. You always set the final price.</div>';
+  $('usecomp').onclick=function(){it.p=String(mid);$('ip').value='$'+mid;$('ip').className=''}}
+
+function openItem(it){cur=it;drawComps(it);$('iimg').src=it.url;$('it').value=it.t;$('ip').value=it.p?('$'+it.p):'';$('ip').className=it.p?'':'need';$('id').value=it.d;$('ix').value=it.x;
   $('savebtn').href=it.url;$('savebtn').setAttribute('download','haneys-'+it.id+'.jpg');
   var c=$('ich');c.innerHTML='';CH.forEach(function(n){var b=document.createElement('button');var no=n==='Amazon'&&!it.own&&it.ch.indexOf('Amazon')<0;
     b.className='chip'+(it.ch.indexOf(n)>=0?' on':'')+(no?' no':'');b.textContent=n;
