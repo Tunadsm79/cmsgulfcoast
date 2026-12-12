@@ -701,6 +701,46 @@ nav.top .wrap{height:72px}
 .fbadge .lim{font-style:normal;margin-left:4px;padding:5px 9px;border-radius:999px;background:#0B2230;color:#F8D493;font-size:12px;letter-spacing:.1em}
 .fcband{margin-bottom:18px}
 @media(prefers-reduced-motion:reduce){.fbadge::after,.fcband::after{animation:none;opacity:0}}
+
+/* tour, darker and bigger */
+.tour.dark{background:radial-gradient(60% 50% at 80% 10%,rgba(47,138,126,.35),transparent 70%),radial-gradient(50% 50% at 10% 90%,rgba(244,184,96,.12),transparent 70%),linear-gradient(170deg,#0E3340,#0B2230 55%,#071820);color:#EAF6F3}
+.tour.dark h2{color:#fff;font-size:clamp(34px,4.4vw,58px);line-height:1.04}
+.tour.dark .sub{color:#C6DADD}
+.tpills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.tpills span{padding:8px 14px;border-radius:999px;border:1px solid rgba(158,219,208,.35);color:#DDEFEB;font:700 14px Figtree,sans-serif;background:rgba(255,255,255,.04)}
+.tpills .hot{background:linear-gradient(135deg,#FBE2AE,#E9A44A);color:#241503;border-color:transparent}
+.tour.dark .tourbox{grid-template-columns:minmax(0,.72fr) minmax(0,1.6fr)}
+@media(max-width:900px){.tour.dark .tourbox{grid-template-columns:minmax(0,1fr)}}
+.tour.dark .tsteps button:hover{background:rgba(255,255,255,.05)}
+.tour.dark .tsteps button.on{background:rgba(255,255,255,.08);border-color:rgba(158,219,208,.35);box-shadow:none}
+.tour.dark .tsteps b{color:#fff}
+.tour.dark .tsteps span{color:#B9CFD3}
+.tour.dark .tsteps em{color:#6F8F98}
+.tour.dark .tsteps .on em{color:var(--amber)}
+.tour.dark .tsteps li:nth-child(5) b::after{content:"We do this";margin-left:8px;font:800 10.5px/1 Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#241503;background:#F4B860;padding:4px 7px;border-radius:999px;vertical-align:3px}
+.tour.dark .win{color:var(--ink);border-color:rgba(158,219,208,.25);box-shadow:0 50px 100px -40px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.04)}
+.tour.dark .demo-note{color:#8FA8AF}
+.tour.dark .panes{min-height:520px}
+@media(max-width:600px){.tour.dark .panes{min-height:0}}
+.devrow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;justify-content:center}
+@media(max-width:600px){.devrow{grid-template-columns:1fr;justify-items:center}}
+.iphone{position:relative;width:250px;aspect-ratio:390/780;border-radius:38px;padding:10px;background:linear-gradient(160deg,#2B3A42,#0B1418);box-shadow:0 0 0 2px #4A5A62 inset,0 30px 60px -20px rgba(11,34,48,.7)}
+.iphone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:30px;display:block}
+.iphone .notch{display:none;position:absolute;top:18px;left:50%;transform:translateX(-50%);width:76px;height:20px;border-radius:12px;background:#0B1418;z-index:2}
+@media(max-width:600px){.iphone{width:210px}}
+.mkt{display:grid;gap:12px}
+.mhead b{display:block;font:800 clamp(20px,2vw,26px)/1.2 Sora,Figtree,sans-serif;letter-spacing:-.02em}
+.mhead span{color:#4A626C;font-size:15px}
+.mkt img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.mkt .shot2{max-height:190px;object-fit:cover;object-position:top}
+.fullshot{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.human{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;margin-top:clamp(26px,3vw,40px);padding:20px 24px;border-radius:20px;background:linear-gradient(135deg,rgba(244,184,96,.16),rgba(244,184,96,.05));border:1px solid rgba(244,184,96,.4)}
+@media(max-width:760px){.human{grid-template-columns:auto minmax(0,1fr)}.hstat{grid-column:1/-1}}
+.hav{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#FBE2AE,#E9A44A);color:#241503;font:800 24px Sora,sans-serif}
+.htxt b{display:block;color:#fff;font:800 clamp(18px,1.7vw,22px)/1.3 Sora,Figtree,sans-serif;margin-bottom:4px}
+.htxt span{color:#DDEFEB;font-size:16px;line-height:1.5}
+.hstat{display:inline-flex;align-items:center;gap:8px;font:700 14px Figtree,sans-serif;color:#CFEFE8;white-space:nowrap}
+.hstat .dot{width:9px;height:9px;border-radius:50%;background:#3BD49A;box-shadow:0 0 0 4px rgba(59,212,154,.2)}
 </style>
 </head>
 <body>
@@ -776,30 +816,32 @@ nav.top .wrap{height:72px}
   </div>
 </div></section>
 
-<section id="tour" class="tour"><div class="wrap">
+<section id="tour" class="tour dark"><div class="wrap">
   <div class="tourhead">
-    <span class="kicker">Division one &middot; E&#8209;commerce</span>
+    <span class="kicker lt">Division one &middot; E&#8209;commerce</span>
     <h2>From a photo on your phone to a sale. One system.</h2>
-    <p class="sub">We build and run online stores for Gulf Coast businesses that sell physical inventory. Here is exactly how it works.</p>
+    <p class="sub">We build your store, list your inventory, and then we go get you buyers. You snap photos and say OK. We do the rest.</p>
+    <div class="tpills"><span>Your store</span><span>Your listings</span><span class="hot">Your marketing</span><span>Your reports</span></div>
   </div>
   <div class="tourbox">
     <ol class="tsteps" role="tablist">
-      <li><button role="tab" data-s="0" class="on"><em>01</em><b>Snap it</b><span>Walk the floor and take photos. That's your part.</span><i class="bar"><s></s></i></button></li>
-      <li><button role="tab" data-s="1"><em>02</em><b>We write it</b><span>The item is identified, described and priced from real sales.</span><i class="bar"><s></s></i></button></li>
-      <li><button role="tab" data-s="2"><em>03</em><b>You approve</b><span>One click. Nothing posts without your OK.</span><i class="bar"><s></s></i></button></li>
+      <li><button role="tab" data-s="0" class="on"><em>01</em><b>Snap it</b><span>Walk the floor and tap once for each item. That's your whole job.</span><i class="bar"><s></s></i></button></li>
+      <li><button role="tab" data-s="1"><em>02</em><b>We write it</b><span>Identified, described and priced from real sales.</span><i class="bar"><s></s></i></button></li>
+      <li><button role="tab" data-s="2"><em>03</em><b>You approve</b><span>One tap. Nothing posts without your OK.</span><i class="bar"><s></s></i></button></li>
       <li><button role="tab" data-s="3"><em>04</em><b>It sells everywhere</b><span>Your store, Facebook, Instagram, Google and eBay at once.</span><i class="bar"><s></s></i></button></li>
-      <li><button role="tab" data-s="4"><em>05</em><b>Track and report</b><span>A back office for every item, and a report every month.</span><i class="bar"><s></s></i></button></li>
+      <li><button role="tab" data-s="4"><em>05</em><b>We market it</b><span>Ads, posts and emails that bring buyers in. That's on us.</span><i class="bar"><s></s></i></button></li>
+      <li><button role="tab" data-s="5"><em>06</em><b>You see it all</b><span>A back office for every item, and reports that show what's working.</span><i class="bar"><s></s></i></button></li>
     </ol>
     <div class="screen" aria-live="polite">
-      <div class="win"><div class="wbar"><i></i><i></i><i></i><span>yourstore.com &middot; back office</span></div>
+      <div class="win"><div class="wbar"><i></i><i></i><i></i><span>yourstore.com &middot; your system</span></div>
       <div class="panes">
 
         <div class="pane on" data-p="0">
-          <div class="snapwrap">
-            <div class="phone"><img src="/demo-snap.jpg" alt="Parts on a workbench photographed with a phone" loading="lazy"><span class="corners"></span><span class="scan"></span><div class="pbar"><span>3 photos</span><span class="shut"></span><span class="ok">Plate found</span></div></div>
+          <div class="devrow">
+            <div class="iphone"><span class="notch"></span><img src="/tour-cam.jpg" alt="The phone camera snapping parts, with listings processing in the background" loading="lazy"></div>
             <div class="snapside">
-              <b>That's the only job on your end.</b>
-              <ul class="checks"><li>No typing, no measuring tape</li><li>Every photo goes into the system</li><li>Review it all later at the computer</li></ul>
+              <b>The only job on your end.</b>
+              <ul class="checks"><li>No typing, no measuring tape</li><li>Keep snapping while it writes the listings</li><li>Review them later at the computer</li></ul>
             </div>
           </div>
         </div>
@@ -815,12 +857,14 @@ nav.top .wrap{height:72px}
           </div>
         </div>
 
+        
         <div class="pane" data-p="2">
-          <div class="appr">
-            <div class="arow"><img src="/demo-item.jpg" alt="" loading="lazy"><div><b>Yanmar cooler bracket</b><span>$249.99 &middot; Cooling &amp; Exhaust</span></div><button class="go" tabindex="-1">Approve</button></div>
-            <div class="arow"><img src="/demo-t2.jpg" alt="" loading="lazy"><div><b>Fuel filter housing pair</b><span>$64.99 &middot; Fuel system</span></div><button class="go" tabindex="-1">Approve</button></div>
-            <div class="arow flag"><img src="/demo-t1.jpg" alt="" loading="lazy"><div><b>Throttle body assembly</b><span>Part number unclear &middot; needs one more photo</span></div><span class="fl">Flagged</span></div>
-            <p class="anote">If something can't be confirmed, it gets flagged, never guessed.</p>
+          <div class="devrow">
+            <div class="iphone"><span class="notch"></span><img src="/tour-ok.jpg" alt="Listings waiting for the owner's approval" loading="lazy"></div>
+            <div class="snapside">
+              <b>You stay in charge.</b>
+              <ul class="checks"><li>Fix a word or a price with one tap</li><li>Approve one, or approve them all</li><li>Anything unclear gets flagged, never guessed</li></ul>
+            </div>
           </div>
         </div>
 
@@ -835,21 +879,27 @@ nav.top .wrap{height:72px}
           </div>
         </div>
 
+        
         <div class="pane" data-p="4">
-          <div class="bo">
-            <div class="kpis"><div><b>142</b><span>Listed</span></div><div><b>38</b><span>Sold this month</span></div><div><b>1,920</b><span>Store visits</span></div><div><b>27</b><span>Messages answered</span></div></div>
-            <div class="tbl">
-              <div class="tr"><img src="/demo-item.jpg" alt="" loading="lazy"><span>Yanmar cooler bracket</span><span>Bin C-14</span><span class="pill sold">Sold</span></div>
-              <div class="tr"><img src="/demo-t4.jpg" alt="" loading="lazy"><span>Drive bearing set</span><span>Bin A-03</span><span class="pill live">Live</span></div>
-              <div class="tr"><img src="/demo-t5.jpg" alt="" loading="lazy"><span>Supercharger assembly</span><span>Rack 2</span><span class="pill live">Live</span></div>
-              <div class="tr"><img src="/demo-t3.jpg" alt="" loading="lazy"><span>Shift cable kit</span><span>Bin D-07</span><span class="pill sit">Sitting 60 days</span></div>
-            </div>
+          <div class="mkt">
+            <div class="mhead"><b>We bring the buyers.</b><span>This is the part most stores never get done. I do it for you every week.</span></div>
+            <img class="shot1" src="/tour-behind.jpg" alt="A week of marketing and upkeep handled by Demian" loading="lazy">
+            <img class="shot2" src="/tour-google.jpg" alt="How people found the store on Google this week" loading="lazy">
           </div>
         </div>
 
+        <div class="pane" data-p="5">
+          <img class="fullshot" src="/tour-bo.jpg" alt="The back office: stock, what's sitting, what sold, and every item's status" loading="lazy">
+        </div>
+
       </div></div>
-      <p class="demo-note">Demo screens with sample numbers. Your system is built around your own products and brand.</p>
+      <p class="demo-note">Real screens from the system, shown with sample data.</p>
     </div>
+  </div>
+  <div class="human">
+    <div class="hav">D</div>
+    <div class="htxt"><b>And there's a person behind every step: me.</b><span>I check the listings, run your marketing, watch the system every day, and answer when you message. You're never handed off to a help desk.</span></div>
+    <div class="hstat"><span class="dot"></span>All systems watched daily</div>
   </div>
 </div></section>
 
