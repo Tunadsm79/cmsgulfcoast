@@ -593,6 +593,13 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 @media(max-width:1100px){.need,.sold{grid-template-columns:1fr 1fr}.need div:nth-child(2n),.sold div:nth-child(2n){border-right:0}}
 @media(max-width:900px){.bo{grid-template-columns:1fr}.side{display:flex;overflow-x:auto;padding:0}.side .who2{display:none}.side button{width:auto;flex:none;border-left:0;border-bottom:3px solid transparent;padding:13px 14px}.side button.on{border-bottom-color:var(--red)}.k4{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.main2{padding:20px 14px 40px}.need,.sold{grid-template-columns:1fr}.need div,.sold div{border-right:0;border-bottom:1px solid var(--line)}}
 @media(max-width:700px){.inv .c-tag,.inv .c-ch{display:none}.inv td,.inv th{padding:8px}}
+@media(max-width:560px){
+.inv th:nth-child(6),.inv td:nth-child(6){display:none}
+.inv .days i{display:none}.inv .days span{font-weight:800;white-space:nowrap}
+.inv th:nth-child(4){font-size:0}.inv th:nth-child(4)::after{content:"Days";font-size:11px}
+.inv .it{gap:8px;font-size:13.5px}.inv .it img{width:40px;height:40px}
+.side button{padding:12px 11px;font-size:13px}
+}
 </style>
 <section class="boband"><div class="w">
   <p class="kick" style="color:var(--red)">Your back office · demo</p>
@@ -963,6 +970,7 @@ header.hd{background:var(--blue)}
 .appwin .bo{min-height:0;max-height:860px}
 .appwin .main2{overflow:auto;max-height:860px}
 @media(max-width:900px){.appwin .bo{max-height:none}.appwin .main2{max-height:none}.boband{padding:30px 0 40px}}
+@media(max-width:560px){.appwin .appbar{display:none}.boband .w{padding-left:0;padding-right:0}.boband .w>:not(.appwin){padding-left:16px;padding-right:16px}.appwin{box-shadow:none}}
 </style>
 <style>.side .who2 b,.pane-h h3,.k4 b,.step h4{font-family:Archivo,sans-serif;text-transform:none;letter-spacing:-.02em}.pane-h h3{font-size:20px;font-weight:800}.side .who2 b{font-size:18px;font-weight:800}.k4 b{font-size:34px;font-weight:800}.step h4{font-size:18px;font-weight:800}</style>
 <style>
