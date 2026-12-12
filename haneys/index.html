@@ -514,14 +514,26 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 <main id="v-counter" hidden>
 <style>
 .bo{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:calc(100vh - 110px);background:var(--paper)}
-.side{background:var(--navy);color:#c9d3e6;padding:22px 0}
-.side .who2{padding:0 20px 18px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:10px}
-.side .who2 b{display:block;color:#fff;font:800 22px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
-.side .who2 small{font-size:12px;color:#8ea0c2}
-.side button{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;color:inherit;font:600 14.5px Archivo,sans-serif;padding:11px 20px;cursor:pointer}
-.side button:hover{color:#fff;background:rgba(255,255,255,.05)}
-.side button.on{color:#fff;border-left-color:var(--red);background:rgba(255,255,255,.07)}
-.side button i{font-style:normal;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 6px}
+.side{background:linear-gradient(180deg,#0B1B3F 0%,#10275A 100%);color:#AFC0DD;padding:18px 14px;display:flex;flex-direction:column;gap:2px;font-family:Archivo,sans-serif}
+.side .who2{display:flex;align-items:center;gap:12px;padding:6px 8px 18px;margin-bottom:8px;border-bottom:1px solid rgba(255,255,255,.08)}
+.side .who2 img{width:42px;height:42px;border-radius:12px;object-fit:cover;flex:none;box-shadow:0 0 0 2px rgba(226,179,60,.8)}
+.side .who2 b{display:block;color:#fff;font-size:16px;font-weight:800;line-height:1.15;font-family:Archivo,sans-serif;text-transform:none}
+.side .who2 small{font-size:12px;color:#8ea0c2;font-weight:600}
+.side .sl{margin:6px 10px 6px;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#6F84AB}
+.side button{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:none;border:0;border-radius:11px;color:inherit;font:600 14.5px Archivo,sans-serif;padding:10px 12px;cursor:pointer;transition:background .15s,color .15s}
+.side button svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.side button span{flex:1}
+.side button:hover{color:#fff;background:rgba(255,255,255,.06)}
+.side button.on{color:#0B1B3F;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.18);font-weight:800}
+.side button.on svg{opacity:1;stroke:#D11F2F}
+.side button i{font-style:normal;background:rgba(255,255,255,.12);color:#fff;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:20px;min-width:24px;text-align:center}
+.side button i.hot{background:#D11F2F}
+.side button.on i{background:#EEF2F8;color:#0B1B3F}.side button.on i.hot{background:#D11F2F;color:#fff}
+.side .sys{margin-top:auto;padding:12px;border-radius:12px;background:rgba(255,255,255,.06)}
+.side .sys p{margin:0;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px}
+.side .sys .dot{width:8px;height:8px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 3px rgba(61,220,132,.2)}
+.side .sys small{display:block;margin-top:3px;font-size:11.5px;color:#8ea0c2}
+
 .main2{padding:26px 28px 50px}
 .top2{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 .top2 h2{font-size:clamp(36px,4vw,48px);margin:0}
@@ -600,14 +612,14 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 .sold b{display:block}
 .sold small{color:var(--grey)}
 @media(max-width:1100px){.need,.sold{grid-template-columns:1fr 1fr}.need div:nth-child(2n),.sold div:nth-child(2n){border-right:0}}
-@media(max-width:900px){.bo{grid-template-columns:1fr}.side{display:flex;overflow-x:auto;padding:0}.side .who2{display:none}.side button{width:auto;flex:none;border-left:0;border-bottom:3px solid transparent;padding:13px 14px}.side button.on{border-bottom-color:var(--red)}.k4{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.main2{padding:20px 14px 40px}.need,.sold{grid-template-columns:1fr}.need div,.sold div{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:900px){.bo{grid-template-columns:1fr}.side{flex-direction:row;overflow-x:auto;padding:10px;gap:6px;scrollbar-width:none}.side .who2,.side .sl,.side .sys{display:none}.side button{width:auto;flex:none;padding:9px 13px;border-radius:20px;gap:7px}.side button svg{width:16px;height:16px}.k4{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.main2{padding:20px 14px 40px}.need,.sold{grid-template-columns:1fr}.need div,.sold div{border-right:0;border-bottom:1px solid var(--line)}}
 @media(max-width:700px){.inv .c-tag,.inv .c-ch{display:none}.inv td,.inv th{padding:8px}}
 @media(max-width:560px){
 .inv th:nth-child(6),.inv td:nth-child(6){display:none}
 .inv .days i{display:none}.inv .days span{font-weight:800;white-space:nowrap}
 .inv th:nth-child(4){font-size:0}.inv th:nth-child(4)::after{content:"Days";font-size:11px}
 .inv .it{gap:8px;font-size:13.5px}.inv .it img{width:40px;height:40px}
-.side button{padding:12px 11px;font-size:13px}
+.side button{padding:8px 12px;font-size:13px}
 }
 </style>
 <section class="boband"><div class="w">
@@ -617,8 +629,10 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
   <div class="appwin"><div class="appbar"><i></i><i></i><i></i><span>Haney's back office</span></div>
 <div class="bo">
   <aside class="side" id="side">
-    <div class="who2"><b>Haney's back office</b><small>Your system · demo</small></div>
-    <button class="on" data-go="bo-dash">Dashboard</button><button data-go="bo-add">Add items</button><button data-go="bo-inv">Inventory <i id="sideN">13</i></button><button data-go="bo-need">Needs attention <i id="sideS">4</i></button><button data-go="bo-sold">Sold this week</button><button data-go="bo-rep">Reports</button>
+    <div class="who2"><img src="img/cover.jpg" alt=""><span><b>Haney's Pawn</b><small>Back office</small></span></div>
+    <p class="sl">Store</p>
+    <button class="on" data-go="bo-dash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/></svg><span>Dashboard</span></button><button data-go="bo-add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Add items</span></button><button data-go="bo-inv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg><span>Inventory</span><i id="sideN">13</i></button><button data-go="bo-need"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></svg><span>Needs attention</span><i id="sideS" class="hot">4</i></button><button data-go="bo-sold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span>Sold this week</span></button><button data-go="bo-rep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Reports</span></button>
+    <div class="sys"><p><span class="dot"></span>All systems running</p><small>Synced 2 min ago · 6 places</small></div>
   </aside>
   <div class="main2">
     <div class="top2" id="bo-dash"><div><h2 class="d">Good morning, Haney's</h2><p id="bodate">Your store at a glance <span class="demo">Demo data</span></p></div><a class="btn" href="try/" id="addbtn">+ Add items</a></div>
@@ -982,7 +996,7 @@ header.hd{background:var(--blue)}
 @media(max-width:900px){.appwin .bo{max-height:none}.appwin .main2{max-height:none}.boband{padding:30px 0 40px}}
 @media(max-width:560px){.appwin .appbar{display:none}.boband .w{padding-left:0;padding-right:0}.boband .w>:not(.appwin){padding-left:16px;padding-right:16px}.appwin{box-shadow:none}}
 </style>
-<style>.side .who2 b,.pane-h h3,.k4 b,.step h4{font-family:Archivo,sans-serif;text-transform:none;letter-spacing:-.02em}.pane-h h3{font-size:20px;font-weight:800}.side .who2 b{font-size:18px;font-weight:800}.k4 b{font-size:34px;font-weight:800}.step h4{font-size:18px;font-weight:800}</style>
+<style>.side .who2 b,.pane-h h3,.k4 b,.step h4{font-family:Archivo,sans-serif;text-transform:none;letter-spacing:-.02em}.pane-h h3{font-size:20px;font-weight:800}.k4 b{font-size:34px;font-weight:800}.step h4{font-size:18px;font-weight:800}</style>
 <style>
 /* intro paragraphs: heavier, darker, a touch larger */
 .bop,.lead2,.pl-hero .lead,.pl .sub{font-family:Archivo,sans-serif;font-weight:500;color:#2A55A0;font-size:19px;line-height:1.55;letter-spacing:-.005em}
