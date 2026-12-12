@@ -529,6 +529,7 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 .k4 span{font-size:13px;color:var(--grey);font-weight:600}
 .pane{background:#fff;border:1px solid var(--line);margin-bottom:20px}
 .pane-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.walk{padding:16px 18px;border-bottom:1px solid var(--line);background:#FFF8E1}.walk ol{margin:0 0 14px;padding-left:22px;display:grid;gap:8px;font-size:15px;line-height:1.45}.walk b{color:var(--navy)}
 .pane-h h3{margin:0;font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
 .seg{display:flex;border:1px solid var(--line)}
 .seg button{border:0;border-right:1px solid var(--line);background:#fff;font:700 12.5px Archivo,sans-serif;padding:9px 12px;cursor:pointer;color:var(--ink);min-height:38px}
@@ -609,10 +610,10 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 <div class="bo">
   <aside class="side" id="side">
     <div class="who2"><b>Haney's back office</b><small>Your system · demo</small></div>
-    <button class="on" data-go="bo-dash">Dashboard</button><button data-go="bo-add">Add an item</button><button data-go="bo-inv">Inventory <i id="sideN">13</i></button><button data-go="bo-need">Needs attention <i id="sideS">4</i></button><button data-go="bo-sold">Sold this week</button><button data-go="bo-rep">Reports</button>
+    <button class="on" data-go="bo-dash">Dashboard</button><button data-go="bo-add">Add items</button><button data-go="bo-inv">Inventory <i id="sideN">13</i></button><button data-go="bo-need">Needs attention <i id="sideS">4</i></button><button data-go="bo-sold">Sold this week</button><button data-go="bo-rep">Reports</button>
   </aside>
   <div class="main2">
-    <div class="top2" id="bo-dash"><div><h2 class="d">Good morning, Haney's</h2><p id="bodate">Your store at a glance <span class="demo">Demo data</span></p></div><a class="btn" href="#counter" id="addbtn">+ Add an item</a></div>
+    <div class="top2" id="bo-dash"><div><h2 class="d">Good morning, Haney's</h2><p id="bodate">Your store at a glance <span class="demo">Demo data</span></p></div><a class="btn" href="try/" id="addbtn">+ Add items</a></div>
     <div class="k4"><div><b id="kIn">13</b><span>Items in stock</span></div><div><b id="kOn">13</b><span>Listed online</span></div><div><b>4</b><span>Sold this week</span></div><div class="warn"><b id="kSit">4</b><span>Sitting 30+ days</span></div></div>
 
     <div class="pane" id="bo-need"><div class="pane-h"><h3>Needs attention</h3><span class="note" style="margin:0">Sitting the longest, with a suggested fix</span></div><div class="need" id="needl"></div></div>
@@ -620,7 +621,9 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
     <div class="pane" id="bo-inv"><div class="pane-h"><h3>Inventory</h3><div class="seg" id="seg"><button class="on" data-f="new">New this week</button><button data-f="sit">Sitting 30+ days</button><button data-f="all">All</button></div></div>
       <div style="overflow-x:auto"><table class="inv"><thead><tr><th>Item</th><th class="c-tag">Tag · shelf</th><th class="num">Price</th><th>Days on shelf</th><th class="c-ch">Listed on</th><th>Status</th></tr></thead><tbody id="invb"></tbody></table></div></div>
 
-    <div class="pane" id="bo-add"><div class="pane-h"><h3>Add an item: one photo, everywhere</h3><span class="note" style="margin:0">Snap it at the counter like you do now</span></div>
+    <div class="pane" id="bo-add"><div class="pane-h"><h3>Add items: walk the floor, snap them all</h3><span class="note" style="margin:0">As many as you want, one after another</span></div>
+      <div class="walk"><ol><li><b>Open the camera and walk the store.</b> Snap every item, one after another. You never stop to type.</li><li><b>Each photo starts processing the second you take it.</b> You see a count: "5 processing for listing · 3 waiting on your OK."</li><li><b>When you're done, check the list.</b> Fix a word or a price if you want, then approve one by one or all at once.</li><li><b>Approved items go live everywhere</b> and show up here in your inventory as "Just added."</li></ol><a class="btn" href="try/">Open the camera</a></div>
+      <p class="note" style="padding:14px 18px 0;margin:0">Here's what happens to each photo:</p>
       <div class="add"><div class="steps">
         <div class="step"><h4><span>1</span>Snap it</h4><div class="pic"><img src="img/chainsaw.jpg" alt="Echo chainsaw at the counter"><span>Counter phone · 2:14 PM</span></div><p class="note">The same photos you already take for Facebook.</p></div>
         <div class="step"><h4><span>2</span>It writes the listing</h4>
@@ -833,7 +836,7 @@ $('needl').addEventListener('click',e=>{const b=e.target.closest('.acts button')
 const SOLD=[['bauer','eBay','Shipped to Ohio'],['citizen','Store','Picked up'],['portal','Facebook','Picked up'],['echo','Google','Shipped to Texas']];
 $('soldl').innerHTML=SOLD.map(s=>{const x=P.find(y=>y.id===s[0]);return `<div><img src="img/${x.img}.jpg" alt=""><span><b>${esc(x.t)}</b><small>${esc(price(x))} · via ${s[1]} · ${s[2]}</small></span></div>`}).join('');
 $('side').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;$('side').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));{const t=$(b.dataset.go),m=t.closest('.main2');if(m&&m.scrollHeight>m.clientHeight){m.scrollTo({top:t.offsetTop-m.offsetTop-10,behavior:'smooth'})}else t.scrollIntoView({behavior:'smooth',block:'start'})}});
-$('addbtn').onclick=e=>{e.preventDefault();$('bo-add').scrollIntoView({behavior:'smooth'})};
+
 /* routing */
 function jumpInv(){try{if(localStorage.getItem('csms_haneys_jump')!=='1')return;localStorage.removeItem('csms_haneys_jump')}catch(e){return}setTimeout(()=>{const b=document.querySelector('#side [data-go="bo-inv"]');if(b)b.click()},350)}
 function route(){const h=location.hash;let v=h==='#counter'?'counter':h==='#plan'?'plan':'ad';if(h.startsWith('#item-')&&showItem(h.slice(6)))v='item';['ad','plan','counter','item'].forEach(k=>$('v-'+k).hidden=k!==v);$('n-ad').classList.toggle('on',(v==='ad'||v==='item')&&h!=='#visit');$('n-plan').classList.toggle('on',v==='plan');$('n-counter').classList.toggle('on',v==='counter');$('n-visit').classList.toggle('on',h==='#visit');document.querySelector('.visit').hidden=v!=='ad';if(v!=='ad'||h==='#ad')window.scrollTo(0,0)}
