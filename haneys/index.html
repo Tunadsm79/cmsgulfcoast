@@ -258,7 +258,7 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 @media(max-width:860px){.pdp{display:flex;flex-direction:column;gap:0}.pdp>div:last-child{display:contents}.pdp .gal{position:static;order:5;margin:4px 0 18px}.bdgs{order:1}.store{order:2;align-self:flex-start}.pdp h1{order:3}.chipbar{order:4;align-self:flex-start}.buy{order:6}.kf{order:7}.acc{order:8}.bar{display:block}.buy .row{display:none}}
 @media(max-width:600px){.tl.gld img{height:46%;right:-4%;bottom:-2%}.tl.blu img{width:70%;bottom:6%}.tl.big .a{height:52%}.tl.big .b{height:34%}}
 </style>
-<div class="w"><button class="back" type="button" id="backbtn">‹ Back to deals</button>
+<div class="w shopw itemw"><div class="sslot"></div><div class="itemmain"><button class="back" type="button" id="backbtn">‹ Back to deals</button>
   <div class="pdp">
     <div class="gal" id="pgal"><img id="pimg" alt=""></div>
     <div>
@@ -269,11 +269,11 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
       <div class="buy"><div id="pprice"></div><div class="ful" style="margin-top:6px" id="pful"></div><div class="row"><button class="btnb" type="button" data-add>Add to cart</button><button class="btnb out" type="button" data-hold>Hold for pickup</button></div></div>
       <section class="kf"><h2>Key item features</h2><ul id="pfeat"></ul></section>
       <details class="acc" open><summary>Specifications</summary><dl id="pspec"></dl></details>
-      <details class="acc"><summary>Pairs well with</summary><div class="pairs2" id="ppairs"></div></details>
-      <details class="acc"><summary>Tell me when one like this comes in</summary><form class="nf" style="margin-top:12px"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></details>
+      <details class="acc" open><summary>Pairs well with</summary><div class="pairs2" id="ppairs"></div></details>
+      <details class="acc" open><summary>Tell me when one like this comes in</summary><form class="nf" style="margin-top:12px"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></details>
     </div>
   </div>
-</div>
+</div></div>
 <div class="bar"><div class="w"><div id="pbarprice"></div><button class="btnb" type="button" data-add>Add to cart</button></div></div>
 </main>
 
@@ -840,7 +840,7 @@ const FEAT={bulova:[['Chronograph','Three sub-dials for timing, with a scale aro
 citizen:[['Chronograph dial','Black face with sub-dials.'],['Stainless case and bracelet','Silver-tone link bracelet.'],['Checked in store','Looked over at our counter before listing.']],
 portal:[['Sony PlayStation Portal','A handheld remote player for PS5.'],['Plays from your PS5','Streams games from your PS5 over Wi-Fi.'],['In the box','Comes in its original box.']],
 imac:[['All-in-one Apple desktop','Screen and computer in one.'],['Keyboard and mouse included','Apple keyboard and mouse.'],['Tested in store','Powered on and checked at our counter.']],
-echo:[['Gas chainsaw','Echo CS-4910 model.'],['Yard-ready','For cutting firewood and clearing limbs.'],['Checked in store','Looked over before listing.']],
+echo:[['50.2cc 2-stroke engine','Pro-grade power for firewood, felling and storm cleanup.'],['Light for its size','About 10.4 lbs without the bar and chain.'],['Easy to start and adjust','Decompression valve, side chain tensioner, adjustable oiler.'],['Checked in store','Looked over at our D\'Iberville counter.']],
 ridgid:[['Five-piece cordless kit','Drill, impact driver, grinder, multi-tool and battery.'],['All in one bin','Everything shown comes together.'],['Tested in store','Checked at our counter.']],
 bauer:[['Two cordless ratchets','For tight spots under the hood.'],['Multi-tool included','Oscillating multi-tool in the set.'],['Battery and charger','Ready to use.']],
 gold:[['Gold rope chain','From our jewelry cases.'],['Karat and length','Confirmed at the counter.'],['Checked in store','Looked over before listing.']],
@@ -930,7 +930,8 @@ $('side').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(
 /* routing */
 function jumpInv(){try{if(localStorage.getItem('csms_haneys_jump')!=='1')return;localStorage.removeItem('csms_haneys_jump')}catch(e){return}setTimeout(()=>{const b=document.querySelector('#side [data-go="bo-inv"]');if(b)b.click()},350)}
 function guideOn(v){document.querySelectorAll('#hguide a').forEach(a=>a.classList.toggle('on',a.dataset.g===v))}
-function route(){const h=location.hash;let v=h==='#counter'?'counter':h==='#plan'?'plan':'ad';if(h.startsWith('#item-')&&showItem(h.slice(6)))v='item';['ad','plan','counter','item'].forEach(k=>$('v-'+k).hidden=k!==v);$('n-ad').classList.toggle('on',(v==='ad'||v==='item')&&h!=='#visit');$('n-plan').classList.toggle('on',v==='plan');$('n-counter').classList.toggle('on',v==='counter');$('n-visit').classList.toggle('on',h==='#visit');document.querySelector('.visit').hidden=v!=='ad';guideOn(v==='item'?'ad':v);if(v!=='ad'||h==='#ad')window.scrollTo(0,0)}
+function placeSide(v){const s=document.querySelector('.sside');if(!s)return;if(v==='item'){const slot=document.querySelector('#v-item .sslot');if(slot&&s.parentElement!==slot)slot.appendChild(s)}else{const home=document.querySelector('#v-ad .shopw');if(home&&s.parentElement!==home)home.insertBefore(s,home.firstChild)}}
+function route(){const h=location.hash;let v=h==='#counter'?'counter':h==='#plan'?'plan':'ad';if(h.startsWith('#item-')&&showItem(h.slice(6)))v='item';['ad','plan','counter','item'].forEach(k=>$('v-'+k).hidden=k!==v);$('n-ad').classList.toggle('on',(v==='ad'||v==='item')&&h!=='#visit');$('n-plan').classList.toggle('on',v==='plan');$('n-counter').classList.toggle('on',v==='counter');$('n-visit').classList.toggle('on',h==='#visit');document.querySelector('.visit').hidden=v!=='ad';placeSide(v);guideOn(v==='item'?'ad':v);if(v!=='ad'||h==='#ad')window.scrollTo(0,0)}
 window.addEventListener('hashchange',()=>{route();if(location.hash==='#counter')jumpInv()});route();if(location.hash==='#counter')jumpInv();
 }
 </script>
@@ -1382,5 +1383,6 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
 .mhero{height:170px}.mhero img{height:130px;bottom:6px}
 .h2p .b1{left:18%;top:50px}.h2p .b2{right:6%;top:30px}
 </style>
+<style>.itemw .sside{margin-top:22px}.itemw .itemmain{min-width:0}@media(max-width:1000px){.itemw .sside{margin:0 -20px}}</style>
 </body>
 </html>
