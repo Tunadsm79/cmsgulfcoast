@@ -182,8 +182,9 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
     <div class="card" id="dcard" style="display:none">
       <h3>That's the whole job.</h3>
       <p>Take your photos like you always do. While you're snapping, the listings write themselves and sit waiting for your OK. Approve them, and they go out to your website, Facebook, eBay and Google Shopping at once, and Amazon for the items they allow. When something sells in one place, it comes down from the rest.</p>
-      <p style="margin-top:10px">This was a demo, so nothing was saved or posted. I'm Demian, local here on the Coast. If you want to see the real thing working on your own stock, I'll come by.</p>
-      <a class="btn" href="https://m.me/cmsgulfcoast">Message me on Facebook</a>
+      <p style="margin-top:10px">This was a demo, so nothing was posted for real. I'm Demian, local here on the Coast. If you want to see the real thing working on your own stock, I'll come by.</p>
+      <a class="btn blue" href="../#counter" id="tobo">See them in your back office →</a>
+      <a class="btn line" href="https://m.me/cmsgulfcoast">Message me on Facebook</a>
       <a class="btn line" href="mailto:demiansanmartin746@gmail.com?subject=Haney's%20Pawn%20demo">Email me instead</a>
       <a class="btn line" href="../">See the full store preview</a>
     </div>
@@ -295,10 +296,18 @@ $('okbtn').onclick=function(){cur.st='ok';go('list')};
 
 /* done */
 var dt=null;
-function startDone(){if(dt)return;var n=work.length;$('dcount').textContent=n;$('dline').textContent=(n===1?'item':'items')+' going out, everywhere, in one go';$('dcard').style.display='none';
+function saveForBO(){var RMAP={};Object.keys(MAP).forEach(function(k){RMAP[MAP[k]]=k});var out=[],left=work.length;
+  function put(){try{localStorage.setItem('csms_haneys_posted',JSON.stringify({at:Date.now(),items:out}))}catch(e){}}
+  work.forEach(function(w,i){var o={t:w.t,p:w.p,ch:w.ch.map(function(c){return c==='Google Shopping'?'Google':c})};
+    if(w.img&&!w.own){o.img=w.img;out[i]=o;if(--left===0)put();return}
+    var im=new Image();im.onload=function(){try{var c=document.createElement('canvas'),k=120/Math.max(im.width,im.height);c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);o.src=c.toDataURL('image/jpeg',.7)}catch(e){}out[i]=o;if(--left===0)put()};
+    im.onerror=function(){out[i]=o;if(--left===0)put()};im.src=w.url});
+  if(!work.length)put()}
+function startDone(){if(dt)return;saveForBO();var n=work.length;$('dcount').textContent=n;$('dline').textContent=(n===1?'item':'items')+' going out, everywhere, in one go';$('dcard').style.display='none';
   var P=$('dpost');P.innerHTML='';var places=CH.filter(function(c){return work.some(function(w){return w.ch.indexOf(c)>=0})});
   places.forEach(function(c){var cnt=work.filter(function(w){return w.ch.indexOf(c)>=0}).length;var d=document.createElement('div');d.innerHTML=c+' <span>'+cnt+' listing'+(cnt>1?'s':'')+'…</span>';P.appendChild(d)});
   var k=0,sp=P.querySelectorAll('span');dt=setInterval(function(){if(k<sp.length){sp[k].className='ok';sp[k].textContent='✓ '+sp[k].textContent.replace('…','')+' (demo)';k++}else{clearInterval(dt);dt=null;$('dline').textContent=(n===1?'item':'items')+' out, everywhere, in one go';$('dcard').style.display='block'}},550)}
+$('tobo').onclick=function(){try{localStorage.setItem('csms_haneys_jump','1')}catch(e){}};
 $('again').onclick=function(e){e.preventDefault();location.href=location.pathname+location.search};
 route();
 </script>
