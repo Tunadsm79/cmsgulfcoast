@@ -535,6 +535,8 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 .k4 span{font-size:13px;color:var(--grey);font-weight:600}
 .pane{background:#fff;border:1px solid var(--line);margin-bottom:20px}
 .pane-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.lcard{border:1px solid var(--line);background:#fff;padding:16px;display:grid;gap:6px}.lcard b{font-size:18px;line-height:1.25}.lcard em{font-style:normal;font-size:24px;font-weight:800;color:var(--red)}.lcard p{margin:0;font-size:14.5px;color:var(--grey);line-height:1.45}
+.gto{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--grey)}.pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.pills span{background:#EEF2F8;color:var(--navy);font-size:13.5px;font-weight:700;padding:7px 11px;border-radius:20px}
 .walk{padding:16px 18px;border-bottom:1px solid var(--line);background:#FFF8E1}.walk ol{margin:0 0 14px;padding-left:22px;display:grid;gap:8px;font-size:15px;line-height:1.45}.walk b{color:var(--navy)}
 .pane-h h3{margin:0;font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
 .seg{display:flex;border:1px solid var(--line)}
@@ -633,15 +635,11 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
       <div class="add"><div class="steps">
         <div class="step"><h4><span>1</span>Snap it</h4><div class="pic"><img src="img/chainsaw.jpg" alt="Echo chainsaw at the counter"><span>Counter phone · 2:14 PM</span></div><p class="note">The same photos you already take for Facebook.</p></div>
         <div class="step"><h4><span>2</span>It writes the listing</h4>
-          <dl class="tk">
-            <div><dt>Title</dt><dd>Echo CS-4910 Gas Chainsaw<i>AI</i></dd></div>
-            <div><dt>Department</dt><dd>Tools &amp; outdoor<i>AI</i></dd></div>
-            <div><dt>Condition</dt><dd>Used · checked in store<i class="y">YOU</i></dd></div>
-            <div><dt>Price</dt><dd>$189.95, off your tag<i class="y">YOU</i></dd></div>
-            <div><dt>Tag · shelf</dt><dd>HP-1047 · B3 · label printed<i>AI</i></dd></div>
-            <div><dt>Write-up</dt><dd>Echo CS-4910 gas chainsaw from Haney's Pawn, D'Iberville MS. Checked in store. Ships or local pickup.<i>AI</i></dd></div>
-          </dl><p class="note">AI reads the photo and your tag. A person checks it before anything posts.</p></div>
-        <div class="step"><h4><span>3</span>Send it out</h4><ul class="chk" id="chk"></ul><button class="btn go" id="postall">Post everywhere</button><p class="note">When it sells anywhere, it comes down everywhere.</p></div>
+          <div class="lcard"><b>Echo CS-4910 Gas Chainsaw</b><em>$189.95</em><p>Gas chainsaw, checked in store. Ships or local pickup from D'Iberville.</p></div>
+          <p class="note">Written for you from the photo and your price tag. Change anything you want.</p></div>
+        <div class="step"><h4><span>3</span>You tap OK</h4>
+          <p class="gto">It goes out to</p><div class="pills"><span>Your website</span><span>Facebook</span><span>Marketplace</span><span>eBay</span><span>Google</span></div>
+          <button class="btn go" id="postall">Looks good, post it</button><p class="note" id="postnote">When it sells anywhere, it comes down everywhere.</p></div>
       </div></div></div>
 
     <div class="pane" id="bo-sold"><div class="pane-h"><h3>Sold this week</h3><span class="note" style="margin:0">Sample sales to show the layout</span></div><div class="sold" id="soldl"></div></div>
@@ -822,9 +820,7 @@ $('planchips').innerHTML=SUG.map(s=>`<button type="button">${esc(s)}</button>`).
 $('planchips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)chat(b.textContent)});
 document.addEventListener('submit',e=>{const f=e.target.closest('.nf,.nf2');if(f){e.preventDefault();f.outerHTML='<p class="msg" style="margin:10px 0 0"><b>You\'re on the list.</b> (Demo: nothing is sent.)</p>'}});
 /* back office */
-const CH=[["Haney's online store",'Your own site','live','Live',1],['Facebook Page post','Your "Just out!" post, written for you','','Ready',1],['Facebook Marketplace','Local buyers','','Ready',1],['eBay','Buyers nationwide','','Ready',1],['Google Shopping','Shows up when people search','','Ready',1],['Amazon','Where used items are allowed','no','Not for this item',0]];
-$('chk').innerHTML=CH.map(c=>`<li><span class="bx ${c[4]?'on':''}">${c[4]?'✓':''}</span><span><b>${esc(c[0])}</b><small>${esc(c[1])}</small></span><em class="${c[2]}">${c[3]}</em></li>`).join('');
-$('postall').onclick=e=>{e.target.textContent='Posted to 5 places ✓';document.querySelectorAll('#chk em:not(.no)').forEach(m=>{m.textContent='Live';m.className='live'})};
+$('postall').onclick=e=>{e.target.textContent='✓ Posted';e.target.disabled=true;$('postnote').textContent='Live in 5 places. When it sells anywhere, it comes down everywhere.'};
 const N={Store:'Store',FB:'Facebook',Mkt:'Marketplace',eBay:'eBay',Google:'Google',Amazon:'Amazon'};
 $('bodate').firstChild.textContent=now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+' · your store at a glance ';
 const maxD=Math.max(...P.map(x=>x.dy));
