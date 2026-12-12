@@ -741,6 +741,59 @@ nav.top .wrap{height:72px}
 .htxt span{color:#DDEFEB;font-size:16px;line-height:1.5}
 .hstat{display:inline-flex;align-items:center;gap:8px;font:700 14px Figtree,sans-serif;color:#CFEFE8;white-space:nowrap}
 .hstat .dot{width:9px;height:9px;border-radius:50%;background:#3BD49A;box-shadow:0 0 0 4px rgba(59,212,154,.2)}
+
+/* light tour */
+.tour.light{background:linear-gradient(180deg,#F6FAFA,#EDF4F4)}
+.tour.light h2{font-size:clamp(34px,4.2vw,54px);line-height:1.05}
+.tour.light .tpills span{border-color:#CFE0E2;color:#26414C;background:#fff}
+.tour.light .tpills .hot{background:linear-gradient(135deg,#FBE2AE,#E9A44A);color:#241503;border-color:transparent}
+.tour .tsteps li:nth-child(5) b::after{content:"We do this";margin-left:8px;font:800 10.5px/1 Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#241503;background:#F4B860;padding:4px 7px;border-radius:999px;vertical-align:3px}
+.tour.light .tourbox{grid-template-columns:minmax(0,.72fr) minmax(0,1.6fr)}
+@media(max-width:900px){.tour.light .tourbox{grid-template-columns:minmax(0,1fr)}}
+.tour.light .panes{min-height:520px}
+@media(max-width:600px){.tour.light .panes{min-height:0}}
+.tour.light .win{box-shadow:0 50px 90px -45px rgba(11,34,48,.55),0 12px 28px -14px rgba(11,34,48,.18)}
+.tour.light .human{background:#fff;border:1px solid #F1DDBA;box-shadow:0 24px 50px -34px rgba(120,72,10,.4)}
+.tour.light .htxt b{color:var(--ink)}
+.tour.light .htxt span{color:#36505B}
+.tour.light .hstat{color:#1F6F66}
+/* division cards, light */
+.divgrid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.divgrid2{grid-template-columns:1fr}}
+.dv{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:20px 22px;border-radius:18px;background:#fff;border:1px solid var(--line);text-decoration:none;box-shadow:0 18px 40px -32px rgba(11,34,48,.45);transition:border-color .2s,transform .2s}
+.dv:hover{border-color:#B9D9D3;transform:translateY(-2px)}
+.dvico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.dvico svg{width:24px;height:24px}
+.dvico.a{background:linear-gradient(140deg,#3AA191,#2F8A7E)}
+.dvico.b{background:linear-gradient(140deg,#F7C77C,#E9A44A);color:#3A2508}
+.dvtxt em{display:block;font:800 11px/1 Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--bottle);font-style:normal;margin-bottom:6px}
+.dvtxt em.g{color:#B26F1B}
+.dvtxt b{display:block;font:800 19px/1.25 Sora,Figtree,sans-serif;letter-spacing:-.015em;color:var(--ink)}
+.dvtxt span{display:block;font-size:15px;color:#4A626C;margin-top:3px}
+.dv i{font-style:normal;font-weight:800;font-size:20px;color:var(--bottle)}
+/* offer: fits one laptop screen */
+#offer{padding-block:clamp(34px,4vw,48px)}
+#offer .offgrid{align-items:center;gap:clamp(24px,4vw,56px)}
+#offer h2{font-size:clamp(32px,3.4vw,46px);margin-bottom:10px}
+.fbadge{margin-bottom:14px}
+.offer .fpitch{font-size:clamp(17px,1.45vw,19px);margin-bottom:18px}
+.spots{margin-bottom:18px;padding:10px 14px}
+.price.founder{max-width:520px;justify-self:end;width:100%}
+.phead{padding:18px 24px 16px}
+.fcband{margin-bottom:10px;font-size:13px;padding:9px 14px}
+.phead .was{font-size:17px;margin-top:2px}
+.phead .was s{font-size:18px}
+.phead .pamt{margin:0}
+.phead .pamt b{font-size:clamp(48px,4.6vw,62px)}
+.phead .lock{margin-top:4px}
+.pbody{padding:14px 24px 18px}
+.pbody .perks{margin-bottom:12px}
+.pbody .perks div{padding:9px 6px 10px}
+.pbody .perks span{font-size:clamp(17px,1.4vw,19px)}
+.price.founder ul{grid-template-columns:1fr;row-gap:8px;padding-top:12px}
+.price.founder li{font-size:15px;line-height:1.35}
+.price.founder li.soon{grid-column:1/-1}
+@media(max-width:600px){.price.founder ul{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -800,25 +853,23 @@ nav.top .wrap{height:72px}
 <div class="wrap seam" aria-hidden="true"><span class="rule"></span><span class="tag">Two divisions. One local team.</span><span class="rule"></span></div>
 
 <section id="divisions" class="divs"><div class="wrap">
-  <div class="divgrid">
-    <a class="divcard main" href="#tour">
-      <span class="dtag">Division one &middot; Our focus now</span>
-      <b>E&#8209;commerce, done for you</b>
-      <span>Your own online store, a phone-camera listing system, a back office that tracks every item, and the marketing that brings buyers in.</span>
-      <i>See it work &rarr;</i>
+  <div class="divgrid2">
+    <a class="dv" href="#tour">
+      <span class="dvico a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 11a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7z"/><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/></svg></span>
+      <span class="dvtxt"><em>Our focus now</em><b>E&#8209;commerce, done for you</b><span>Your store, your listings, and the marketing that brings buyers in.</span></span>
+      <i>&rarr;</i>
     </a>
-    <a class="divcard" href="#ai">
-      <span class="dtag">Division two</span>
-      <b>AI inside your business</b>
-      <span>Customer replies, quotes, follow-ups, reviews and weekly numbers, handled by AI and checked by a person.</span>
-      <i>See what it handles &rarr;</i>
+    <a class="dv" href="#ai">
+      <span class="dvico b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z"/></svg></span>
+      <span class="dvtxt"><em class="g">Also available</em><b>AI inside your business</b><span>Replies, quotes, follow-ups and reviews, handled and checked by a person.</span></span>
+      <i>&rarr;</i>
     </a>
   </div>
 </div></section>
 
-<section id="tour" class="tour dark"><div class="wrap">
+<section id="tour" class="tour light"><div class="wrap">
   <div class="tourhead">
-    <span class="kicker lt">Division one &middot; E&#8209;commerce</span>
+    <span class="kicker">Division one &middot; E&#8209;commerce</span>
     <h2>From a photo on your phone to a sale. One system.</h2>
     <p class="sub">We build your store, list your inventory, and then we go get you buyers. You snap photos and say OK. We do the rest.</p>
     <div class="tpills"><span>Your store</span><span>Your listings</span><span class="hot">Your marketing</span><span>Your reports</span></div>
@@ -949,8 +1000,8 @@ nav.top .wrap{height:72px}
       <ul>
         <li>Your own online store, built around your brand</li>
         <li>The phone-camera listing system</li>
-        <li>Listings on Facebook, Instagram, Google Shopping and eBay</li>
-        <li class="soon">Coming soon: Amazon, Walmart Marketplace and TikTok Shop</li>
+        <li>Listings on Facebook, Instagram, Google and eBay</li>
+        <li class="soon">Coming soon: Amazon, Walmart and TikTok Shop</li>
         <li>A back office that tracks every item</li>
         <li>Marketing run for you: posts, ads and emails</li>
         <li>A monthly report and a direct line to me</li>
