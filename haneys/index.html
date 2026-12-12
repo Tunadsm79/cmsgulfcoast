@@ -88,14 +88,20 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 @media(max-width:860px){.hd .w{grid-template-columns:1fr;height:auto;padding-top:10px;padding-bottom:6px;gap:10px}.tools{width:100%}.ask{flex:1}.ask input{width:100%}.nav{justify-content:flex-start;overflow-x:auto;order:4}.nav a{flex:none}.logo .b{font-size:26px}}
 </style>
 <div class="pv">A private preview made for <b>Haney's Pawn</b>. Not a live store yet: items and prices are taken from your Facebook posts.</div>
-<style>.hsteps{background:#fff;border-bottom:1px solid #dde3ea;display:flex;justify-content:center;gap:6px;padding:8px 12px;overflow-x:auto;scrollbar-width:none}
-.hsteps a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;text-decoration:none;font:800 13.5px/1 Archivo,sans-serif;color:var(--navy)}
-.hsteps a i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#e6ebf0;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
-.hsteps a.on{background:var(--navy);color:#fff}@media(max-width:560px){.hsteps{gap:2px;padding:6px}.hsteps a{padding:0 9px;gap:6px;font-size:13px}.hsteps .lg{display:none}}.hsteps a.on i{background:var(--gold);color:var(--navy)}</style>
-<nav class="hsteps" aria-label="Your preview"><a class="on" href="./"><i>1</i><span class="lg">Your </span>store<span class="lg"> online</span></a><a href="try/"><i>2</i>Try it<span class="lg"> on your phone</span></a><a href="backend/"><i>3</i><span class="lg">Your </span>back end</a></nav>
+<style>
+.hguide{background:#fff;border-bottom:1px solid #dde3ea;display:flex;align-items:center;gap:4px;padding:6px 12px;overflow-x:auto;scrollbar-width:none;font-family:Archivo,system-ui,sans-serif}
+.hguide::-webkit-scrollbar{display:none}
+.hguide .gl{flex:none;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5A6475;padding:0 8px 0 4px;line-height:1.2}
+.hguide a{flex:none;display:flex;flex-direction:column;justify-content:center;min-height:46px;padding:5px 12px;border-radius:12px;text-decoration:none;color:#0B1B3F;line-height:1.15}
+.hguide a b{font-size:14px;font-weight:800}.hguide a small{font-size:11.5px;font-weight:600;color:#5A6475}
+.hguide a:hover{background:#EEF2F8}
+.hguide a.on{background:#0B1B3F;color:#fff}.hguide a.on small{color:#E2B33C}
+@media(min-width:1000px){.hguide{justify-content:center}}
+@media(max-width:700px){.hguide .gl{display:none}.hguide a small{display:none}.hguide a{min-height:44px;padding:0 11px}.hguide a b{font-size:13.5px}}
+</style><nav class="hguide" id="hguide" aria-label="Your preview"><span class="gl">Your preview,<br>5 parts</span><a href="#ad" data-g="ad" class="on"><b>What customers see</b><small>Your online store</small></a><a href="#counter" data-g="counter"><b>Your back office</b><small>Inventory and counter</small></a><a href="try/" data-g="try"><b>Try the camera</b><small>Snap items, watch them list</small></a><a href="backend/" data-g="backend"><b>Your reports & chat</b><small>Google, Messenger, chat with me</small></a><a href="#plan" data-g="plan"><b>Your plan</b><small>Price and what you get</small></a></nav>
 <header class="hd"><div class="w">
   <a class="logo" href="#ad" aria-label="Haney's Pawn Shop home"><span class="a">PAWN SHOP</span><span class="b">HANEY'S</span></a>
-  <nav class="nav"><a href="#ad" id="n-ad" class="on">Shop deals</a><a href="#plan" id="n-plan">Your plan</a><a href="#counter" id="n-counter">Back office</a><a href="#visit" id="n-visit">Visit</a></nav>
+  <nav class="nav"><a href="#ad" id="n-ad" class="on">Shop deals</a><a href="#plan" id="n-plan" hidden>Your plan</a><a href="#counter" id="n-counter" hidden>Back office</a><a href="#visit" id="n-visit">Visit</a></nav>
   <div class="tools">
     <form class="ask" id="askform" autocomplete="off" role="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="askq" placeholder="Ask Haney's: gift for dad under $100" maxlength="120" aria-label="Ask Haney's"><button type="submit">Ask</button></form>
     <button class="cart" type="button" aria-label="Cart">Cart <b id="cartn">0</b></button>
@@ -839,7 +845,8 @@ $('side').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(
 
 /* routing */
 function jumpInv(){try{if(localStorage.getItem('csms_haneys_jump')!=='1')return;localStorage.removeItem('csms_haneys_jump')}catch(e){return}setTimeout(()=>{const b=document.querySelector('#side [data-go="bo-inv"]');if(b)b.click()},350)}
-function route(){const h=location.hash;let v=h==='#counter'?'counter':h==='#plan'?'plan':'ad';if(h.startsWith('#item-')&&showItem(h.slice(6)))v='item';['ad','plan','counter','item'].forEach(k=>$('v-'+k).hidden=k!==v);$('n-ad').classList.toggle('on',(v==='ad'||v==='item')&&h!=='#visit');$('n-plan').classList.toggle('on',v==='plan');$('n-counter').classList.toggle('on',v==='counter');$('n-visit').classList.toggle('on',h==='#visit');document.querySelector('.visit').hidden=v!=='ad';if(v!=='ad'||h==='#ad')window.scrollTo(0,0)}
+function guideOn(v){document.querySelectorAll('#hguide a').forEach(a=>a.classList.toggle('on',a.dataset.g===v))}
+function route(){const h=location.hash;let v=h==='#counter'?'counter':h==='#plan'?'plan':'ad';if(h.startsWith('#item-')&&showItem(h.slice(6)))v='item';['ad','plan','counter','item'].forEach(k=>$('v-'+k).hidden=k!==v);$('n-ad').classList.toggle('on',(v==='ad'||v==='item')&&h!=='#visit');$('n-plan').classList.toggle('on',v==='plan');$('n-counter').classList.toggle('on',v==='counter');$('n-visit').classList.toggle('on',h==='#visit');document.querySelector('.visit').hidden=v!=='ad';guideOn(v==='item'?'ad':v);if(v!=='ad'||h==='#ad')window.scrollTo(0,0)}
 window.addEventListener('hashchange',()=>{route();if(location.hash==='#counter')jumpInv()});route();if(location.hash==='#counter')jumpInv();
 }
 </script>
