@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haney's Pawn · Your back end</title>
+<meta name="description" content="A private look at the back end of an online store for Haney's Pawn: Google report, Messenger, messages, reports and a chat with Demian.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cmsgulfcoast.com/haneys/backend/">
+<meta property="og:title" content="Haney's Pawn · Your back end">
+<meta property="og:description" content="See what goes on behind the scenes: Google, Messenger, messages, reports, and a real chat with Demian.">
+<meta property="og:image" content="https://cmsgulfcoast.com/haneys/og.jpg">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/archivo@5/900.css">
+<style>
+:root{--navy:#0B1B3F;--navy2:#132B5E;--blue:#1E4FA3;--red:#D11F2F;--gold:#E2B33C;--ink:#0E1420;--grey:#4a5866;--bg:#EEF1F5;--soft:#f5f7fa;--ok:#17703a;--okbg:#e3f4e8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.45 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+.pv{background:#F7C948;color:#3A2A00;font-size:12.5px;text-align:center;padding:7px 12px}
+.pv b{color:#B3121F}
+.hsteps{background:#fff;border-bottom:1px solid #dde3ea;display:flex;justify-content:center;gap:6px;padding:8px 12px;overflow-x:auto;scrollbar-width:none}
+.hsteps a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;text-decoration:none;font-weight:800;font-size:13.5px;color:var(--navy)}
+.hsteps a i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#e6ebf0;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.hsteps a.on{background:var(--navy);color:#fff}@media(max-width:560px){.hsteps{gap:2px;padding:6px}.hsteps a{padding:0 9px;gap:6px;font-size:13px}.hsteps .lg{display:none}}.hsteps a.on i{background:var(--gold);color:var(--navy)}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--red)}
+header .w{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1300px;margin:0 auto}
+.brand{display:flex;gap:12px;align-items:center}
+.brand img{width:46px;height:46px;border-radius:12px;object-fit:cover;border:2px solid var(--gold)}
+.brand b{display:block;font-size:20px;font-weight:900}.brand span{font-size:12px;font-weight:700;color:#b9c7d4}
+.pill{font-size:12px;font-weight:800;padding:6px 10px;border-radius:20px;background:rgba(255,255,255,.12)}
+.wrap{max-width:1300px;margin:0 auto;padding:22px 20px 48px}
+h1{margin:0;font-size:clamp(24px,4vw,30px);font-weight:900;color:var(--navy);line-height:1.15}
+.sub{font-size:14px;font-weight:700;color:var(--grey);margin:6px 0 18px}
+.cols{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.main{flex:999 1 600px;display:flex;flex-direction:column;gap:20px}
+.side{flex:1 1 320px;display:flex;flex-direction:column;gap:20px}
+.card{background:#fff;border-radius:22px;padding:20px;box-shadow:0 1px 2px rgba(11,27,63,.06),0 8px 24px rgba(11,27,63,.08)}
+.card h2{margin:0 0 4px;font-size:19px;font-weight:900}
+.note{font-size:13px;font-weight:600;color:var(--grey);margin-bottom:14px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:600px){.tiles{grid-template-columns:1fr 1fr}}
+.tile{background:var(--soft);border-radius:16px;padding:14px 16px}
+.tile .k{font-size:12px;font-weight:800;color:var(--grey)}.tile .v{font-size:26px;font-weight:900;color:var(--navy)}.tile .n{font-size:12px;font-weight:800}
+.row2{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px}.row2>div{flex:1 1 280px}
+.lbl{font-size:13px;font-weight:800;margin-bottom:8px}
+.bars{display:flex;gap:8px;align-items:flex-end;height:130px;border-bottom:2px solid #e6ebf0;padding:0 4px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;font-weight:800;color:var(--grey)}
+.bars span{display:block;width:100%;border-radius:6px 6px 0 0;margin-top:3px}
+.blbl{display:flex;gap:8px;padding:4px 4px 0}.blbl div{flex:1;text-align:center;font-size:10.5px;font-weight:700;color:var(--grey)}
+.list{display:flex;flex-direction:column;gap:8px}
+.srch{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;background:var(--soft);border-radius:10px;padding:8px 10px}.srch b{color:var(--blue)}
+.ba{border-radius:14px;padding:12px 14px}.ba small{font-size:11px;font-weight:900;letter-spacing:.05em}.ba p{margin:4px 0 0;font-size:14px;font-weight:700}
+.opt{border:2px dashed #c9d3de;border-radius:14px;padding:12px 14px}.opt small{font-size:11px;font-weight:900;letter-spacing:.05em;color:var(--grey)}.opt p{margin:4px 0 0;font-size:14px;font-weight:700}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.three div{background:var(--soft);border-radius:14px;padding:10px 12px}.three b{display:block;font-size:24px;font-weight:900}.three span{font-size:12px;font-weight:800;color:var(--grey)}
+.fb{background:#f0f2f5;border-radius:22px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.fb .top{font-size:12px;font-weight:800;color:var(--grey);text-align:center}
+.bub{display:flex}.bub div{max-width:82%;border-radius:18px;padding:8px 12px;font-size:13.5px;line-height:1.4}
+.bub.me{justify-content:flex-end}.bub.me div{background:#0084FF;color:#fff}.bub.them div{background:#fff}
+.saved{font-size:12px;font-weight:800;color:var(--ok);text-align:center;margin-top:4px}
+.msg{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:10px 12px}
+.ch{flex:none;width:36px;height:36px;border-radius:10px;color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.msg .t{display:flex;justify-content:space-between;gap:8px}.msg .t b{font-size:14px}.msg .t span{font-size:12px;font-weight:700;color:var(--grey);white-space:nowrap}
+.msg p{margin:2px 0 0;font-size:13px}
+.st{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px}
+.done{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.done div{display:flex;gap:10px;align-items:center;background:var(--soft);border-radius:14px;padding:10px 12px;font-size:13px;font-weight:700}
+.done i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--okbg);color:var(--ok);font-style:normal;font-weight:900;display:flex;align-items:center;justify-content:center}
+.chat{padding:0;overflow:hidden}
+.chat .hd{background:var(--navy);color:#fff;padding:14px 18px;display:flex;gap:12px;align-items:center}
+.chat .av{width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:900;display:flex;align-items:center;justify-content:center}
+.chat .hd b{display:block;font-size:15px}.chat .hd span{font-size:12px;color:#9fd8b4;font-weight:700}
+.log{padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--soft);max-height:420px;overflow-y:auto}
+.c{display:flex}.c div{max-width:85%;border-radius:16px;padding:9px 12px;font-size:14px;line-height:1.4;box-shadow:0 1px 2px rgba(11,27,63,.08);white-space:pre-wrap;word-wrap:break-word}
+.c.d div{background:#fff}.c.u{justify-content:flex-end}.c.u div{background:var(--navy);color:#fff}
+.c small{display:block;font-size:10px;font-weight:700;opacity:.7;margin-top:3px}
+.who{padding:10px 14px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chat input,.chat textarea{font:16px Archivo,system-ui,sans-serif;border:2px solid #d3dbe4;border-radius:14px;padding:10px 12px;min-height:44px;width:100%;color:var(--ink);background:#fff}
+.chat input:focus,.chat textarea:focus{outline:none;border-color:var(--blue)}
+.send{padding:10px 14px 14px;display:flex;gap:8px;align-items:flex-end}
+.send textarea{flex:1;resize:none;height:48px}
+.send button{min-height:48px;min-width:70px;border:0;border-radius:14px;background:var(--red);color:#fff;font:800 15px Archivo,sans-serif;cursor:pointer}
+.send button:disabled{opacity:.5}
+.fine{font-size:12px;color:var(--grey);padding:0 14px 14px}
+.rep{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:14px;padding:10px 12px}
+.rep .pdf{flex:none;width:40px;height:48px;border-radius:8px;background:#fff;box-shadow:0 1px 3px rgba(11,27,63,.15);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;color:var(--red)}
+.rep div:nth-child(2){flex:1}.rep b{display:block;font-size:14px}.rep span{font-size:12px;font-weight:600;color:var(--grey)}.rep em{font-style:normal;font-size:12px;font-weight:800;color:var(--blue)}
+.rev{background:var(--navy);color:#fff}.rev small{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.05em}
+.rev .big{font-size:40px;font-weight:900}.rev .big span{color:var(--gold)}.rev p{font-size:13px;color:#d7e1ea;margin:0}
+.rev .q{margin-top:12px;background:var(--navy2);border-radius:14px;padding:10px 12px}
+footer{text-align:center;font-size:13px;color:var(--grey);padding:0 20px 40px}
+@media(max-width:520px){.wrap{padding:16px 12px 40px}.card{padding:16px;border-radius:18px}.three b{font-size:20px}.bars{gap:4px}.blbl{gap:4px}.blbl div{font-size:9px}}
+</style>
+</head>
+<body>
+<div class="pv">A private preview made for <b>Haney's Pawn</b>. The numbers are samples to show how it works. <b>The chat with Demian is real.</b></div>
+<nav class="hsteps" aria-label="Your preview"><a href="../"><i>1</i><span class="lg">Your </span>store<span class="lg"> online</span></a><a href="../try/"><i>2</i>Try it<span class="lg"> on your phone</span></a><a class="on" href="./"><i>3</i><span class="lg">Your </span>back end</a></nav>
+<header><div class="w">
+  <div class="brand"><img src="../img/cover.jpg" alt=""><div><b>Haney's Pawn</b><span>Your online store, behind the scenes</span></div></div>
+  <span class="pill">👁 View only · updates on its own</span>
+</div></header>
+
+<div class="wrap">
+  <h1>Here's how your store did online this week</h1>
+  <div class="sub">Sample week · This page would update on its own, every day</div>
+  <div class="cols">
+    <div class="main">
+      <section class="card">
+        <h2>How people found you on Google</h2>
+        <div class="note">From your Google Business Profile</div>
+        <div class="tiles" id="google"></div>
+        <div class="row2">
+          <div><div class="lbl">Calls + directions from Google, last 8 weeks</div><div class="bars" id="bars"></div><div class="blbl" id="blbl"></div></div>
+          <div><div class="lbl">What people searched to find you</div><div class="list" id="searches"></div></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Customers caught on Messenger</h2>
+        <div class="note">Messenger answers right away, shows them the item and gets their name and number</div>
+        <div class="row2" style="margin-top:0">
+          <div class="list" style="gap:12px">
+            <div class="ba" style="background:#fde8ea"><small style="color:#a3162a">BEFORE</small><p>“Please call us at the store.” The customer has to call, and most don't.</p></div>
+            <div class="ba" style="background:var(--okbg)"><small style="color:var(--ok)">NOW</small><p>Answered in under a minute, day or night, and you get their name and number.</p></div>
+            <div class="opt"><small>OPTIONAL · ONLY IF YOU WANT IT</small><p>Holds. Messenger can hold an item, then texts the customer the day before. They reply YES to keep it, or NO and it goes back on sale.</p></div>
+            <div class="three"><div><b style="color:var(--navy)">27</b><span>Messenger chats</span></div><div><b style="color:var(--blue)">11</b><span>Names and numbers saved</span></div><div><b style="color:var(--ok)">5</b><span>Came in to buy</span></div></div>
+          </div>
+          <div class="fb"><div class="top">Messenger · Haney's Pawn · 9:48 PM</div><div class="list" id="fbchat"></div><div class="saved">✓ Lead saved: Dustin · wants the Echo chainsaw · coming Saturday</div></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Messages coming in</h2>
+        <div class="note">Every message from Facebook, Google, eBay and your website, and what happened with it</div>
+        <div class="list" id="msgs"></div>
+      </section>
+
+      <section class="card">
+        <h2>Behind the scenes this week</h2>
+        <div class="note">The marketing and upkeep Demian handles for you</div>
+        <div class="done" id="done"></div>
+      </section>
+    </div>
+
+    <div class="side">
+      <section class="card chat" id="chat">
+        <div class="hd"><div class="av">D</div><div><b>Chat with Demian</b><span>● This chat is real. It comes straight to me.</span></div></div>
+        <div class="log" id="log"></div>
+        <div class="who" id="who"><input id="cname" placeholder="Your name" autocomplete="name" maxlength="60"><input id="ccontact" placeholder="Phone or email" autocomplete="tel" maxlength="80"></div>
+        <form class="send" id="sendf"><textarea id="ctext" placeholder="Message Demian…" maxlength="1500" aria-label="Message Demian"></textarea><button id="cbtn" type="submit">Send</button></form>
+        <div class="fine">I'll text or email you back. You can also reach me on <a href="https://m.me/cmsgulfcoast" target="_blank" rel="noopener">Facebook Messenger</a>.</div>
+      </section>
+
+      <section class="card">
+        <h2 style="margin-bottom:12px">Your reports</h2>
+        <div class="list" id="reports"></div>
+      </section>
+
+      <section class="card rev">
+        <small>YOUR REVIEWS</small>
+        <div class="big">4.7 <span>★★★★★</span></div>
+        <p>3 new this week, every one answered</p>
+        <p class="q">“Clean store, fair prices.” Your reply went up the same day.</p>
+      </section>
+    </div>
+  </div>
+</div>
+<footer>Built for Haney's Pawn by Demian San Martin · Coastal Mississippi Systems · Gulfport, MS</footer>
+<script>window.CSMS_PAGE="Haney's back end";
+var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
+(function(){try{
+  var PAGE=window.CSMS_PAGE||'preview';
+  var q=new URLSearchParams(location.search);
+  if(q.get('me')==='1'){localStorage.setItem('csms_me','1')}
+  if(q.get('me')==='0'){localStorage.removeItem('csms_me')}
+  if(localStorage.getItem('csms_me')==='1')return;
+  var ua0=navigator.userAgent;
+  if(navigator.webdriver||/bot|crawl|spider|slurp|preview|headless|facebookexternalhit|linkedin|lighthouse|pingdom|monitor/i.test(ua0))return;
+  var day=new Date().toISOString().slice(0,10),k='csms_seen_'+PAGE.replace(/\W+/g,'_');
+  if(localStorage.getItem(k)===day)return;
+  if(screen.width>=640&&screen.height<=600)return;
+  var sent=false,evs=['pointerdown','touchstart','keydown','wheel','scroll'],y0=window.scrollY;
+  function go(e){if(sent)return;if(e&&e.type==='scroll'&&(!e.isTrusted||Math.abs(window.scrollY-y0)<150))return;if(e&&e.isTrusted===false)return;sent=true;evs.forEach(function(e){removeEventListener(e,go,true)});window.__csms={sent:true,page:PAGE};
+  localStorage.setItem(k,day);
+  var ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)?'Tablet':(/Mobi|Android|iPhone/i.test(ua)?'Phone':'Computer');
+  var t=new Date().toLocaleString('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  var src=q.get('r')?('Tagged link: '+q.get('r')):(document.referrer?document.referrer:'Direct link (email, text or typed in)');
+  var vk='csms_visits',vn=(parseInt(localStorage.getItem(vk)||'0',10)+1);localStorage.setItem(vk,String(vn));
+  var fs=localStorage.getItem('csms_first')||day;localStorage.setItem('csms_first',fs);
+  var who=vn===1?'First visit from this browser':('Returning visitor: day '+vn+' they have come back (first seen '+fs+')');
+  function send(geo){if(window.__csms&&geo&&geo.city)window.__csms.city=geo.city;fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({access_key:W3K,subject:'Someone opened the '+PAGE+(geo&&geo.city?' ('+geo.city+')':''),from_name:'Preview alert',
+      message:'The '+PAGE+' was just opened.',when:t+' (Central time)',came_from:src,page:location.pathname+(location.hash||''),
+      approx_location:geo?[geo.city,geo.region,geo.country].filter(Boolean).join(', '):'unknown',
+      network:geo&&geo.org?geo.org:'unknown',visitor:who,device:dev,screen:screen.width+'x'+screen.height,language:navigator.language})});}
+  var done=false;function fin(g){if(done)return;done=true;send(g)}
+  setTimeout(function(){fin(null)},4000);
+  fetch('https://ipapi.co/json/').then(function(r){return r.json()}).then(function(j){if(j&&!j.error)fin({city:j.city,region:j.region,country:j.country_name,org:j.org});else throw 0})
+  .catch(function(){fetch('https://ipwho.is/').then(function(r){return r.json()}).then(function(j){fin({city:j.city,region:j.region,country:j.country,org:j.connection&&(j.connection.org||j.connection.isp)})}).catch(function(){fin(null)})});
+  }
+  evs.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});
+}catch(e){}})();
+
+</script>
+<script>/* visit summary: time on page, scroll, sections seen, screens viewed, clicks */
+(function(){try{
+  var t0=Date.now(),maxS=0,seen=[],views=[],clicks=[],done=false;
+  function sc(){var h=document.documentElement,y=(window.pageYOffset||h.scrollTop||0)+innerHeight,p=Math.min(100,Math.round(y/Math.max(h.scrollHeight,1)*100));if(p>maxS)maxS=p}
+  addEventListener('scroll',sc,{passive:true});sc();
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=(e.target.innerText||'').replace(/\s+/g,' ').trim().slice(0,60);if(t&&seen.indexOf(t)<0)seen.push(t)}})},{threshold:0.6});
+    document.querySelectorAll('h2').forEach(function(h){io.observe(h)})}
+  function nm(h){h=(h||'').replace('#','');if(!h)return'Back end';if(h.indexOf('item-')===0){var el=document.querySelector('h1');return'Item: '+((el&&el.innerText)||h.slice(5)).replace(/\s+/g,' ').trim().slice(0,50)}
+    return('#'+h)}
+  function vw(){setTimeout(function(){var n=nm(location.hash);if(views[views.length-1]!==n)views.push(n)},400)}
+  addEventListener('hashchange',vw);vw();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button,[data-cat],[onclick]');if(!a)return;var l=(a.innerText||a.getAttribute('aria-label')||a.getAttribute('href')||'').replace(/\s+/g,' ').trim().slice(0,50);if(l&&clicks.indexOf(l)<0)clicks.push(l)},true);
+  function leave(){report('leave')}
+  function report(kind){var c=window.__csms;if(!c||!c.sent||done)return;if(kind==='leave')done=true;
+    var s=Math.round((Date.now()-t0)/1000),dur=s<60?s+' seconds':Math.floor(s/60)+' min '+(s%60)+' sec';
+    var f=new FormData();f.append('access_key',W3K);
+    f.append('subject',(kind==='leave'?'Visit summary: ':(kind==='15'?'Still reading (15 sec): ':'Still reading (2 min): '))+c.page+(c.city?' ('+c.city+')':'')+', '+dur);
+    f.append('from_name','Preview alert');
+    f.append('message',kind==='leave'?'Someone just left (or switched away from) the '+c.page+'.':'Someone is still on the '+c.page+' right now. This is a live check-in, sent while they read.');
+    f.append('time_on_page',dur);
+    f.append('scrolled',maxS+'% of the page (furthest point)');
+    f.append('screens_viewed',views.join(' > ')||'Back end');
+    f.append('sections_seen',seen.length?seen.join(' | '):'none past the top');
+    f.append('clicked',clicks.length?clicks.join(' | '):'nothing');
+    try{navigator.sendBeacon('https://api.web3forms.com/submit',f)}catch(e){}}
+  addEventListener('pagehide',leave);
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')leave()});
+  var ck={};setInterval(function(){var c=window.__csms;if(!c||!c.sent||done)return;if(!c.t1)c.t1=Date.now();var e=(Date.now()-c.t1)/1000;if(e>=15&&!ck.a){ck.a=1;report('15')}if(e>=120&&!ck.b){ck.b=1;report('120')}},1000);
+}catch(e){}})();
+</script>
+<script>
+(function(){
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function tx(t,c,s){var e=document.createElement(t);if(c)e.className=c;e.textContent=s;return e}
+var G=[['Found you on Google','2,140','+22% vs last week'],['Views on Maps','1,380','+18%'],['Calls from Google','46','+9 vs last week'],['Direction requests','71','+15'],['Website clicks','188','+31%'],['Shopping clicks','87','on 11 items']];
+var g=document.getElementById('google');G.forEach(function(r,i){var d=el('div','tile');d.appendChild(tx('div','k',r[0]));d.appendChild(tx('div','v',r[1]));var n=tx('div','n',r[2]);n.style.color=i===5?'var(--grey)':'var(--ok)';d.appendChild(n);g.appendChild(d)});
+var W=[31,28,35,33,40,44,52,61],L=['Oct 19','Oct 26','Nov 2','Nov 9','Nov 16','Nov 23','Nov 30','Dec 7'],mx=Math.max.apply(null,W);
+var b=document.getElementById('bars'),bl=document.getElementById('blbl');
+W.forEach(function(v,i){var d=tx('div','',String(v));var s=el('span');s.style.height=Math.round(v/mx*100)+'px';s.style.background=i===W.length-1?'var(--red)':'#b8c6dd';d.appendChild(s);b.appendChild(d);bl.appendChild(tx('div','',L[i]))});
+var S=[['pawn shop near me',612],["pawn shop d'iberville",288],['gold buyers near me',174],['pawn shop open now',131],['used tools near me',96]];
+var sr=document.getElementById('searches');S.forEach(function(r){var d=el('div','srch');d.appendChild(tx('span','','“'+r[0]+'”'));d.appendChild(tx('b','',String(r[1])));sr.appendChild(d)});
+var F=[[1,'hey do yall have any chainsaws'],[0,'We do! Echo CS-4910, $189.95. Want to come take a look at it?'],[1,'yeah prob saturday'],[0,"Sounds good. What's your name and best number, so the store can reach you if anything changes?"],[1,'Dustin 228-555-0142'],[0,"Thanks Dustin! We're at 10115 Central Ave in D'Iberville. See you Saturday."]];
+var fb=document.getElementById('fbchat');F.forEach(function(r){var d=el('div','bub '+(r[0]?'me':'them'));d.appendChild(tx('div','',r[1]));fb.appendChild(d)});
+var CH={FB:'#1877F2',G:'#34A853',eB:'#E53238',W:'#0B1B3F'},ST={a:['Answered for you','var(--okbg)','var(--ok)'],y:['Sent to you','#fff3d6','#7a4f00'],d:['Reply drafted, waiting on Demian','#e5ecfa','var(--blue)']};
+var M=[['eB','Bulova buyer','2:14 PM','Asked if the watch ships insured.','d'],['FB','Mike T.','11:40 AM',"Asked the chainsaw price. Got it, said he's coming Saturday.",'a'],['W','Website chat','10:02 AM','Asked about hours and if you buy gold. Got hours and directions.','a'],['G','Google call','Yesterday','Missed call during lunch. Caller got a text back with your hours.','a'],['FB','Karen L.','Yesterday','Wants to sell a diamond ring. Needs a person, so it went to you.','y']];
+var ms=document.getElementById('msgs');M.forEach(function(r){var d=el('div','msg');var c=tx('div','ch',r[0]);c.style.background=CH[r[0]];d.appendChild(c);var x=el('div');x.style.flex='1';var t=el('div','t');t.appendChild(tx('b','',r[1]));t.appendChild(tx('span','',r[2]));x.appendChild(t);x.appendChild(tx('p','',r[3]));var s=ST[r[4]],p=tx('span','st',s[0]);p.style.background=s[1];p.style.color=s[2];x.appendChild(p);d.appendChild(x);ms.appendChild(d)});
+var D=['Ran a Facebook ad for tools, reached 3,200 people nearby','Posted 3 deals to Facebook and Google','Messenger caught 11 new customers','Replied to 3 Google reviews','Set holiday hours on Google','Checked every system, all running','Your 22 counter photos turned into listing drafts for your OK','Flagged 4 items sitting 30+ days, with price ideas'];
+var dn=document.getElementById('done');D.forEach(function(s){var d=el('div','',"<i>✓</i>");d.appendChild(tx('span','',s));dn.appendChild(d)});
+var R=[['Weekly report','Sample week · ready Sunday','Coming'],['Weekly report','The week before','Download'],['Monthly report','Sales, Google, messages, reviews','Download'],['Starting point report','Where things stood on day one','Download']];
+var rp=document.getElementById('reports');R.forEach(function(r){var d=el('div','rep','<div class="pdf">PDF</div>');var x=el('div');x.appendChild(tx('b','',r[0]));x.appendChild(tx('span','',r[1]));d.appendChild(x);d.appendChild(tx('em','',r[2]));rp.appendChild(d)});
+
+/* real chat: each message is emailed to Demian */
+var log=document.getElementById('log'),f=document.getElementById('sendf'),ta=document.getElementById('ctext'),btn=document.getElementById('cbtn'),nm=document.getElementById('cname'),ct=document.getElementById('ccontact'),who=document.getElementById('who');
+var K='csms_haneys_chat',hist=[];
+try{hist=JSON.parse(localStorage.getItem(K)||'[]')||[]}catch(e){hist=[]}
+var me={};try{me=JSON.parse(localStorage.getItem(K+'_who')||'{}')||{}}catch(e){}
+if(me.n)nm.value=me.n;if(me.c)ct.value=me.c;if(me.n&&me.c)who.style.display='none';
+function now(){return new Date().toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
+function bubble(m){var d=el('div','c '+(m.u?'u':'d'));var x=tx('div','',m.t);x.appendChild(tx('small','',(m.u?'You':'Demian')+(m.w?' · '+m.w:'')));d.appendChild(x);log.appendChild(d);log.scrollTop=log.scrollHeight}
+function save(){try{localStorage.setItem(K,JSON.stringify(hist.slice(-60)))}catch(e){}}
+bubble({u:0,t:"Hey, it's Demian. Ask me anything about your store, or send me an idea you'd like built in. This chat comes straight to me."});
+hist.forEach(bubble);
+f.addEventListener('submit',function(e){e.preventDefault();var t=ta.value.trim();if(!t)return;
+  var n=nm.value.trim(),c=ct.value.trim();
+  if(!n||!c){who.style.display='';(n?ct:nm).focus();(n?ct:nm).style.borderColor='var(--red)';return}
+  nm.style.borderColor=ct.style.borderColor='';
+  try{localStorage.setItem(K+'_who',JSON.stringify({n:n,c:c}))}catch(e){}
+  var m={u:1,t:t,w:now()};hist.push(m);save();bubble(m);ta.value='';btn.disabled=true;
+  var first=hist.filter(function(h){return h.u}).length===1;
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({access_key:W3K,subject:"💬 Haney's back-end chat: "+n,from_name:"Haney's chat",name:n,contact:c,message:t,
+      page:location.href,when:new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})+' (Central)'})})
+  .then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;
+    who.style.display='none';
+    if(first){var a={u:0,t:'Got it, '+n.split(' ')[0]+". I'll text or email you back at "+c+'.',w:now()};hist.push(a);save();bubble(a)}
+  }).catch(function(){var a={u:0,t:"That one didn't go through. Try again, or message me on Facebook Messenger.",w:now()};bubble(a)})
+  .then(function(){btn.disabled=false});
+});
+ta.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey&&!/Mobi|Android|iPhone/i.test(navigator.userAgent)){e.preventDefault();f.requestSubmit?f.requestSubmit():f.dispatchEvent(new Event('submit'))}});
+})();
+</script>
+</body>
+</html>
