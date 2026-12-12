@@ -264,13 +264,23 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
       <details class="acc" open><summary>You might also like</summary><div class="pairs2" id="ppairs"></div></details>
       <details class="acc" open><summary>Tell me when one like this comes in</summary><form class="nf" style="margin-top:12px"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></details>
     </div>
-    <div>
-      <div class="bdgs" id="pbdg"></div>
-      <a class="store" href="#ad">Visit the Haney's Pawn store</a>
+    <div class="pright">
+      <nav class="crumbs"><a href="#ad">Haney's Pawn</a><span>›</span><a href="#all" id="pcrumbd" data-cat="">Department</a><span>›</span><b id="pcrumbt"></b></nav>
+      <p class="pbrand" id="pbrand"></p>
       <h1 id="ptitle"></h1>
-      <div class="chipbar"><span><svg viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l3 4v2h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Ships to you</span><span><svg viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v10H4z"/><path d="M9 20v-6h6v6"/></svg>Free pickup at the counter</span></div>
-      <div class="buy"><div id="pprice"></div><div class="ful" style="margin-top:6px" id="pful"></div><div class="row"><button class="btnb" type="button" data-add>Add to cart</button><button class="btnb out" type="button" data-hold>Hold for pickup</button></div></div>
-      <section class="kf"><h2>Key item features</h2><ul id="pfeat"></ul></section>
+      <div class="pmeta"><span class="pst">★★★★<i>★</i></span><span>4.3 store rating · 239 Google reviews</span><span class="pdot">·</span><span id="ptag"></span></div>
+      <div class="bdgs" id="pbdg"></div>
+      <div class="buy2">
+        <div id="pprice"></div>
+        <div class="fopt" id="fopt">
+          <button type="button" class="on" data-f="pick"><b>Pickup today</b><span>Free · 10115 Central Ave, D'Iberville</span></button>
+          <button type="button" data-f="ship" id="fship"><b>Ship to you</b><span>Ships nationwide, packed with care</span></button>
+        </div>
+        <button class="btnp" type="button" data-add>Add to cart</button>
+        <button class="btns" type="button" data-ask>Ask about this item</button>
+        <ul class="trust"><li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Checked at our counter</li><li><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>Secure checkout</li><li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/></svg>Real local store</li></ul>
+      </div>
+      <section class="kf2"><h2>Key item features</h2><ul id="pfeat"></ul></section>
       <details class="acc" open><summary>Specifications</summary><dl id="pspec"></dl></details>
     </div>
   </div>
@@ -855,13 +865,13 @@ const PAIR={bulova:['gold','citizen'],citizen:['bulova','silver'],gold:['bulova'
 function showItem(id){const x=P.find(y=>y.id===id);if(!x)return false;
 $('pgal').className='gal'+(isPhoto(x)?' photo':'');$('pimg').src=src(x);$('pimg').alt=x.t;
 $('pbdg').innerHTML=(P.indexOf(x)<8?'<span>Just out</span>':'')+(CP.includes(x.id)?'<span class="f">Coupon</span>':'')+'<span class="f">Checked in store</span>';
-$('ptitle').textContent=`${x.t}, ${x.s}`;$('pprice').innerHTML=gp(x);$('pbarprice').innerHTML=gp(x);$('pful').innerHTML=fulH(x);
+$('ptitle').textContent=x.t;{let st=document.getElementById('psub');if(!st){st=document.createElement('p');st.id='psub';st.className='psub';$('ptitle').after(st)}st.textContent=x.s||'';}$('pbrand').textContent=(typeof BR!=='undefined'&&BR[x.id])||'';$('pcrumbt').textContent=x.t;$('pcrumbd').textContent=x.d;$('pcrumbd').dataset.cat=x.d;$('ptag').textContent='Tag '+x.sku;{const fs=$('fship');if(fs){fs.hidden=x.id==='mower';}}document.querySelectorAll('#fopt button').forEach(b=>b.classList.toggle('on',b.dataset.f==='pick'));$('pprice').innerHTML=gp(x);$('pbarprice').innerHTML=gp(x);{const pf=$('pful');if(pf)pf.innerHTML=fulH(x);}
 $('pfeat').innerHTML=(FEAT[x.id]||[]).map(f=>`<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span></li>`).join('');
 const SPX={echo:[['Engine','50.2cc 2-stroke'],['Weight','About 10.4 lbs without bar and chain'],['Fuel mix','50:1'],['Chain pitch','.325 in'],['Bar length','Ask at the counter']]};
 $('pspec').innerHTML=[['Brand',BR[x.id]||'See in store'],...(SPX[x.id]||[]),['Condition','Used, checked in store'],['Department',x.d],['Tag #',x.sku],['Shelf',x.sh||'Ask at the counter']].map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('');
 $('ppairs').innerHTML=(PAIR[x.id]||[]).map(pid=>{const y=P.find(z=>z.id===pid);return `<button type="button" data-open="${y.id}"><span><img src="${src(y)}" alt=""></span>${esc(y.t)}</button>`}).join('');
 document.querySelectorAll('#v-item [data-add]').forEach(b=>{b.textContent='Add to cart';b.classList.remove('done')});
-document.querySelectorAll('#v-item [data-hold]').forEach(b=>b.textContent='Hold for pickup');
+
 return true}
 $('backbtn').onclick=()=>{history.length>1?history.back():location.hash='ad'};
 document.addEventListener('click',e=>{const h=e.target.closest('[data-heart]');if(h){e.stopPropagation();h.classList.toggle('on');return}const c=e.target.closest('[data-cat]');if(c){e.preventDefault();e.stopPropagation();cur=c.dataset.cat;if(location.hash.startsWith('#item-')||location.hash==='#plan'||location.hash==='#counter'){location.hash='ad'}grid();setTimeout(()=>$('all').scrollIntoView({behavior:'smooth'}),30);return}const a=e.target.closest('[data-add]');if(a){e.stopPropagation();addCart(a);a.classList.add('done');a.textContent=a.closest('#v-item')?'Added ✓':'✓ Added'}},true);
@@ -884,7 +894,7 @@ if(/pawn|loan|appraise|what.*(worth|pay)|sell you|buy my/.test(t))return{m:"For 
 if(/open|hours|close|saturday|sunday/.test(t))return{m:"We're open Monday to Friday 8:30 to 5:30 and Saturday 8:30 to 2. Closed Sunday. We're at 10115 Central Ave in D'Iberville."};
 if(/tell me when|let me know|notify|text me|comes in/.test(t)){const w=q.trim().replace(/.*(when an?|when|about|for)\s+/i,'').replace(/comes? in.*$/i,'').trim()||'that';return{m:`Got it. I'll text you the moment a <b>${esc(w)}</b> comes in at Haney's, before it goes up on Facebook.`,form:1}}
 const r=find(t);
-if(/still|available|there/.test(t)&&r.length)return{m:`Yes, the <b>${esc(r[0].t)}</b> is still here${r[0].p?', $'+esc(r[0].p):''}. Want me to hold it for pickup?`,items:r.slice(0,1)};
+if(/still|available|there/.test(t)&&r.length)return{m:`Yes, the <b>${esc(r[0].t)}</b> is still here${r[0].p?', $'+esc(r[0].p):''}. Add it to your cart, or come see it at 10115 Central Ave in D'Iberville.`,items:r.slice(0,1)};
 if(r.length){const g=/gift/.test(t);return{m:`${g?'Here are a few gift ideas from our shelves':"Here's what we have right now"}${/under/.test(t)?' in your budget':''}:`,items:r.slice(0,4)}}
 return{m:"I don't see that on the shelf today. Want me to text you when one comes in?",form:1}}
 function render(o){let h=`<p class="msg">${o.m}</p>`;if(o.items)h+=`<div class="mini">${o.items.map(x=>`<button type="button" data-open="${x.id}"><img src="${src(x)}" alt="" style="object-fit:${isPhoto(x)?'cover':'contain'};background:#fff"><span>${esc(x.t)}<em>${esc(price(x))}</em></span></button>`).join('')}</div>`;if(o.form)h+=`<form class="nf"><input placeholder="Your phone number" maxlength="40" aria-label="Phone number"><button class="btn dark" type="submit">Text me</button></form>`;return h}
@@ -1385,5 +1395,66 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
 .h2p .b1{left:18%;top:50px}.h2p .b2{right:6%;top:30px}
 </style>
 <style>.pleft{min-width:0}.pleft .acc{margin-top:18px}.pdp .gal{position:static!important;top:auto!important}.itemw .sside{margin-top:22px}.itemw .itemmain{min-width:0}@media(max-width:1000px){.itemw .sside{margin:0 -20px}}</style>
+<style>
+/* item page: real-store polish */
+#v-item .back{display:none}
+#v-item .pdp{grid-template-columns:1.05fr 1fr;gap:44px;padding:26px 0 120px}
+#v-item .pdp .gal{background:#F5F6F8;border-radius:12px;aspect-ratio:1/1}
+#v-item .pdp .gal.photo{background:#111}
+#v-item .pdp .gal img{border-radius:0}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:#6B7689;margin-bottom:14px}
+.crumbs a{color:#6B7689;text-decoration:none}.crumbs a:hover{color:var(--blue);text-decoration:underline}
+.crumbs b{color:#0E1420;font-weight:600}
+.pbrand{margin:0;font:800 12.5px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+#v-item .pdp h1{font:700 clamp(24px,2.5vw,32px)/1.2 Archivo,sans-serif;letter-spacing:-.02em;margin:6px 0 10px;color:#0E1420}
+.psub{margin:-4px 0 10px;font-size:15.5px;color:#4A5568}
+.pmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13.5px;color:#4A5568;margin-bottom:14px}
+.pst{color:#F5A623;letter-spacing:1px}.pst i{font-style:normal;color:#F5A623;opacity:.35}
+.pdot{color:#C0C7D1}
+#v-item .bdgs{margin-bottom:18px}
+#v-item .bdgs span{font:700 12px Archivo,sans-serif;letter-spacing:.04em;padding:5px 10px;border-radius:20px;border:0;background:#EEF2F8;color:#163B7A}
+#v-item .bdgs span:first-child{background:var(--red);color:#fff}
+.buy2{border:1px solid #E3E7EE;border-radius:14px;padding:22px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);margin-bottom:26px}
+.buy2 .gp{font:800 40px/1 Archivo,sans-serif;color:#0E1420;letter-spacing:-.02em}
+.buy2 .gp sup{font-size:18px;vertical-align:17px;font-weight:700}
+.buy2 .gp.ask{font-size:24px}
+.fopt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 16px}
+.fopt button{text-align:left;background:#fff;border:1.5px solid #D5DBE5;border-radius:10px;padding:12px 14px;cursor:pointer;font-family:Archivo,sans-serif;transition:border-color .15s,box-shadow .15s}
+.fopt button b{display:block;font-size:14.5px;color:#0E1420}
+.fopt button span{display:block;font-size:12.5px;color:#5A6475;margin-top:3px;line-height:1.35}
+.fopt button.on{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue);background:#F5F8FE}
+.fopt button[hidden]{display:none}
+.btnp,.btns{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border-radius:10px;font:800 16px Archivo,sans-serif;cursor:pointer}
+.btnp{background:var(--blue);color:#fff;border:0;box-shadow:0 6px 16px rgba(30,79,163,.28)}
+.btnp:hover{background:#163B7A}
+.btnp.done{background:#17703a}
+.btns{margin-top:10px;background:#fff;color:#0E1420;border:1.5px solid #D5DBE5}
+.btns:hover{border-color:#0E1420}
+.trust{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid #EEF0F4;display:grid;gap:9px}
+.trust li{display:flex;align-items:center;gap:10px;font-size:14px;color:#2D3748;font-weight:600}
+.trust svg{width:18px;height:18px;flex:none;fill:none;stroke:#17703a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kf2 h2,#v-item .acc summary{font:800 19px/1.2 Archivo,sans-serif;letter-spacing:-.01em}
+.kf2 h2{margin:0 0 14px}
+.kf2 ul{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kf2 li{background:#F6F8FB;border-radius:10px;padding:13px 14px 13px 40px;position:relative}
+.kf2 li:before{content:"";position:absolute;left:14px;top:15px;width:16px;height:16px;border-radius:50%;background:#E3F4E8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='%2317703a' stroke-width='3'/%3E%3C/svg%3E") center/11px no-repeat}
+.kf2 li b{display:block;font-size:14.5px;color:#0E1420}.kf2 li span{display:block;font-size:13px;color:#5A6475;margin-top:2px;line-height:1.4}
+#v-item .acc{border-color:#E6E9EF}
+#v-item .acc summary::after{font-size:18px;color:#6B7689}
+#v-item .acc dl{grid-template-columns:150px 1fr;gap:0;border:1px solid #E6E9EF;border-radius:10px;overflow:hidden;font-size:14.5px}
+#v-item .acc dt,#v-item .acc dd{padding:10px 14px;border-bottom:1px solid #EEF0F4}
+#v-item .acc dt{background:#F8FAFC;color:#5A6475}
+#v-item .acc dt:nth-last-of-type(1),#v-item .acc dd:last-child{border-bottom:0}
+#v-item .pairs2 button{border-radius:10px;border-color:#E6E9EF;flex-basis:150px;transition:box-shadow .15s}
+#v-item .pairs2 button:hover{box-shadow:0 6px 16px rgba(16,24,40,.1)}
+#v-item .pairs2 span{background:#F5F6F8;border-radius:8px}
+#v-item .nf input{border-radius:10px}
+#v-item .nf .btn{border-radius:10px}
+@media(max-width:860px){#v-item .pdp{display:flex;flex-direction:column;gap:0;padding-top:14px}.pright,.pleft{display:contents}.crumbs{order:0}.pbrand{order:1}#v-item .pdp h1{order:2;margin-top:4px}.psub{order:3}.pmeta{order:4}#v-item .bdgs{order:5}#v-item .pdp .gal{order:6;margin:0 0 18px}.buy2{order:7}.kf2{order:8}.pright .acc{order:9}.pleft .acc{order:10}.kf2 ul{grid-template-columns:1fr}.fopt{grid-template-columns:1fr}}
+</style>
+<script>
+document.addEventListener('click',e=>{const f=e.target.closest('#fopt button');if(f){document.querySelectorAll('#fopt button').forEach(b=>b.classList.toggle('on',b===f));return}
+const q=e.target.closest('[data-ask]');if(q){const t=(document.getElementById('pcrumbt')||{}).textContent||'this item';const inp=document.getElementById('askq');const fm=document.getElementById('askform');if(inp&&fm){inp.value='Is the '+t+' still available?';window.scrollTo({top:0,behavior:'smooth'});setTimeout(()=>{fm.requestSubmit?fm.requestSubmit():fm.dispatchEvent(new Event('submit',{cancelable:true}))},350)}}});
+</script>
 </body>
 </html>
