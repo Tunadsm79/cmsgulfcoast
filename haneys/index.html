@@ -260,7 +260,10 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
 </style>
 <div class="w shopw itemw"><div class="sslot"></div><div class="itemmain"><button class="back" type="button" id="backbtn">‹ Back to deals</button>
   <div class="pdp">
-    <div class="gal" id="pgal"><img id="pimg" alt=""></div>
+    <div class="pleft"><div class="gal" id="pgal"><img id="pimg" alt=""></div>
+      <details class="acc" open><summary>You might also like</summary><div class="pairs2" id="ppairs"></div></details>
+      <details class="acc" open><summary>Tell me when one like this comes in</summary><form class="nf" style="margin-top:12px"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></details>
+    </div>
     <div>
       <div class="bdgs" id="pbdg"></div>
       <a class="store" href="#ad">Visit the Haney's Pawn store</a>
@@ -269,8 +272,6 @@ header.hd{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40;box
       <div class="buy"><div id="pprice"></div><div class="ful" style="margin-top:6px" id="pful"></div><div class="row"><button class="btnb" type="button" data-add>Add to cart</button><button class="btnb out" type="button" data-hold>Hold for pickup</button></div></div>
       <section class="kf"><h2>Key item features</h2><ul id="pfeat"></ul></section>
       <details class="acc" open><summary>Specifications</summary><dl id="pspec"></dl></details>
-      <details class="acc" open><summary>Pairs well with</summary><div class="pairs2" id="ppairs"></div></details>
-      <details class="acc" open><summary>Tell me when one like this comes in</summary><form class="nf" style="margin-top:12px"><input placeholder="Your phone or email" maxlength="80" aria-label="Phone or email"><button class="btn dark" type="submit">Notify me</button></form></details>
     </div>
   </div>
 </div></div>
@@ -1383,6 +1384,6 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
 .mhero{height:170px}.mhero img{height:130px;bottom:6px}
 .h2p .b1{left:18%;top:50px}.h2p .b2{right:6%;top:30px}
 </style>
-<style>.pdp .gal{position:static!important;top:auto!important}.itemw .sside{margin-top:22px}.itemw .itemmain{min-width:0}@media(max-width:1000px){.itemw .sside{margin:0 -20px}}</style>
+<style>.pleft{min-width:0}.pleft .acc{margin-top:18px}.pdp .gal{position:static!important;top:auto!important}.itemw .sside{margin-top:22px}.itemw .itemmain{min-width:0}@media(max-width:1000px){.itemw .sside{margin:0 -20px}}</style>
 </body>
 </html>
