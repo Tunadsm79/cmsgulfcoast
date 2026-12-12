@@ -54,8 +54,17 @@ h1{margin:0;font-size:clamp(24px,4vw,30px);font-weight:900;color:var(--navy);lin
 .three div{background:var(--soft);border-radius:14px;padding:10px 12px}.three b{display:block;font-size:24px;font-weight:900}.three span{font-size:12px;font-weight:800;color:var(--grey)}
 .fb{background:#f0f2f5;border-radius:22px;padding:12px;display:flex;flex-direction:column;gap:8px}
 .fb .top{font-size:12px;font-weight:800;color:var(--grey);text-align:center}
-.bub{display:flex}.bub div{max-width:82%;border-radius:18px;padding:8px 12px;font-size:13.5px;line-height:1.4}
-.bub.me{justify-content:flex-end}.bub.me div{background:#0084FF;color:#fff}.bub.them div{background:#fff}
+.mcar{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 6px;max-width:100%;scrollbar-width:none}
+.mcar::-webkit-scrollbar{display:none}
+.bub.them .mcar{background:none;padding:2px 0 6px}
+.mcard{flex:0 0 190px;scroll-snap-align:start;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12);display:flex;flex-direction:column}
+.mcard.main{flex-basis:210px;box-shadow:0 0 0 2px #0084FF,0 2px 8px rgba(0,0,0,.12)}
+.mcard img{width:100%;height:120px;object-fit:cover;display:block}
+.mcb{padding:9px 11px 6px}.mcb b{display:block;font-size:13.5px;line-height:1.25}.mcb span{display:block;font-size:11.5px;color:#65676B;margin-top:2px}.mcb em{display:block;font-style:normal;font-weight:800;font-size:15px;margin-top:4px}
+.mbtn2{display:block;border-top:1px solid #E4E6EB;text-align:center;padding:8px;font-size:13px;font-weight:700;color:#0084FF}
+.mhint{font-size:11.5px;color:#65676B;text-align:center;padding:0 10px}
+.bub{display:flex;min-width:0}.bub div{max-width:82%;border-radius:18px;padding:8px 12px;font-size:13.5px;line-height:1.4}
+.bub.them>.mcar{max-width:100%}.bub.me{justify-content:flex-end}.bub.me div{background:#0084FF;color:#fff}.bub.them div{background:#fff}
 .saved{font-size:12px;font-weight:800;color:var(--ok);text-align:center;margin-top:4px}
 .msg{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:10px 12px}
 .ch{flex:none;width:36px;height:36px;border-radius:10px;color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
@@ -273,8 +282,9 @@ var b=document.getElementById('bars'),bl=document.getElementById('blbl');
 W.forEach(function(v,i){var d=tx('div','',String(v));var s=el('span');s.style.height=Math.round(v/mx*100)+'px';s.style.background=i===W.length-1?'var(--red)':'#b8c6dd';d.appendChild(s);b.appendChild(d);bl.appendChild(tx('div','',L[i]))});
 var S=[['pawn shop near me',612],["pawn shop d'iberville",288],['gold buyers near me',174],['pawn shop open now',131],['used tools near me',96]];
 var sr=document.getElementById('searches');S.forEach(function(r){var d=el('div','srch');d.appendChild(tx('span','','“'+r[0]+'”'));d.appendChild(tx('b','',String(r[1])));sr.appendChild(d)});
-var F=[[1,'hey do yall have any chainsaws'],[0,'We do! Echo CS-4910, $189.95. Want to come take a look at it?'],[1,'yeah prob saturday'],[0,"Sounds good. What's your name and best number, so the store can reach you if anything changes?"],[1,'Dustin 228-555-0142'],[0,"Thanks Dustin! We're at 10115 Central Ave in D'Iberville. See you Saturday."]];
-var fb=document.getElementById('fbchat');F.forEach(function(r){var d=el('div','bub '+(r[0]?'me':'them'));d.appendChild(tx('div','',r[1]));fb.appendChild(d)});
+var F=[[1,'hey do yall have any chainsaws'],[0,"Yes we do! Here's what's on the shelf right now:"],['cards'],[1,'the echo. can i come look at it saturday'],[0,"Sure! What's your name and best number, so the store can reach you if anything changes?"],[1,'Dustin 228-555-0142'],[0,"Thanks Dustin! We're at 10115 Central Ave in D'Iberville. See you Saturday."]];
+var CARDS=[{id:'echo',img:'../img/chainsaw.jpg',t:'Echo CS-4910 Gas Chainsaw',s:'50.2cc, checked in store',p:'$189.95',main:1},{id:'bauer',img:'../img/bauer.jpg',t:'Bauer 20V Ratchet Set',s:'Also in tools',p:'$99.95'},{id:'ridgid',img:'../img/ridgid.jpg',t:'Ridgid Cordless Set',s:'Also in tools',p:'$249'}];
+var fb=document.getElementById('fbchat');F.forEach(function(r){if(r[0]==='cards'){var row=el('div','mcar');CARDS.forEach(function(c){var k=el('div','mcard'+(c.main?' main':''));var im=document.createElement('img');im.src=c.img;im.alt='';k.appendChild(im);var b=el('div','mcb');b.appendChild(tx('b','',c.t));b.appendChild(tx('span','',c.s));b.appendChild(tx('em','',c.p));k.appendChild(b);var va=tx('a','mbtn2','View item');va.href='../#item-'+c.id;k.appendChild(va);if(c.main)k.appendChild(tx('a','mbtn2','Ask about this one'));row.appendChild(k)});var wrap=el('div','bub them');wrap.appendChild(row);fb.appendChild(wrap);var hint=tx('div','mhint',"Taps open the item page in Haney's store. When more chainsaws come in, they show up here too.");fb.appendChild(hint);return}var d=el('div','bub '+(r[0]?'me':'them'));d.appendChild(tx('div','',r[1]));fb.appendChild(d)});
 var CH={FB:'#1877F2',G:'#34A853',eB:'#E53238',W:'#0B1B3F'},ST={a:['Answered for you','var(--okbg)','var(--ok)'],y:['Sent to you','#fff3d6','#7a4f00'],d:['Reply drafted, waiting on Demian','#e5ecfa','var(--blue)']};
 var M=[['eB','Bulova buyer','2:14 PM','Asked if the watch ships insured.','d'],['FB','Mike T.','11:40 AM',"Asked the chainsaw price. Got it, said he's coming Saturday.",'a'],['W','Website chat','10:02 AM','Asked about hours and if you buy gold. Got hours and directions.','a'],['G','Google call','Yesterday','Missed call during lunch. Caller got a text back with your hours.','a'],['FB','Karen L.','Yesterday','Wants to sell a diamond ring. Needs a person, so it went to you.','y']];
 var ms=document.getElementById('msgs');M.forEach(function(r){var d=el('div','msg');var c=tx('div','ch',r[0]);c.style.background=CH[r[0]];d.appendChild(c);var x=el('div');x.style.flex='1';var t=el('div','t');t.appendChild(tx('b','',r[1]));t.appendChild(tx('span','',r[2]));x.appendChild(t);x.appendChild(tx('p','',r[3]));var s=ST[r[4]],p=tx('span','st',s[0]);p.style.background=s[1];p.style.color=s[2];x.appendChild(p);d.appendChild(x);ms.appendChild(d)});
