@@ -26,6 +26,9 @@ button{font:inherit;border:0;cursor:pointer}
 .top{background:var(--navy);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 12px;display:flex;align-items:center;justify-content:space-between;flex:none}
 .logo{background:var(--red);color:#fff;font-weight:900;font-size:18px;padding:3px 9px;border:2px solid #fff;letter-spacing:.02em}
 .top b{font-size:13px;font-weight:600;color:#c9d4ea}
+.backl{color:#fff;text-decoration:none;font-size:14px;font-weight:800;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:10px;background:rgba(255,255,255,.12)}
+.hguide.hguide{display:none}
+@media(min-width:900px) and (hover:hover){.hguide.hguide{display:flex;position:fixed;top:0;left:0;right:0;z-index:50}body{padding-top:90px!important}.app{height:min(840px,calc(100vh - 110px))!important}}
 .demo{background:var(--gold);color:var(--navy);font-size:12.5px;font-weight:800;text-align:center;padding:7px 12px;flex:none}
 .scr{display:none;flex:1;flex-direction:column;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:110px}
 .scr.on{display:flex}.scr>*{flex-shrink:0}
@@ -119,13 +122,24 @@ h2{font-size:23px;font-weight:900;padding:18px 16px 4px;letter-spacing:-.01em}
 </style>
 </head>
 <body>
+<style>
+.hguide{background:#fff;border-bottom:1px solid #dde3ea;display:flex;align-items:center;gap:4px;padding:6px 12px;overflow-x:auto;scrollbar-width:none;font-family:Archivo,system-ui,sans-serif}
+.hguide::-webkit-scrollbar{display:none}
+.hguide .gl{flex:none;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5A6475;padding:0 8px 0 4px;line-height:1.2}
+.hguide a{flex:none;display:flex;flex-direction:column;justify-content:center;min-height:46px;padding:5px 12px;border-radius:12px;text-decoration:none;color:#0B1B3F;line-height:1.15}
+.hguide a b{font-size:14px;font-weight:800}.hguide a small{font-size:11.5px;font-weight:600;color:#5A6475}
+.hguide a:hover{background:#EEF2F8}
+.hguide a.on{background:#0B1B3F;color:#fff}.hguide a.on small{color:#E2B33C}
+@media(min-width:1000px){.hguide{justify-content:center}}
+@media(max-width:700px){.hguide .gl{display:none}.hguide a small{display:none}.hguide a{min-height:44px;padding:0 11px}.hguide a b{font-size:13.5px}}
+</style><nav class="hguide" id="hguide" aria-label="Your preview"><span class="gl">Your preview,<br>5 parts</span><a href="../#ad" data-g="ad"><b>What customers see</b><small>Your online store</small></a><a href="../#counter" data-g="counter"><b>Your back office</b><small>Inventory and counter</small></a><a href="../try/" data-g="try" class="on"><b>Try the camera</b><small>Snap items, watch them list</small></a><a href="../backend/" data-g="backend"><b>Your reports & chat</b><small>Google, Messenger, chat with me</small></a><a href="../#plan" data-g="plan"><b>Your plan</b><small>Price and what you get</small></a></nav>
 <div class="side">
   <h1>Snap them all. <span>The listings write themselves.</span></h1>
   <p>Take your photos like you always do. While you're still snapping, each one is being processed into a listing, and they all wait for your OK.</p>
   <p>Made for Haney's Pawn. Open it on your phone and try it at the counter. It's a demo, so nothing gets saved or posted.</p>
 </div>
 <div class="app">
-  <div class="top"><span class="logo">HANEY'S</span><b>Counter phone</b></div>
+  <div class="top"><span class="logo">HANEY'S</span><a href="../" id="backlnk" class="backl">← Back</a></div>
   <div class="demo">Demo made for Haney's Pawn · nothing is saved or posted</div>
 
   <!-- 1 camera -->
@@ -307,6 +321,7 @@ function startDone(){if(dt)return;saveForBO();var n=work.length;$('dcount').text
   var P=$('dpost');P.innerHTML='';var places=CH.filter(function(c){return work.some(function(w){return w.ch.indexOf(c)>=0})});
   places.forEach(function(c){var cnt=work.filter(function(w){return w.ch.indexOf(c)>=0}).length;var d=document.createElement('div');d.innerHTML=c+' <span>'+cnt+' listing'+(cnt>1?'s':'')+'…</span>';P.appendChild(d)});
   var k=0,sp=P.querySelectorAll('span');dt=setInterval(function(){if(k<sp.length){sp[k].className='ok';sp[k].textContent='✓ '+sp[k].textContent.replace('…','')+' (demo)';k++}else{clearInterval(dt);dt=null;$('dline').textContent=(n===1?'item':'items')+' out, everywhere, in one go';$('dcard').style.display='block'}},550)}
+$('backlnk').onclick=function(e){try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}};
 $('tobo').onclick=function(){try{localStorage.setItem('csms_haneys_jump','1')}catch(e){}};
 $('again').onclick=function(e){e.preventDefault();location.href=location.pathname+location.search};
 route();
