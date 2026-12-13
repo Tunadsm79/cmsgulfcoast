@@ -973,3 +973,8 @@ nav.top .links a.tx{white-space:nowrap}
 .hero2 .stage3 .shot{display:block!important}
 .s3{right:auto;left:8%}
 @media(max-width:560px){.logo .slogan{display:none}}
+.turn{transform:perspective(2000px) rotateY(-12deg) rotateX(4deg)!important;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.stage3{perspective:none!important}
+.stage3:hover .turn{transform:perspective(2000px) rotateY(-5deg) rotateX(2deg)!important}
+.turn img{image-rendering:auto}
+@media(max-width:980px){.turn{transform:perspective(2000px) rotateY(-7deg) rotateX(3deg)!important}}
