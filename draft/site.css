@@ -1528,3 +1528,46 @@ nav.top .logo .slogan{display:block!important;margin-top:4px;font:700 9.5px/1 va
 .hd-ai sup,.hd-ai .cite i{font:700 9.5px/1 'Figtree',sans-serif;background:#E1E5EA;color:#0B2230;border-radius:999px;padding:2px 5px;font-style:normal}
 .hd-ai .cite{display:inline-flex;gap:6px;align-items:center;font-size:11.5px;color:#4D5156;background:#fff;border:1px solid #E1E5EA;border-radius:999px;padding:4px 9px;justify-self:start}
 @media(max-width:900px){.hd-body{grid-template-columns:minmax(0,1fr)!important}.hd-left{border-right:0;border-bottom:1px solid #ECE8DF}.hd-seen{grid-template-columns:minmax(0,1fr)}.hd-log{display:none}}
+
+/* step 2: keep the text in view next to the tall mock-up */
+.hw-rg{align-items:start!important}
+.hw-rt{position:sticky;top:96px}
+@media(max-width:900px){.hw-rt{position:static}}
+/* step 3: live product page */
+.hw-live{background:#FAF8F3;border-bottom:1px solid var(--line)}
+.hw-lhd{max-width:760px}
+.hw-lhd h2{margin:12px 0 10px!important;font-size:clamp(32px,3.6vw,46px)!important;line-height:1!important}
+.hw-lhd p{font-size:17.5px;color:var(--body);margin:0 0 22px}
+.hw-pdp{background:#fff;border:1px solid #DCD7CC;border-radius:16px;overflow:hidden;box-shadow:0 24px 50px rgba(11,34,48,.12);font-family:'Figtree',sans-serif}
+.pd-bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#EEF0F2;border-bottom:1px solid #DDE1E5}
+.pd-bar .hd-dots i{background:#C5CBD1}
+.pd-url{flex:1;background:#fff;border-radius:999px;padding:6px 12px;font-size:12.5px;color:#4D5156;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pd-bar em{font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#5A6B72}
+.pd-nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:14px 22px;border-bottom:1px solid #ECE8DF;font-size:14px;color:#34505B}
+.pd-nav b{font:700 20px/1 var(--hd);color:#0B2230;margin-right:10px}.pd-nav i{margin-left:auto;font-style:normal;font-weight:600}
+.pd-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding:26px}
+.pd-main{border:1px solid #ECE8DF;border-radius:12px;aspect-ratio:1/1;display:grid;place-items:center;background:#fff}
+.pd-main img{max-height:88%;max-width:70%;object-fit:contain}
+.pd-th{display:flex;gap:10px;margin-top:10px}
+.pd-th span{width:64px;height:64px;border:1px solid #ECE8DF;border-radius:8px;overflow:hidden;display:grid;place-items:center;background:#fff}
+.pd-th span.on{box-shadow:0 0 0 2px #1F6F66}
+.pd-th img{width:100%;height:100%;object-fit:cover}.pd-th span.on img{object-fit:contain}
+.pd-crumb{font-size:12.5px;color:#5A6B72;margin:0 0 8px}
+.pd-info h3{margin:0 0 10px!important;font:700 28px/1.1 var(--hd)!important;color:#0B2230}
+.pd-price{display:flex;align-items:baseline;gap:14px;margin-bottom:10px}
+.pd-price b{font:700 36px/1 var(--hd);color:#0B2230}
+.pd-stock{font-size:13px;font-weight:700;color:#1F6F66}
+.pd-sum{font-size:15px;color:#34505B;margin:0 0 16px}
+.pd-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.pd-btns span{text-align:center;padding:14px;border-radius:10px;font-weight:700;font-size:15px}
+.pd-cart{border:2px solid #0B2230;color:#0B2230}.pd-buy{background:#1F6F66;color:#fff}
+.pd-trust{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pd-trust span{font-size:12.5px;font-weight:700;color:#1F6F66;background:#DCEFEA;padding:6px 10px;border-radius:999px}
+.pd-trust span::before{content:"\2713  "}
+.pd-spec{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:14px}
+.pd-spec th,.pd-spec td{text-align:left;padding:8px 0;border-bottom:1px solid #ECE8DF}
+.pd-spec th{color:#5A6B72;font-weight:600;width:34%}
+.pd-cs{font-size:14px;font-weight:600;color:#1F6F66;margin:0}
+.hw-also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;font-size:15px;color:var(--body)}
+.hw-also b{background:#fff;border:1px solid #DCD7CC;border-radius:999px;padding:7px 14px;font-size:14px;color:#0B2230}
+@media(max-width:900px){.pd-body{grid-template-columns:minmax(0,1fr);padding:16px}.pd-nav span{display:none}}
