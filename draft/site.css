@@ -1054,3 +1054,10 @@ nav.top .links a.tx{white-space:nowrap}
 .dc em{font:700 16px/1 'Barlow Condensed',sans-serif;font-style:normal;color:#0F2238;background:#F6F3EC;padding:4px 6px;border-radius:6px}
 .dyou{align-self:flex-start;background:#F3E7D3;color:#9A5B12;font:600 11px/1 'Barlow',sans-serif;padding:5px 9px;border-radius:6px}
 .cam{width:150px;aspect-ratio:auto}.cdone{white-space:nowrap;padding:6px 7px}.cbar{padding:0 9px}
+.cam{background:#1d1d1d}
+.cam img{top:40px;bottom:auto;left:0;right:0;width:100%;height:190px;object-fit:cover;object-position:center 55%}
+.cb.tl{top:44px;left:10px}.cb.tr{top:44px;right:10px}.cb.bl{top:210px;left:10px}.cb.br{top:210px;right:10px}
+.cpill{top:9px}
+.draft{max-width:215px;margin:0 auto}
+.draft img{height:96px;object-fit:cover;object-position:center 45%}
+.dt{font-size:16px}
