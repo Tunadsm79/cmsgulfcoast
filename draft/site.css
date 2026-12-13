@@ -1294,3 +1294,7 @@ nav.top .logo .slogan{display:block!important;margin-top:4px;font:700 9.5px/1 va
 @media(prefers-reduced-motion:reduce){.logo .wv1,.logo .wv2,.logo .sun{animation:none}}
 @media(max-width:560px){nav.top .logo{gap:8px}nav.top .logo .mark{width:38px!important;height:38px!important}nav.top .logo .name,nav.top .logo .sys,nav.top .lt .name,nav.top .lt .sys{font-size:16px!important}nav.top .lt .slogan{font-size:7.5px!important;margin-top:3px}}
 @media(max-width:560px){nav.top .logo .lt .slogan{font-size:7px!important;letter-spacing:.07em!important}nav.top .logo{margin-right:8px}}
+
+.logo .boat{transform-box:fill-box;transform-origin:50% 100%;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(1.4px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.logo .boat{animation:none}}
