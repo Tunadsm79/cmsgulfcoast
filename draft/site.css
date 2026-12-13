@@ -1035,3 +1035,21 @@ nav.top .links a.tx{white-space:nowrap}
 .hsteps li:nth-child(4) .hv{height:186px}.hsteps li:nth-child(4) .hv.sc img{height:180px}
 .lg{padding:8px 10px}.lg em{font-size:15px;white-space:nowrap}
 .lg svg{width:30px;height:30px}
+.cam{position:relative;height:300px;aspect-ratio:9/18.5;border:7px solid #0F2238;border-radius:28px;overflow:hidden;background:#000;box-shadow:0 16px 34px rgba(15,34,56,.25)}
+.cam img{position:absolute;inset:0;width:100%;height:84%;object-fit:cover;object-position:center 45%}
+.cpill{position:absolute;top:10px;left:50%;transform:translateX(-50%);white-space:nowrap;background:rgba(15,34,56,.9);color:#fff;font:600 10.5px/1 'Barlow',sans-serif;padding:6px 10px;border-radius:999px}
+.cb{position:absolute;width:20px;height:20px;border:3px solid #fff}
+.cb.tl{top:52px;left:16px;border-right:0;border-bottom:0}.cb.tr{top:52px;right:16px;border-left:0;border-bottom:0}
+.cb.bl{top:200px;left:16px;border-right:0;border-top:0}.cb.br{top:200px;right:16px;border-left:0;border-top:0}
+.cbar{position:absolute;left:0;right:0;bottom:0;height:16%;background:#000;display:flex;align-items:center;justify-content:space-between;padding:0 12px}
+.cth{width:24px;height:24px;border-radius:5px;background:#6b5a44;border:2px solid #fff}.csh{width:32px;height:32px;border-radius:50%;border:3px solid #fff;box-shadow:inset 0 0 0 3px #000,inset 0 0 0 20px #fff}
+.cdone{background:#E3B341;color:#111;font:700 9.5px/1 'Barlow',sans-serif;padding:6px 8px;border-radius:999px}
+.draft{width:100%;max-width:250px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 16px 34px rgba(15,34,56,.18);transform:rotate(-2deg)}
+.draft img{display:block;width:100%;height:130px;object-fit:cover;object-position:center 60%}
+.dbody{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.dk{font:600 10px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#1F6F66}
+.dt{font:700 17px/1.1 'Barlow Condensed',sans-serif;color:#0F2238}
+.did{align-self:flex-start;background:#DCEBE7;color:#1F6F66;font-size:11px;padding:3px 8px;border-radius:999px}
+.dc{display:flex;align-items:center;gap:6px;font-size:11px;color:#4a5a6a}.dc span{margin-right:auto}
+.dc em{font:700 16px/1 'Barlow Condensed',sans-serif;font-style:normal;color:#0F2238;background:#F6F3EC;padding:4px 6px;border-radius:6px}
+.dyou{align-self:flex-start;background:#F3E7D3;color:#9A5B12;font:600 11px/1 'Barlow',sans-serif;padding:5px 9px;border-radius:6px}
