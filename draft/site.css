@@ -1025,3 +1025,13 @@ nav.top .links a.tx{white-space:nowrap}
 .hmore{margin:30px 0 0}
 @media(max-width:980px){.hsteps{grid-template-columns:1fr 1fr;gap:34px 20px}.hsteps::before{display:none}.hv{height:250px}.hv.ph img{height:250px}.hv.sc img{height:190px}}
 @media(max-width:560px){.hsteps{grid-template-columns:1fr}.hv{height:280px}.hv.ph img{height:280px}.hv.sc img{height:220px}}
+.hv.sc.tall img{height:300px;width:auto;max-width:100%;object-fit:contain;transform:rotate(-2deg)}
+.chips{display:none}
+.hsteps li:nth-child(4) .hv{height:210px;margin-bottom:0}.hsteps li:nth-child(4) .hv.sc img{height:200px}
+.logos{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin:0 0 14px}
+.lg{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 11px;box-shadow:0 6px 16px rgba(15,34,56,.08)}
+.lg svg{width:28px;height:28px;flex:none}.lg em{font:700 16px/1 'Barlow Condensed',sans-serif;font-style:normal;color:#0F2238;letter-spacing:.02em}
+@media(max-width:980px){.hsteps li:nth-child(4) .hv{height:180px}.hsteps li:nth-child(4) .hv.sc img{height:170px}}
+.hsteps li:nth-child(4) .hv{height:186px}.hsteps li:nth-child(4) .hv.sc img{height:180px}
+.lg{padding:8px 10px}.lg em{font-size:15px;white-space:nowrap}
+.lg svg{width:30px;height:30px}
