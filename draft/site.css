@@ -1265,3 +1265,14 @@ nav.top .links a.tx{white-space:nowrap}
 .t2card .rather{text-align:center;font-size:14px;margin:6px 0 0}
 @media(max-width:900px){.t2{grid-template-columns:1fr;gap:32px}.t2steps{grid-template-columns:1fr}}
 .t2av{color:#F2C25C;font:700 22px/1 'Barlow Condensed',sans-serif;letter-spacing:.02em;box-shadow:0 0 0 3px #DCEBE7}
+.plq{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.plq span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #DCE7E3;color:#0F2238;font:600 13px/1 'Barlow',sans-serif;padding:7px 11px;border-radius:999px;box-shadow:0 3px 8px rgba(15,34,56,.05)}
+.plq i{font-style:normal;width:16px;height:16px;border-radius:50%;background:#1F6F66;color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center}
+.plq.sm{margin:12px 0 4px}
+.watch .ck-dot{position:relative;width:12px;height:12px;animation:ckb 2.4s ease-in-out infinite}
+.watch .ck-dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#7CF0D6;animation:ckr 2.4s ease-out infinite}
+@keyframes ckb{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes ckr{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.8);opacity:0}}
+.ck-live{font:600 12px/1 'Barlow',sans-serif;color:#C9F1E7;background:rgba(255,255,255,.12);padding:5px 9px;border-radius:999px;margin-left:6px}
+.watch .ck-h small{margin-left:auto}
+@media(prefers-reduced-motion:reduce){.watch .ck-dot,.watch .ck-dot::after{animation:none}}
