@@ -1276,3 +1276,21 @@ nav.top .links a.tx{white-space:nowrap}
 .ck-live{font:600 12px/1 'Barlow',sans-serif;color:#C9F1E7;background:rgba(255,255,255,.12);padding:5px 9px;border-radius:999px;margin-left:6px}
 .watch .ck-h small{margin-left:auto}
 @media(prefers-reduced-motion:reduce){.watch .ck-dot,.watch .ck-dot::after{animation:none}}
+
+/* logo lockup v3 */
+nav.top .logo{display:flex;align-items:center;gap:11px}
+nav.top .logo .mark{width:50px!important;height:50px!important;animation:none!important;overflow:visible}
+nav.top .logo .lt{display:flex!important;flex-direction:column;align-items:flex-start;gap:0}
+nav.top .logo .nm{display:flex!important;flex-direction:column;align-items:flex-start;line-height:.92}
+nav.top .logo .name,nav.top .logo .sys{font:700 21px/.95 var(--hd)!important;margin:0!important;padding:0!important;letter-spacing:.01em!important;text-indent:0}
+nav.top .logo .sys{color:var(--green)!important}
+nav.top .logo .slogan{display:block!important;margin-top:4px;font:700 9.5px/1 var(--mono)!important;letter-spacing:.14em;text-transform:uppercase;color:#B8322A!important;white-space:nowrap}
+.logo .wv1{animation:wv 5s linear infinite}
+.logo .wv2{animation:wv2 8s linear infinite}
+.logo .sun{animation:sun 6s ease-in-out infinite}
+@keyframes wv{to{transform:translateX(32px)}}
+@keyframes wv2{to{transform:translateX(-40px)}}
+@keyframes sun{0%,100%{transform:translateY(1.5px)}50%{transform:translateY(-1.5px)}}
+@media(prefers-reduced-motion:reduce){.logo .wv1,.logo .wv2,.logo .sun{animation:none}}
+@media(max-width:560px){nav.top .logo{gap:8px}nav.top .logo .mark{width:38px!important;height:38px!important}nav.top .logo .name,nav.top .logo .sys,nav.top .lt .name,nav.top .lt .sys{font-size:16px!important}nav.top .lt .slogan{font-size:7.5px!important;margin-top:3px}}
+@media(max-width:560px){nav.top .logo .lt .slogan{font-size:7px!important;letter-spacing:.07em!important}nav.top .logo{margin-right:8px}}
