@@ -1053,3 +1053,4 @@ nav.top .links a.tx{white-space:nowrap}
 .dc{display:flex;align-items:center;gap:6px;font-size:11px;color:#4a5a6a}.dc span{margin-right:auto}
 .dc em{font:700 16px/1 'Barlow Condensed',sans-serif;font-style:normal;color:#0F2238;background:#F6F3EC;padding:4px 6px;border-radius:6px}
 .dyou{align-self:flex-start;background:#F3E7D3;color:#9A5B12;font:600 11px/1 'Barlow',sans-serif;padding:5px 9px;border-radius:6px}
+.cam{width:150px;aspect-ratio:auto}.cdone{white-space:nowrap;padding:6px 7px}.cbar{padding:0 9px}
