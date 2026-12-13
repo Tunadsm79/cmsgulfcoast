@@ -1123,3 +1123,9 @@ nav.top .links a.tx{white-space:nowrap}
 .dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
 .dt{width:10px;height:10px;border-radius:50%;border:0;background:#c9d3d0;padding:0;cursor:pointer}.dt.on{background:#1F6F66;width:26px;border-radius:6px}
 .dt::after{content:"";display:block;margin:-17px;width:44px;height:44px}
+#dashboard .lbls{display:grid!important;grid-template-columns:1fr 1fr;gap:10px 20px;margin:20px 0 0!important;padding:0;list-style:none}
+#dashboard .lbls li{border:0!important;background:none!important;box-shadow:none!important;padding:0 0 0 26px!important;margin:0!important;min-height:0!important;font:600 15.5px/1.35 'Barlow',sans-serif;color:#0F2238;position:relative}
+#dashboard .lbls li em{display:none}
+#dashboard .lbls li::before{content:"\2713";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#DCEBE7;color:#1F6F66;font-size:12px;font-weight:800;display:grid;place-items:center}
+#dashboard .dash2{align-items:center}
+@media(max-width:560px){#dashboard .lbls{grid-template-columns:1fr}}
