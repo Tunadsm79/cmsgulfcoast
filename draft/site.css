@@ -1161,3 +1161,16 @@ nav.top .links a.tx{white-space:nowrap}
 @media(max-width:900px){.watch .wall{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){.watch .scan,.watch .rec{animation:none}}
 .watch .scan{background:linear-gradient(180deg,transparent,rgba(124,201,188,.07) 50%,transparent)}
+/* light, still version of the watched section */
+.watch{background:#F4F1EA!important;color:#0F2238!important}
+.watch h2{color:#0F2238!important}.watch .sub{color:#33424F!important}
+.watch .wall{opacity:.16!important;transform:none!important;filter:grayscale(.35)}
+.watch .mon{border-color:#c9d3d0!important;background:#fff!important}
+.watch .rec,.watch .scan{display:none!important}
+.watch::before{background:linear-gradient(90deg,rgba(244,241,234,.97) 0%,rgba(244,241,234,.9) 45%,rgba(244,241,234,.55) 100%)!important}
+.watch .zones{border-top-color:#DDD6C8!important}
+.watch .zones li{border-bottom-color:#DDD6C8!important}
+.watch .zones b{color:#0F2238!important}.watch .zones span{color:#4a5a6a!important}
+.watch .zones em{color:#1F6F66!important;background:#DCEBE7!important;border-color:#BFDCD5!important}
+.watch .zones em::before{background:#1F6F66!important}
+.watch .chk{box-shadow:0 20px 44px rgba(15,34,56,.16)!important;border:1px solid #E7E2D8}
