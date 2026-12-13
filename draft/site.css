@@ -1298,3 +1298,7 @@ nav.top .logo .slogan{display:block!important;margin-top:4px;font:700 9.5px/1 va
 .logo .boat{transform-box:fill-box;transform-origin:50% 100%;animation:bob 3.2s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(1.4px) rotate(4deg)}}
 @media(prefers-reduced-motion:reduce){.logo .boat{animation:none}}
+
+.t2av{position:relative;background:#DCEFEA!important;overflow:visible}
+.t2av svg{width:56px!important;height:56px!important;border-radius:50%}
+.t2on{position:absolute;right:1px;bottom:2px;width:13px;height:13px;border-radius:50%;background:#2FBF71;border:2.5px solid #fff}
