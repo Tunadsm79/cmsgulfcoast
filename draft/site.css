@@ -1571,3 +1571,25 @@ nav.top .logo .slogan{display:block!important;margin-top:4px;font:700 9.5px/1 va
 .hw-also{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;font-size:15px;color:var(--body)}
 .hw-also b{background:#fff;border:1px solid #DCD7CC;border-radius:999px;padding:7px 14px;font-size:14px;color:#0B2230}
 @media(max-width:900px){.pd-body{grid-template-columns:minmax(0,1fr);padding:16px}.pd-nav span{display:none}}
+
+/* nikon showcase */
+.hw-scr,.hw-scr>img{background:#EEEEEC!important}
+.hw-scr>img{padding:16% 6% 24%!important;object-fit:contain!important}
+.hd-item img{background:#EEEEEC!important}
+.pd-main{background:#F2F2F0!important}.pd-main img{max-width:78%!important;max-height:92%!important}
+.pd-why{margin-top:14px;border:1px solid #ECE8DF;border-radius:12px;padding:14px 16px;background:#FAF8F3}
+.pd-why b{font:700 15px/1.2 'Figtree',sans-serif;color:#0B2230}
+.pd-why ul{margin:8px 0 0;padding-left:18px;display:grid;gap:5px;font-size:13.5px;color:#34505B}
+.pd-tabs{display:flex;gap:18px;border-bottom:1px solid #ECE8DF;margin-bottom:4px}
+.pd-tabs b{font-size:13.5px;color:#5A6B72;padding:8px 0;font-weight:600}.pd-tabs b.on{color:#0B2230;box-shadow:inset 0 -2px #1F6F66}
+.pd-faq{margin:6px 0 14px}.pd-faq>b{font-size:14px;color:#0B2230}
+.pd-faq details{border-bottom:1px solid #ECE8DF;padding:8px 0}.pd-faq summary{font-size:13.5px;font-weight:600;cursor:pointer;color:#0B2230}
+.pd-faq p{margin:6px 0 0;font-size:13.5px;color:#34505B}
+.pd-rel{border-top:1px solid #ECE8DF;padding:20px 26px 24px}
+.pd-rel>b{font:700 20px/1 var(--hd);color:#0B2230}
+.rlg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}
+.rl{display:grid;gap:4px;text-decoration:none}
+.rl span{aspect-ratio:1/1;border:1px solid #ECE8DF;border-radius:10px;overflow:hidden;background:#F2F2F0}
+.rl img{width:100%;height:100%;object-fit:cover}
+.rl b{font-size:13.5px;color:#0B2230;font-weight:600}.rl i{font-style:normal;font-weight:800;color:#0B2230;font-size:14px}
+@media(max-width:900px){.rlg{grid-template-columns:repeat(2,minmax(0,1fr))}.pd-rel{padding:16px}}
