@@ -1499,3 +1499,4 @@ nav.top .logo .slogan{display:block!important;margin-top:4px;font:700 9.5px/1 va
 .hd-side{display:grid;gap:10px;align-content:space-between;border:1px solid #ECE8DF;border-radius:12px;padding:12px}
 .hd-item img{object-fit:cover;object-position:center}
 @media(max-width:900px){.hd-two{grid-template-columns:minmax(0,1fr)}}
+.hw-scr{background:#000}.hw-scr>img{box-sizing:border-box;object-fit:contain!important;padding:19% 14% 27%;background:#000}
