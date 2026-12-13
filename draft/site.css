@@ -1191,3 +1191,10 @@ nav.top .links a.tx{white-space:nowrap}
 .watch .ck-h b{color:#fff;font-size:22px}.watch .ck-h small{color:#DCEBE7}
 .watch .ck-dot{background:#7CF0D6;box-shadow:0 0 0 4px rgba(124,240,214,.3)}
 .sup .sup-i{display:grid!important;place-items:center;margin:0!important}
+.watch .sub{margin-bottom:8px!important}
+.watch .zones{border-top:0!important}
+.watch .sup{background:#1F6F66!important;border:0!important;box-shadow:0 0 0 6px rgba(31,111,102,.14),0 22px 44px rgba(15,34,56,.2)!important;padding:18px 20px!important}
+.watch .sup b{color:#fff!important;font-size:21px!important}
+.watch .sup span{color:#DCEBE7!important}
+.watch .sup .sup-i{background:#fff!important}.watch .sup .sup-i path{fill:#1F6F66}
+.sup-b{display:inline-block;margin-top:10px;background:#fff;color:#1F6F66;font:700 14px/1 'Barlow',sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none}
