@@ -998,3 +998,10 @@ nav.top .links a.tx{white-space:nowrap}
 .reelh{margin:0;font-size:28px}
 @media(max-width:560px){nav.top .lt{font-size:15px!important;line-height:1.05}nav.top .lt *{font-size:15px!important}nav.top .mark{width:34px!important;height:34px!important}}
 .s3{bottom:-4px}
+.rc{width:auto}.rc .shot{height:300px;background:#fff}.rc img{height:300px!important;width:auto!important;max-width:none}
+@media(max-width:980px){.rc .shot,.rc img{height:220px!important}}
+.rc .shot{height:320px;overflow:hidden;border-radius:12px}.rc img{height:auto!important;width:auto!important;max-height:none}
+.rc:not(.ph) .shot{width:520px}.rc:not(.ph) img{width:520px!important;height:auto!important}
+.rc.ph .shot{width:158px;height:320px;border:7px solid #0F2238;border-radius:28px;box-shadow:0 14px 30px rgba(15,34,56,.22)}.rc.ph img{width:144px!important;height:auto!important}
+.row{align-items:flex-end;animation-duration:110s}
+@media(max-width:980px){.rc .shot{height:240px!important}.rc:not(.ph) .shot,.rc:not(.ph) img{width:390px!important}.rc.ph .shot{width:120px}.rc.ph img{width:106px!important}}
