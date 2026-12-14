@@ -2115,3 +2115,22 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
 .fc-av{color:#fff!important;font-size:11px!important;font-weight:700!important;letter-spacing:.04em}
 .fc-av{flex:none;font-size:10px!important;letter-spacing:0}@media(max-width:600px){.fh-chat p:nth-of-type(n+3){display:none}}
 .top .txtwrap{display:none!important}.top .links a.tx{white-space:nowrap}
+.bo-sep{display:inline-flex;align-items:center;gap:8px;margin:6px 0 14px;font:700 12.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#0B2230;background:#F2B04C;padding:8px 12px;border-radius:999px}
+.bo-sep::before{content:"";width:7px;height:7px;border-radius:50%;background:#0B2230}
+.bo-sep{margin:16px 0 6px}
+/* package section: compact phone layout */
+@media(max-width:600px){
+ .pk{padding:44px 0}
+ .pk-v{grid-template-columns:1fr 1fr;gap:8px;padding:0}
+ .pk-ph{grid-column:auto}
+ .pk-ph img,.pk-rk img{aspect-ratio:auto;height:170px;object-fit:cover}
+ .pk-ph img{object-position:40% center}
+ .pk-card,.pk-pill,.pk-tag,.pk-ph figcaption,.pk-rk figcaption{display:none!important}
+ .pk .sub{font-size:16px;margin-bottom:14px}
+ .pk-l li{grid-template-columns:auto 1fr auto;gap:12px;padding:10px 0}
+ .pk-l div span{display:none}
+ .pk-l b{font-size:17px}
+ .pk-l em{grid-column:auto;justify-self:end;font-size:0;padding:5px 8px}
+ .pk-l em::after{content:attr(data-s);font-size:11px}
+ .pk-a{margin-top:16px}
+}
