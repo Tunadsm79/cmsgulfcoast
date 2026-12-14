@@ -2114,3 +2114,4 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
 .fh h1{color:#fff!important}.fh .lede{color:#C9D6D9!important}.fh .hw-kick{color:#F2B04C!important}
 .fc-av{color:#fff!important;font-size:11px!important;font-weight:700!important;letter-spacing:.04em}
 .fc-av{flex:none;font-size:10px!important;letter-spacing:0}@media(max-width:600px){.fh-chat p:nth-of-type(n+3){display:none}}
+.top .txtwrap{display:none!important}.top .links a.tx{white-space:nowrap}
