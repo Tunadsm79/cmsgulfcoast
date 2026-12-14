@@ -2012,3 +2012,39 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
 .bo-auto{font-style:normal;font-size:11px;background:#E8F4EE;color:#1E7A4C;border-radius:20px;padding:2px 8px;margin-left:6px;white-space:nowrap}
 @media(max-width:900px){.mo-g{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.more{padding:56px 0}.mo-g{grid-template-columns:1fr}}
+/* package section */
+.more{display:none}
+.pk{background:var(--paper);padding:88px 0;border-top:1px solid #E6DFD1}
+.pk-g{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
+.pk h2{margin:10px 0 12px}
+.pk .sub{margin:0 0 22px;max-width:560px}
+.pk-l{list-style:none;margin:0;padding:0;border-top:1px solid #DDD6C8}
+.pk-l li{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid #DDD6C8}
+.pk-l b{display:block;font:700 19px/1.2 'Barlow Condensed',sans-serif;color:#0B2230;letter-spacing:.01em}
+.pk-l div span{display:block;font-size:14.5px;line-height:1.45;color:#4A5B63;margin-top:2px}
+.pk-l em{font:600 12px/1 'Barlow',sans-serif;font-style:normal;padding:6px 10px;border-radius:999px;white-space:nowrap;color:#2F8A7E;background:rgba(47,138,126,.10);border:1px solid rgba(47,138,126,.30)}
+.pk-l li:nth-child(n+3) em{color:#9A6A12;background:rgba(244,184,96,.16);border-color:rgba(214,150,50,.40)}
+.sw{width:38px;height:22px;border-radius:999px;background:#2F8A7E;position:relative;flex:none;box-shadow:inset 0 1px 2px rgba(0,0,0,.15)}
+.sw i{position:absolute;top:3px;left:19px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.pk-l li:nth-child(n+3) .sw{background:#CFC8BA}.pk-l li:nth-child(n+3) .sw i{left:3px}
+.pk-a{display:inline-block;margin-top:22px;font-weight:600;color:#0B2230;text-decoration:none;border-bottom:2px solid #C8372D;padding-bottom:2px}
+.pk-v{position:relative;padding:10px 0 60px}
+.pk-ph{margin:0;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px rgba(11,34,48,.22);transform:perspective(1600px) rotateY(-10deg) rotateX(4deg);position:relative;background:#0B2230}
+.pk-ph img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.pk-ph figcaption{position:absolute;top:10px;left:10px;font:600 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(11,34,48,.7);padding:6px 8px;border-radius:6px}
+.pk-card{position:absolute;left:-18px;bottom:0;width:min(270px,62%);background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 24px 50px rgba(11,34,48,.25);transform:rotate(-2deg)}
+.pk-ch{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.pk-ch b{font:700 19px/1 var(--mono);color:#0B2230}
+.pk-ch span{font:700 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#1E7A4C;background:#E8F4EE;border-radius:999px;padding:5px 8px}
+.pk-card .bo-bc{height:30px;margin-bottom:8px}
+.pk-card dl{margin:0;display:grid;gap:6px}
+.pk-card dl div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #E4E0D6;padding-top:6px;font-size:13px}
+.pk-card dt{color:#5A6B72}.pk-card dd{margin:0;font-weight:600;text-align:right}
+.pk-pill{position:absolute;right:-8px;display:flex;align-items:center;gap:8px;background:#0B2230;color:#fff;font:600 13px/1 'Barlow',sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 14px 30px rgba(11,34,48,.3)}
+.pk-pill i{width:8px;height:8px;border-radius:50%;background:#7CC9BC;box-shadow:0 0 0 4px rgba(124,201,188,.25)}
+.pk-pill.p1{top:-6px}.pk-pill.p2{bottom:30px}
+.pk-pill.p2 i{background:#F4B860;box-shadow:0 0 0 4px rgba(244,184,96,.25)}
+@media(max-width:900px){.pk-g{grid-template-columns:1fr}.pk-v{order:-1;margin:0 8px}}
+@media(max-width:600px){.pk{padding:56px 0}.pk-l li{grid-template-columns:auto 1fr;}.pk-l em{grid-column:2;justify-self:start}.pk-card{left:0;width:72%}.pk-pill{right:0;font-size:12px}.pk-ph{transform:none}}
+@media(max-width:600px){.pk-v{padding:22px 0 40px}.pk-pill.p1{top:0}.pk-pill.p2{display:none}.pk-ph figcaption{top:auto;left:auto;bottom:10px;right:10px}.pk-card{width:62%;bottom:0}}
+@media(max-width:600px){.pk-v{padding:40px 0 30px}.pk-pill.p1{top:0}.pk-ph figcaption{top:10px;left:10px;bottom:auto;right:auto;font-size:10px}.pk-card{width:54%;padding:10px 12px;bottom:0}.pk-ch b{font-size:15px}.pk-ch span{font-size:9px;padding:4px 6px}.pk-card .bo-bc{height:22px;margin-bottom:6px}.pk-card dl div:nth-child(2){display:none}.pk-card dl div{font-size:12px}.pk-card .bo-auto{display:none}}
