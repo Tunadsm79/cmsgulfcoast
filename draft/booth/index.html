@@ -15,7 +15,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://cmsgulfcoast.com/#business", "name": "Coastal Mississippi Systems", "url": "https://cmsgulfcoast.com/", "image": "https://cmsgulfcoast.com/og-share.jpg", "logo": "https://cmsgulfcoast.com/og-share.jpg", "telephone": "+1-228-213-6992", "email": "Demian@cmsgulfcoast.com", "priceRange": "$499-$999 per month", "address": {"@type": "PostalAddress", "addressLocality": "Gulfport", "addressRegion": "MS", "addressCountry": "US"}, "areaServed": [{"@type": "Place", "name": "Mississippi Gulf Coast"}, {"@type": "City", "name": "Gulfport"}, {"@type": "City", "name": "Biloxi"}, {"@type": "City", "name": "Mobile"}, {"@type": "City", "name": "New Orleans"}], "founder": {"@type": "Person", "name": "Demian San Martin"}, "sameAs": ["https://www.facebook.com/cmsgulfcoast"], "description": "We list local businesses' inventory and run their online stores: their own Shopify store, listings on Facebook, Instagram and eBay, a back office that tracks every item, and the marketing. Built in Gulfport, Mississippi."}, {"@type": "Service", "@id": "https://cmsgulfcoast.com/#store-system", "name": "The Store System", "serviceType": "E-commerce store setup and management", "provider": {"@id": "https://cmsgulfcoast.com/#business"}, "description": "Your own online store, a phone-camera listing system, listings on Facebook, Instagram and eBay, a back office that tracks every item, marketing run for you, and a monthly report. Every listing is checked by a person before it posts.", "offers": {"@type": "Offer", "price": "499", "priceCurrency": "USD", "description": "$499 a month founder rate, locked for as long as you're with us. $1,500 setup waived for the five founding clients. Regular price $999 a month."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"></noscript>
-<link rel="stylesheet" href="/draft/site.css?v=12131915">
+<link rel="stylesheet" href="/draft/site.css?v=12131925">
 </head>
 <body><nav class="top"><div class="wrap">
   <a class="logo" href="/draft/" aria-label="Coastal Mississippi Systems, home">
@@ -76,7 +76,7 @@
     <li><span>03</span><b>Flip and repeat</b><p>Two rounds give ten photos, what our AI reviews for each item.</p></li>
     <li><span>04</span><b>Phone for close-ups</b><p>Serial numbers and small markings go on the same record from your phone.</p></li>
     <li><span>05</span><b>Identified and listed</b><p>Our systems write the listing and run the comps. It waits in your review queue.</p></li>
-    <li><span>06</span><b>Labeled and shelved</b><p>Print the barcode label, scan it to a shelf spot, and it&rsquo;s in your count.</p></li>
+    <li><span>06</span><b>Labeled and shelved</b><p>Print the barcode label. The system picks an open bin, you scan it in, and it&rsquo;s in your count.</p></li>
   </ol>
 </div></section>
 
@@ -87,7 +87,7 @@
     <p class="bo-p">The booth feeds a live inventory system. It&rsquo;s running today in the parts system we built and run.</p>
     <ul class="bo-list">
       <li><b>A SKU and barcode label for every item</b><span>Printed right at the booth.</span></li>
-      <li><b>Shelf and bin locations</b><span>Scan the item, scan the spot. Done.</span></li>
+      <li><b>Dynamic bin locations</b><span>The system picks an open bin for each new item and updates the spot when it moves.</span></li>
       <li><b>Find it by photo</b><span>Snap an item to pull up its record and reprint its label.</span></li>
       <li><b>Sold anywhere, gone everywhere</b><span>When it sells online, it comes off your other channels.</span></li>
     </ul>
@@ -95,7 +95,7 @@
   <div class="bo-card" aria-label="Sample inventory record">
     <div class="bo-ch"><b>YS-00482</b><span>In stock</span></div>
     <div class="bo-bc" aria-hidden="true"></div>
-    <dl><div><dt>Item</dt><dd>Ceramic vase, teal glaze</dd></div><div><dt>Location</dt><dd>Rack B &middot; Shelf 2 &middot; Bin 14</dd></div><div><dt>Photos</dt><dd>10 booth + 2 close-ups</dd></div><div><dt>Listed on</dt><dd>Your store, Facebook, eBay</dd></div></dl>
+    <dl><div><dt>Item</dt><dd>Ceramic vase, teal glaze</dd></div><div><dt>Location</dt><dd>Rack B &middot; Shelf 2 &middot; Bin 14 <em class="bo-auto">auto-assigned</em></dd></div><div><dt>Photos</dt><dd>10 booth + 2 close-ups</dd></div><div><dt>Listed on</dt><dd>Your store, Facebook, eBay</dd></div></dl>
     <p class="bo-sm">Sample record</p>
   </div>
 </div></section>
