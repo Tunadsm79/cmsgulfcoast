@@ -2134,3 +2134,14 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
  .pk-l em::after{content:attr(data-s);font-size:11px}
  .pk-a{margin-top:16px}
 }
+/* good-hands section: compact phone layout */
+@media(max-width:600px){
+ #parts.watch{padding:48px 0}
+ #parts .sub{font-size:16px;margin-bottom:16px}
+ #parts .zones li{flex-direction:row!important;align-items:center!important;justify-content:space-between;gap:10px;padding:11px 0}
+ #parts .zones li span{display:none}
+ #parts .zones b{font-size:17px}
+ #parts .zones em{font-size:11.5px;padding:5px 9px}
+ #parts .ck-l li:nth-child(n+3){display:none}
+ #parts .chk{margin-bottom:12px}
+}
