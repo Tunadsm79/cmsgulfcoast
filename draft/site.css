@@ -1997,3 +1997,18 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
 .bo-label{padding:0!important;justify-content:center;box-sizing:border-box}
 .bo-label i{height:46%!important;margin-top:8%}
 .bo-label em{margin-top:4%!important}
+/* more than a store */
+.more{background:#F6F8F9;padding:84px 0;border-top:1px solid #E3E9EC;border-bottom:1px solid #E3E9EC}
+.mo-h{max-width:720px;margin:0 auto 36px;text-align:center}
+.mo-h h2{margin:8px 0 12px}
+.mo-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mo-g li{background:#fff;border:1px solid #E3E9EC;border-radius:14px;padding:22px 22px 20px;box-shadow:0 6px 20px rgba(11,34,48,.05);position:relative}
+.mo-g li::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;background:#C8372D}
+.mo-g i{font-style:normal;font-family:var(--mono,monospace);font-size:12px;color:#C8372D;letter-spacing:.08em}
+.mo-g b{display:block;font-family:var(--hd,inherit);font-size:17px;color:#0B2230;margin:6px 0 6px}
+.mo-g span{display:block;font-size:15px;line-height:1.5;color:#4A5B63}
+.mo-l{display:inline-block;margin:28px auto 0;font-weight:600;color:#0B2230;border-bottom:2px solid #C8372D;padding-bottom:2px;text-decoration:none}
+.more .wrap{text-align:center}.mo-g{text-align:left}
+.bo-auto{font-style:normal;font-size:11px;background:#E8F4EE;color:#1E7A4C;border-radius:20px;padding:2px 8px;margin-left:6px;white-space:nowrap}
+@media(max-width:900px){.mo-g{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.more{padding:56px 0}.mo-g{grid-template-columns:1fr}}
