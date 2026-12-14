@@ -2145,3 +2145,15 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
  #parts .ck-l li:nth-child(n+3){display:none}
  #parts .chk{margin-bottom:12px}
 }
+/* phone header: keep logo readable */
+@media(max-width:430px){
+ .top .wrap{gap:8px}
+ .top .logo{min-width:0;flex:1 1 auto}
+ .top .logo .mark{width:34px;height:34px;flex:none}
+ .top .lt .name,.top .lt .sys{font-size:15px!important}
+ .top .lt .slogan{font-size:8.5px!important}
+ .top .links{gap:6px;flex:none}
+ .top .menubtn{padding:7px 9px!important;font-size:13px!important}
+ .top .btn.dark{padding:8px 10px!important;font-size:0!important;min-height:0}
+ .top .btn.dark::after{content:"Book";font-size:13.5px}
+}
