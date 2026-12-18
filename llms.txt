@@ -1,26 +1,46 @@
 # Coastal Mississippi Systems
 
-> AI that works for Gulf Coast businesses. Online stores, product listings, customer replies, weekly sales reports and back-office follow-ups for small businesses on the Mississippi Gulf Coast, built and run with AI and checked by a person before anything reaches customers. Based in Gulfport, Mississippi.
+> Coastal Mississippi Systems (CMS) is an e-commerce and AI systems company in Gulfport, Mississippi. We set up and run online sales for established Gulf Coast businesses: the owner's own online store, listings on Facebook, Instagram, eBay and Google Shopping, an AI listing system that works from phone photos, a back office that tracks every item, and the marketing. Every listing waits for the owner's OK before it posts, and a real e-commerce specialist watches the store.
 
+- Business: Coastal Mississippi Systems (CMS)
 - Founder: Demian San Martin
-- Location: Gulfport, Mississippi. Meets in person from Mobile, AL to New Orleans, LA; video calls otherwise.
-- Contact: call or text 228-213-6992, email Demian@cmsgulfcoast.com, or the sit-down request form at https://cmsgulfcoast.com/#talk
+- Address: 1797 16th Street, Gulfport, Mississippi
+- Service area: the Mississippi Gulf Coast, from Mobile, Alabama to New Orleans, Louisiana
+- Contact: text 228-213-6992, email Demian@cmsgulfcoast.com, or the sit-down request form at https://cmsgulfcoast.com/#talk
+- Hours: 9 AM to 5 PM
 - Credentials: Registered Shopify Partner
-- Pricing: one monthly amount, agreed after a 20-minute sit-down
+- Facebook: https://www.facebook.com/cmsgulfcoast
 
-## Services
-- Online stores with your name on them, kept in sync with eBay and Facebook so nothing sells twice
-- Listings written from photos: AI identifies the item, researches it and drafts title, details and price; a person checks it before it goes live
-- Drafted answers to customer questions from the website, email and Facebook, using the business's own prices and policies
-- Weekly plain-English sales reports
-- Google Shopping and Google business profile upkeep
-- Quotes, invoices, reorder reminders and follow-ups drafted and tracked
+## Pricing
+- Founder rate: $499 a month, locked for as long as the business stays a client. Limited to five founding clients.
+- The $1,500 setup fee is waived for the five founding clients.
+- Regular price after the founding spots: $999 a month.
+- The client pays their own Shopify plan, apps and any ad spend directly.
+- The five-camera photo booth is a separate package, priced on its own. It is not included in the monthly plan.
+
+## What is included
+- The owner's own online store, with their name on it
+- Listings on the store, Facebook, Instagram, eBay and Google Shopping, kept in one count so nothing sells twice
+- An AI listing system: the owner snaps phone photos, the system identifies the item, writes the listing and pulls sold comps; the owner sets the price and approves before anything posts
+- A back office: SKUs, barcode labels, dynamic bin locations, find an item by photo
+- Marketing run every week, with the owner's OK on any ad budget
+- Monitoring: the store, listings, prices, sales channels and Google presence are checked, and problems are fixed or flagged
+- Real support: text us and get a same-day reply; no help desk or tickets
+- Optional, ready when the owner wants it: counter sales through Shopify's point of sale from the same inventory, and sales, fees and payouts flowing into QuickBooks Online through its Shopify app
 
 ## How it works
-1. A 20-minute sit-down, in person or by video.
-2. The AI is set up around how the business already works; the owner sees it running on their own products before committing.
-3. It runs with the owner, every output checked by a person.
+1. A free 20-minute sit-down, no pressure and no obligation.
+2. We build the store and system around how the business already works.
+3. The owner takes photos and approves listings; we handle the rest and send a monthly review.
+
+## Who it is for
+Established Gulf Coast businesses with real inventory and no real online store yet, such as pawn shops, parts and salvage yards, dealers, resale and specialty shops.
 
 ## Pages
 - Home: https://cmsgulfcoast.com/
-- Questions: https://cmsgulfcoast.com/#faq
+- How it works: https://cmsgulfcoast.com/how-it-works/
+- Our approach (the CMS Method): https://cmsgulfcoast.com/approach/
+- Photo booth: https://cmsgulfcoast.com/booth/
+- In the Workshop (what we are building next): https://cmsgulfcoast.com/workshop/
+- FAQ: https://cmsgulfcoast.com/faq/
+- Case study, a parts operation built with AI: https://cmsgulfcoast.com/case-study.html
