@@ -2157,3 +2157,21 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
  .top .btn.dark{padding:8px 10px!important;font-size:0!important;min-height:0}
  .top .btn.dark::after{content:"Book";font-size:13.5px}
 }
+
+/* Accessibility fixes (Dec 29, 2026): contrast and tap sizes */
+.who.you{color:#7A4708}
+.ck-live,.hw-ckh .ck-live{color:#fff!important;background:rgba(0,0,0,.22)!important}
+.o2r .small{color:#55606a!important}
+.dots{gap:2px}
+.dots .dt{width:24px;height:24px;padding:0;border:0;background:none;border-radius:0;position:relative;cursor:pointer}
+.dots .dt::before{content:"";position:absolute;left:7px;top:7px;width:10px;height:10px;border-radius:50%;background:#9aa8a4}
+.dots .dt.on{width:36px;background:none;border-radius:0}
+.dots .dt.on::before{width:26px;left:5px;border-radius:6px;background:#1F6F66}
+.crumb a{text-decoration:underline;text-underline-offset:2px}
+.ap-dash .ap-dh span,.bo-shot figcaption span{color:#A3291F!important}
+.ap-note,.bo-sm2,.bo-sm{color:#55636a!important}
+.hw-pline s,.hw-pp s{color:#5B6970!important}
+.hw-diff .gold p small{color:#46350F!important}
+.shot .bar span{color:#52646b!important}
+.aigrid .msg.out{background:#226B62!important}
+.aigrid .msg .d{color:#EAF8F4!important}
