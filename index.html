@@ -36,10 +36,53 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
 <div class="mmenu" id="mmenu"><a href="/how-it-works/">How it works</a><a href="/approach/">Our approach</a><a href="/booth/">Photo booth</a><a href="/workshop/">In the Workshop</a><a href="/faq/">FAQ</a><a href="/case-study.html">Case study</a></div>
 </nav>
 <main id="main">
-<header class="hero2"><div class="wrap grid">
+<header class="h3"><div class="wrap">
+  <span class="h3-k">Coastal Mississippi Systems &middot; Gulfport, MS</span>
+  <h1>We build the systems that run your business.</h1>
+  <p class="h3-l">Online stores, custom software, and connecting the apps you already use. Built and run for you, by someone right here on the Coast.</p>
+  <div class="h3-doors">
+    <a class="door" href="#store">
+      <div class="door-img"><img src="/fr-pawn.jpg?v=2" alt="A sample online store" width="1600" height="944"></div>
+      <div class="door-b"><span class="door-k">Sell online</span><h2>Your inventory, found and sold online.</h2>
+      <p>We list your stuff, run your store and keep it showing up on Google.</p>
+      <p class="door-p"><s>$999</s> <b>$499 a month</b> founder rate &middot; setup waived</p>
+      <span class="door-go">See how it works &rarr;</span></div>
+    </a>
+    <a class="door ddark" href="#connect">
+      <div class="door-img"><img src="/api-dashboard.jpg" alt="Sample arrivals dashboard" width="1400" height="1050"></div>
+      <div class="door-b"><span class="door-k">Connect &amp; automate</span><h2>Your apps and data, working together.</h2>
+      <p>API connections, live dashboards and custom software, built around how you work.</p>
+      <p class="door-p">Quoted per project</p>
+      <span class="door-go">See what we connect &rarr;</span></div>
+    </a>
+  </div>
+  <div class="h3-c"><a class="btn go" href="#talk">Book a 20-minute sit-down</a><a class="btn out" href="sms:+12282136992">Text us</a></div>
+</div>
+<style>
+.h3{padding:64px 0 64px;background:var(--paper)}
+.h3-k{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--goldtx)}
+.h3 h1{font-family:var(--hd);font-size:clamp(42px,6vw,76px);line-height:.98;color:var(--ink);margin:12px 0 16px;max-width:14ch}
+.h3-l{font-size:20px;line-height:1.5;color:var(--body);max-width:52ch;margin:0 0 34px}
+.h3-doors{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.door{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.door:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(11,34,48,.12)}
+.door-img{aspect-ratio:16/8;overflow:hidden;background:#0B2A31}
+.door-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.door-b{padding:22px 24px 24px}
+.door-k{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+header.h3 .door h2{font-family:var(--hd);font-size:32px;line-height:1.05;margin:8px 0 10px;color:var(--ink)!important}header.h3 .door.ddark h2{color:#fff!important}
+.door p{margin:0 0 10px;color:var(--body);font-size:17px;line-height:1.5}
+.door-p{font-weight:600}.door-p s{color:#8A9A9F;font-weight:400}.door-p b{color:var(--goldtx)}
+.door-go{display:inline-block;margin-top:6px;font-weight:700;color:var(--green)}
+.door.ddark{background:#071B21;border-color:#12343B;color:#fff}
+.door.ddark p{color:#B9D6D1}.door.ddark .door-k,.door.ddark .door-go{color:#7CE0C8}.door.ddark .door-p{color:#E3F4F1}
+.h3-c{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:820px){.h3-doors{grid-template-columns:1fr}}
+header.h3+.hero2{padding:72px 0 80px;background:linear-gradient(180deg,#DCEFEA 0%,#CFE8E2 100%);border-top:1px solid #BFDDD6;border-bottom:1px solid #BFDDD6;position:relative}#store:before{content:"Founder offer · Sell online";position:absolute;top:26px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#1F6F66;background:#fff;border:1px solid #BFDDD6;padding:6px 14px;border-radius:999px;white-space:nowrap}#store>.wrap.grid{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 30px 70px rgba(11,34,48,.18),0 6px 16px rgba(11,34,48,.08);padding:48px 52px;max-width:1120px}@media (max-width:820px){#store>.wrap.grid{padding:28px 20px;border-radius:18px;margin:0 12px;width:auto}}.hero2 h2.h1like{font-family:var(--hd);font-size:clamp(42px,5.6vw,72px);line-height:.98;color:var(--ink);margin:10px 0 18px}</style></header>
+<section id="store" class="hero2"><div class="wrap grid">
   <div>
     <span class="hw-kick">Online stores and websites, Gulf Coast</span>
-    <h1>Your inventory, found and sold online.</h1>
+    <h2 class="h1like">Your inventory, found and sold online.</h2>
     <p class="lede">AI does the heavy lifting. Your own e-commerce specialist watches your store, keeps every listing right, and makes sure your stuff gets found and sold.</p>
     <div class="offer1">
       <span class="was"><span style="position:absolute;left:-9999px">Regular price </span><s>$999 a month</s></span>
@@ -66,7 +109,7 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
     <span class="hw-chip dv2"><i></i>Sold on your store</span>
     <p class="sample s3">Sample data</p>
   </div>
-</div></header>
+</div></section>
 <section id="connect" class="rdr" aria-label="Custom API connections and software"><div class="wrap rdr-g">
   <div class="rdr-tx">
     <span class="rdr-k">Custom API connections &amp; software</span>
