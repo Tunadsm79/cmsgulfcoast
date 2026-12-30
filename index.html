@@ -52,7 +52,7 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
       <div class="door-img"><img src="/api-dashboard.jpg" alt="Sample arrivals dashboard" width="1400" height="1050"></div>
       <div class="door-b"><span class="door-k">Connect &amp; automate</span><h2>Your apps and data, working together.</h2>
       <p>API connections, live dashboards and custom software, built around how you work.</p>
-      <p class="door-p">Quoted per project</p>
+      <p class="door-p">One-time builds, quoted per job</p>
       <span class="door-go">See what we connect &rarr;</span></div>
     </a>
   </div>
@@ -121,7 +121,15 @@ header.h3+.hero2{padding:72px 0 80px;background:linear-gradient(180deg,#DCEFEA 0
       <li>Booking, invoicing, CRM and inventory talking to each other</li>
       <li>Custom tools and apps built around how you actually work</li>
     </ul>
-    <div class="ctas"><a class="btn go" href="#talk">Tell us what you want connected</a><a class="btn out" href="/custom-software-and-apps/">Custom software</a></div>
+    <p class="rdr-q">One-time builds, quoted per job. No monthly plan needed.</p>
+    <form class="rdr-f" id="apiform" novalidate>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <div class="rdr-fr"><label>Name<input name="fullname" autocomplete="name" placeholder="Your name"></label><label>Phone or email<input name="contact" placeholder="Best way to reach you"></label></div>
+      <label>What do you want connected or built?<textarea name="want" rows="3" placeholder="Flight data to my phone, my booking app to QuickBooks, a custom tool..."></textarea></label>
+      <button type="submit" class="btn go">Tell us what you want connected &rarr;</button>
+      <div id="apimsg" role="status" aria-live="polite"></div>
+      <p class="rdr-more">Want to see more first? <a href="/custom-software-and-apps/">Custom software and apps</a></p>
+    </form>
   </div>
   <div class="rdr-v">
     <div class="rdr-scope" role="img" aria-label="Radar screen showing sample arriving jets">
@@ -167,6 +175,16 @@ section.rdr .btn.out{color:#fff!important;background:transparent!important;borde
 .rdr-ph{position:absolute;left:0;bottom:-10px;width:58%;margin:0;background:#0B2A31;border:1px solid rgba(124,224,200,.3);border-radius:12px;padding:6px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
 .rdr-ph img{width:100%;height:auto;display:block;border-radius:8px}
 .rdr-ph figcaption{font-family:var(--mono);font-size:11px;color:#7CE0C8;padding:6px 4px 2px}
+.rdr-q{font-family:var(--hd);font-size:26px!important;line-height:1.15!important;color:#fff!important;margin:6px 0 16px!important}
+.rdr-f{background:rgba(124,224,200,.06);border:1px solid rgba(124,224,200,.25);border-radius:14px;padding:18px;position:relative}
+.rdr-f label{display:block;font-size:14px;font-weight:600;color:#BFF3E6;margin-bottom:12px}
+.rdr-fr{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.rdr-fr label{margin-top:0}
+.rdr-f input,.rdr-f textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border-radius:8px;border:1px solid rgba(124,224,200,.35);background:#0B2A31;color:#fff;font:16px/1.4 inherit}
+.rdr-f input::placeholder,.rdr-f textarea::placeholder{color:#7FA39D}
+.rdr-f button{border:0;cursor:pointer}
+#apimsg{margin-top:10px;font-weight:600}
+.rdr-more{font-size:15px!important;margin:12px 0 0!important}.rdr-more a{color:#7CE0C8}
+@media (max-width:600px){.rdr-fr{grid-template-columns:1fr}}
 @media (max-width:860px){.rdr-g{grid-template-columns:1fr}.rdr-v{min-height:0}.rdr-scope{margin:0 auto}.rdr-ph{position:relative;width:100%;margin-top:22px;bottom:0}}
 @media (prefers-reduced-motion:reduce){.rdr-sw,.rdr-b g{animation:none}}
 </style>
@@ -329,4 +347,14 @@ var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
 }catch(e){}})();
 
 </script>
-<script>{const t=document.getElementById('strack');if(t){const sl=[...t.children],d=[...document.querySelectorAll('#sdots .dt')],u=document.getElementById('surl');let i=0,auto;const go=n=>{i=(n+sl.length)%sl.length;t.scrollTo({left:sl[i].offsetLeft,behavior:'smooth'})};const mark=()=>{const n=Math.round(t.scrollLeft/t.clientWidth);i=n;d.forEach((x,k)=>x.classList.toggle('on',k===n));if(sl[n])u.textContent=sl[n].dataset.url};t.addEventListener('scroll',()=>{clearTimeout(t._s);t._s=setTimeout(mark,80)});document.querySelector('.slider .prev').onclick=()=>{stop();go(i-1)};document.querySelector('.slider .next').onclick=()=>{stop();go(i+1)};d.forEach((x,k)=>x.onclick=()=>{stop();go(k)});const stop=()=>clearInterval(auto);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)auto=setInterval(()=>go(i+1),4500);t.addEventListener('pointerdown',stop);mark();}}</script></body></html>
+<script>{const t=document.getElementById('strack');if(t){const sl=[...t.children],d=[...document.querySelectorAll('#sdots .dt')],u=document.getElementById('surl');let i=0,auto;const go=n=>{i=(n+sl.length)%sl.length;t.scrollTo({left:sl[i].offsetLeft,behavior:'smooth'})};const mark=()=>{const n=Math.round(t.scrollLeft/t.clientWidth);i=n;d.forEach((x,k)=>x.classList.toggle('on',k===n));if(sl[n])u.textContent=sl[n].dataset.url};t.addEventListener('scroll',()=>{clearTimeout(t._s);t._s=setTimeout(mark,80)});document.querySelector('.slider .prev').onclick=()=>{stop();go(i-1)};document.querySelector('.slider .next').onclick=()=>{stop();go(i+1)};d.forEach((x,k)=>x.onclick=()=>{stop();go(k)});const stop=()=>clearInterval(auto);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)auto=setInterval(()=>go(i+1),4500);t.addEventListener('pointerdown',stop);mark();}}</script><script>{const f=document.getElementById('apiform'),m=document.getElementById('apimsg');
+if(f)f.addEventListener('submit',e=>{e.preventDefault();const E=n=>(f.elements[n].value||'').trim();
+ if(E('_honey'))return;
+ if(!E('fullname')||!E('contact')){m.style.color='#F4B860';m.textContent='Add your name and a phone number or email.';return}
+ m.style.color='#BFF3E6';m.textContent='Sending...';
+ const k=(typeof W3K!=='undefined')?W3K:'';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:k,subject:'New custom system / API request from cmsgulfcoast.com',from_name:'Coastal Mississippi Systems page',name:E('fullname'),contact:E('contact'),wants:E('want')})})
+ .then(r=>r.json()).then(j=>{if(!j.success)throw 0;m.style.color='#7CE0C8';m.textContent='Got it. You will hear from us today.';f.reset()})
+ .catch(()=>{m.style.color='#F4B860';m.textContent='Not sent. Text us at 228-213-6992.'})});
+}</script>
+</body></html>
