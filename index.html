@@ -298,6 +298,7 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
 .ec-wg img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #D6E4E1;box-shadow:0 18px 40px -30px rgba(14,50,54,.55)}
 .ec-wg figcaption{margin-top:8px;font:600 11px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#5A6B6E}
 @media(max-width:760px){.ec-wg{grid-template-columns:minmax(0,1fr)}.ec-work{padding:56px 0}}
+.pbar2.pb-hide{transform:translateY(110%);opacity:0;pointer-events:none}.pbar2{transition:transform .25s,opacity .25s}
 /* headline fit on phones */
 @media(max-width:700px){ .ec-hero h1{font-size:7.6vw!important;overflow-wrap:normal} }
 
@@ -310,7 +311,7 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
     <p class="ec-lead"><strong class="ec-cust">Custom-built for your business.</strong> We build online stores and keep them running, from Gulfport, Mississippi.</p>
     <div class="ec-hp"><p class="ec-hp1"><s>$999</s> <b>$499/mo</b> store management. <strong>Your store build is included</strong> with 6 months.</p><p class="ec-hp2">Founder rate, first 5 clients. Build only, no management: from $1,500.</p></div>
     <div class="ec-ctas"><a class="ec-btn" href="#talk" data-pick="Written plan, no call">Get a free store assessment &rarr;</a><a class="ec-btn ol" href="#pricing">See pricing</a></div>
-    <div class="ec-trust">Your store stays in your name &middot; 6 months, then month to month</div>
+    <div class="ec-trust">New store? Build included with 6 months. Already selling? Month to month, no setup fee.</div>
   </div>
   <div class="dv" aria-label="Your store on a computer and a phone, sample">
     <span class="dv-orb"></span>
@@ -421,9 +422,9 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
     <details><summary>Shopify or WooCommerce?</summary><p>We work with both. Shopify is simpler to run and host. WooCommerce runs on WordPress and gives you more control. We&rsquo;ll tell you which fits after the assessment.</p></details>
     <details><summary>Do I own my store?</summary><p>Yes. The store, the domain, the products and the customer list are in your name. If you leave, it all stays with you.</p></details>
     <details><summary>What happens if I leave?</summary><p>You keep everything: your store, your products and your photos. It can all be exported, and if you use our inventory system, you can take your inventory records with you.</p></details>
-    <details><summary>Is there a contract?</summary><p>If we build your store, sign on for 6 months and the build is included (normally $1,500). Leave before 6 months and you pay $250 for each month short, so leaving at month 3 is $750, and that&rsquo;s it. After 6 months it&rsquo;s month to month. If we take over a store you already have, it&rsquo;s month to month from day one, with no setup fee. Big migrations get a quote you approve first. A build on its own is one price, agreed in writing first.</p></details>
+    <details><summary>Is there a contract?</summary><p>If we build your store, sign on for 6 months and the build is included (normally $1,500). Leave before 6 months and you pay $250 for each month short, so leaving at month 3 is $750, and that&rsquo;s it. After 6 months it&rsquo;s month to month. If we take over a store you already have, it&rsquo;s month to month from day one, with no setup fee. Large migrations get a quote you approve first. A build on its own is one price, agreed in writing first.</p></details>
     <details><summary>How long is the $499 locked?</summary><p>For as long as you stay a client. It&rsquo;s the founder rate for our first 5 clients. After that, management is $999 a month.</p></details>
-    <details><summary>What does the $499 cover?</summary><p>Fixes, tweaks and improvements to your store, plus we keep an eye on it: checkout working, the site up, and catching shoppers who drop off at checkout. You get a monthly report. Big projects, like a full redesign, a migration or a new connection, get a quote you approve first.</p></details>
+    <details><summary>What does the $499 cover?</summary><p>Fixes, tweaks and improvements to your store, plus we keep an eye on it: checkout working, the site up, and catching shoppers who drop off at checkout. You get a monthly report. Big projects, like a full redesign, a large migration or a new connection, get a quote you approve first.</p></details>
     <details><summary>How long does a build take?</summary><p>Most new stores go live 2 to 3 weeks after we get your products, photos and logo. Bigger catalogs and migrations take 4 to 6 weeks.</p></details>
     <details><summary>What&rsquo;s not included?</summary><p>Your Shopify or hosting plan, paid apps and any ad spend. You pay those directly, so there are no markups.</p></details>
     <details><summary>Can you take over a store someone else built?</summary><p>Yes. We assess it first, fix what needs fixing, and take over from there.</p></details>
@@ -473,7 +474,7 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
 </div>
 <div class="wrap ft-bot"><span>&copy; 2026 Coastal Mississippi Systems</span><span>We use Google Analytics and Microsoft Clarity to see how visitors use this site. <a href="/privacy.html">Privacy</a></span><span>Registered Shopify Partner</span></div>
 </footer>
-<div class="pbar2"><a class="t" href="sms:+12282136992">Text us</a><button class="c" type="button" data-chat>Chat</button></div>
+<div class="pbar2 pb-hide"><a class="t" href="sms:+12282136992">Text us</a><button class="c" type="button" data-chat>Chat</button></div>
 <button class="chatpill" type="button" data-chat><span class="mk">CMS</span>Chat with us</button>
 <div class="chat" id="chat" role="dialog" aria-label="Chat with CMS" aria-modal="false">
   <div class="chead"><span class="mk">CMS</span><div><b>CMS team</b><small>Coastal Mississippi Systems</small></div><button type="button" aria-label="Close chat" data-close>&times;</button></div>
@@ -490,6 +491,7 @@ f.addEventListener('submit',e=>{e.preventDefault();const v=inp.value.trim();if(!
 const mb=document.querySelector('.menubtn'),mm=document.getElementById('mmenu');
 if(mb)mb.addEventListener('click',()=>{const o=mm.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
 document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{const s=b.nextElementSibling;navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy).then(()=>{s.textContent='Copied';setTimeout(()=>s.textContent='',2000)}).catch(()=>{s.textContent='Copy failed'})}));
+{const pb=document.querySelector('.pbar2'),hb=document.querySelector('.ec-hero .ec-ctas');if(pb&&hb){const io=new IntersectionObserver(es=>{pb.classList.toggle('pb-hide',es[0].isIntersecting||es[0].boundingClientRect.top>0)});io.observe(hb)}else if(pb)pb.classList.remove('pb-hide')}
 document.addEventListener('focusin',e=>{if(e.target.matches('input,textarea'))document.body.classList.add('kb')});
 document.addEventListener('focusout',e=>{if(e.target.matches('input,textarea'))document.body.classList.remove('kb')});
 }</script><script>{
@@ -499,7 +501,7 @@ if(f)f.addEventListener('submit',e=>{e.preventDefault();const E=n=>(f.elements[n
  if(E('_honey'))return;
  if(!E('fullname')||!E('contact')){m.style.color='#9A5B12';m.textContent='Add your name and a phone number or email.';return}
  m.style.color='#0B2230';m.textContent='Sending...';
- fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:W3K,subject:'New sit-down request from cmsgulfcoast.com',from_name:'Coastal Mississippi Systems page',name:E('fullname'),contact:E('contact'),sells:E('sells'),prefers:(f.querySelector('input[name=prefers]:checked')||{}).value||''})})
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:W3K,subject:'New free store assessment request from cmsgulfcoast.com',from_name:'Coastal Mississippi Systems page',name:E('fullname'),contact:E('contact'),sells:E('sells'),prefers:(f.querySelector('input[name=prefers]:checked')||{}).value||''})})
  .then(r=>r.json()).then(j=>{if(!j.success)throw 0;m.style.color='#1F6F66';m.textContent='Got it. You will hear from us today.';f.reset()})
  .catch(()=>{m.style.color='#B3261E';m.textContent='Not sent. Text us at 228-213-6992.'})});
 }</script>
