@@ -2155,7 +2155,7 @@ footer.ft{background:#0B2230!important;color:#A9C0C7;border:0!important;padding:
  .top .links{gap:6px;flex:none}
  .top .menubtn{padding:7px 9px!important;font-size:13px!important}
  .top .btn.dark{padding:8px 10px!important;font-size:0!important;min-height:0}
- .top .btn.dark::after{content:"Book";font-size:13.5px}
+ .top .btn.dark::after{content:"Start";font-size:13.5px}
 }
 
 /* Accessibility fixes (Dec 29, 2026): contrast and tap sizes */
